@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-11-04",
+  "asOf": "2026-11-30",
   "sources": [
     {
-      "name": "수납 세부 내역(시기별 수강 인원 파악용).pdf",
-      "sha256": "4e47711a7caed9ccce60c9477533090ba039ae83899b1cfd8687a44328e8e3da"
+      "name": "수납 세부 내역(11. 30. 기준).pdf",
+      "sha256": "a3442241f1cee80aaad36240c4b57ca4d4843c05292c6eda244d0c48b90c3954"
     },
     {
-      "name": "환불세부 내역(시기별 수강 인원 파악용).pdf",
-      "sha256": "909986302a7f32cba38ae09ab27e5d0aa11db484fab1e094689d8f460d9b95bf"
+      "name": "환불 세부 내역(11. 30. 기준).pdf",
+      "sha256": "2c3580ed952b19bac1674f00502e9b25f25573160f971beb36dea94506e9e463"
     }
   ],
   "rules": {
@@ -16,253 +16,4303 @@
     "periods": "일반 프로그램 2.2~7.17 / 9.7~12.18. 일본어 초급 3월 개강. 건강100세는 원본 개별 기간 및 8월 운영 확인 반영",
     "deduplication": "이용자번호+프로그램+일자 중복 제외"
   },
-  "paymentRecords": 3170,
-  "refundRecords": 457,
-  "cumulativeUnique": 1064,
-  "currentPaidUnique": 763,
-  "currentPaid": 1309,
+  "paymentRecords": 3185,
+  "refundRecords": 475,
+  "cumulativeUnique": 1067,
+  "currentPaidUnique": 761,
+  "currentPaid": 1304,
   "programs": [
     {
       "name": "난타 초급",
-      "paid": 32,
-      "sourcePaid": 31
+      "paid": 33,
+      "sourcePaid": 32,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 19,
+          "deposit": 170000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 170000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 5,
+          "deposit": 40000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 4,
+          "deposit": 30000,
+          "refundCount": 3,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 3,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 15,
+          "deposit": 120000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 120000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 15,
+          "deposit": 140000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 140000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 20000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 3,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        }
+      ]
     },
     {
       "name": "건강체조",
       "paid": 59,
-      "sourcePaid": 59
+      "sourcePaid": 59,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 41,
+          "deposit": 1560000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 1500000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 39,
+          "deposit": 1793000,
+          "refundCount": 8,
+          "refund": 276400,
+          "balance": 1516600
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 9,
+          "deposit": 377000,
+          "refundCount": 3,
+          "refund": 138200,
+          "balance": 238800
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 4,
+          "deposit": 66000,
+          "refundCount": 3,
+          "refund": 101600,
+          "balance": -35600
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 3,
+          "deposit": 57000,
+          "refundCount": 2,
+          "refund": 40000,
+          "balance": 17000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 2,
+          "deposit": 37000,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": 20400
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 16,
+          "deposit": 360000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 360000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 43,
+          "deposit": 1342000,
+          "refundCount": 2,
+          "refund": 70000,
+          "balance": 1272000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 3,
+          "deposit": 49000,
+          "refundCount": 1,
+          "refund": 23300,
+          "balance": 25700
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "필라테스 1",
-      "paid": 42,
-      "sourcePaid": 42
+      "paid": 41,
+      "sourcePaid": 41,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 45,
+          "deposit": 2280000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2280000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 56000,
+          "refundCount": 3,
+          "refund": 100000,
+          "balance": -44000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 100000,
+          "refundCount": 1,
+          "refund": 40000,
+          "balance": 60000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": -20000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 10000,
+          "balance": -10000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 17,
+          "deposit": 560000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 560000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 29,
+          "deposit": 1120000,
+          "refundCount": 4,
+          "refund": 143300,
+          "balance": 976700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": -20000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 1,
+          "refund": 13300,
+          "balance": 6700
+        }
+      ]
     },
     {
       "name": "필라테스 2",
-      "paid": 48,
-      "sourcePaid": 48
+      "paid": 50,
+      "sourcePaid": 50,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 47,
+          "deposit": 2640000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 2580000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 10,
+          "deposit": 461000,
+          "refundCount": 9,
+          "refund": 486400,
+          "balance": -25400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 3,
+          "deposit": 150000,
+          "refundCount": 1,
+          "refund": 40000,
+          "balance": 110000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 36600,
+          "balance": -36600
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 17000,
+          "refundCount": 1,
+          "refund": 15000,
+          "balance": 2000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 19,
+          "deposit": 520000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 520000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 34,
+          "deposit": 1334000,
+          "refundCount": 3,
+          "refund": 106600,
+          "balance": 1227400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 49000,
+          "refundCount": 4,
+          "refund": 96500,
+          "balance": -47500
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 2,
+          "deposit": 13000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 13000
+        }
+      ]
     },
     {
       "name": "요가 1",
-      "paid": 46,
-      "sourcePaid": 46
+      "paid": 45,
+      "sourcePaid": 45,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 41,
+          "deposit": 1920000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1920000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 13,
+          "deposit": 701000,
+          "refundCount": 6,
+          "refund": 278200,
+          "balance": 422800
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 43000,
+          "refundCount": 1,
+          "refund": 45000,
+          "balance": -2000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 36000,
+          "refundCount": 2,
+          "refund": 66600,
+          "balance": -30600
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 27000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 27000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 1,
+          "refund": 15000,
+          "balance": 5000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 15,
+          "deposit": 320000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 320000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 36,
+          "deposit": 1309000,
+          "refundCount": 3,
+          "refund": 33300,
+          "balance": 1275700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 30000,
+          "refundCount": 4,
+          "refund": 80000,
+          "balance": -50000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 10000,
+          "balance": -10000
+        }
+      ]
     },
     {
       "name": "요가 2",
-      "paid": 50,
-      "sourcePaid": 50
+      "paid": 49,
+      "sourcePaid": 49,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 40,
+          "deposit": 2100000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2100000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 9,
+          "deposit": 349000,
+          "refundCount": 6,
+          "refund": 268200,
+          "balance": 80800
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 5,
+          "deposit": 200000,
+          "refundCount": 5,
+          "refund": 231400,
+          "balance": -31400
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": 36600,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 27000,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": 400
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 2,
+          "deposit": 37000,
+          "refundCount": 1,
+          "refund": 25000,
+          "balance": 12000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 19,
+          "deposit": 320000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 320000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 31,
+          "deposit": 1189000,
+          "refundCount": 2,
+          "refund": 36600,
+          "balance": 1152400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 53000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 53000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": -16600
+        }
+      ]
     },
     {
       "name": "댄스스포츠",
       "paid": 19,
-      "sourcePaid": 19
+      "sourcePaid": 19,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 24,
+          "deposit": 1080000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 109000,
+          "refundCount": 3,
+          "refund": 166600,
+          "balance": -57600
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 3,
+          "refund": 86600,
+          "balance": -86600
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 3,
+          "deposit": 54000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 54000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 8,
+          "deposit": 280000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 280000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 14,
+          "deposit": 549000,
+          "refundCount": 3,
+          "refund": 109900,
+          "balance": 439100
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "라인댄스 1",
       "paid": 59,
-      "sourcePaid": 59
+      "sourcePaid": 59,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 42,
+          "deposit": 2280000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2280000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 24,
+          "deposit": 1259000,
+          "refundCount": 5,
+          "refund": 226600,
+          "balance": 1032400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 6,
+          "deposit": 296000,
+          "refundCount": 7,
+          "refund": 256600,
+          "balance": 39400
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 33000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 33000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 27000,
+          "refundCount": 2,
+          "refund": 46600,
+          "balance": -19600
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 15000,
+          "balance": -15000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 16,
+          "deposit": 520000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 520000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 54,
+          "deposit": 2036000,
+          "refundCount": 13,
+          "refund": 452900,
+          "balance": 1583100
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 4,
+          "deposit": 108000,
+          "refundCount": 2,
+          "refund": 46600,
+          "balance": 61400
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 1,
+          "refund": 10000,
+          "balance": 10000
+        }
+      ]
     },
     {
       "name": "라인댄스 2",
       "paid": 54,
-      "sourcePaid": 54
+      "sourcePaid": 54,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 39,
+          "deposit": 2160000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2160000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 12,
+          "deposit": 592000,
+          "refundCount": 4,
+          "refund": 166600,
+          "balance": 425400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 96000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 96000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 3,
+          "refund": 60000,
+          "balance": -60000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 17000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 17000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 10,
+          "deposit": 360000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 360000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 47,
+          "deposit": 1840000,
+          "refundCount": 4,
+          "refund": 146500,
+          "balance": 1693500
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        }
+      ]
     },
     {
       "name": "힐링노래교실",
       "paid": 70,
-      "sourcePaid": 71
+      "sourcePaid": 70,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 63,
+          "deposit": 2580000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2580000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 29,
+          "deposit": 1009000,
+          "refundCount": 11,
+          "refund": 493200,
+          "balance": 515800
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 12,
+          "deposit": 384000,
+          "refundCount": 3,
+          "refund": 45000,
+          "balance": 339000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 8,
+          "deposit": 112000,
+          "refundCount": 3,
+          "refund": 60000,
+          "balance": 52000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 6,
+          "deposit": 167000,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": 140400
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": -16600
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 38,
+          "deposit": 780000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 780000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 42,
+          "deposit": 2185000,
+          "refundCount": 8,
+          "refund": 405000,
+          "balance": 1780000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 45000,
+          "refundCount": 2,
+          "refund": 70000,
+          "balance": -25000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 2,
+          "refund": 41600,
+          "balance": -41600
+        }
+      ]
     },
     {
       "name": "오카리나 초급",
       "paid": 24,
-      "sourcePaid": 25
+      "sourcePaid": 25,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 16,
+          "deposit": 150000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 150000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 2,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 9,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 16,
+          "deposit": 160000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "오카리나 중급",
-      "paid": 25,
-      "sourcePaid": 25
+      "paid": 26,
+      "sourcePaid": 26,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 23,
+          "deposit": 1260000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1260000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 56000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 56000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 2,
+          "deposit": 80000,
+          "refundCount": 1,
+          "refund": 30000,
+          "balance": 50000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 10,
+          "deposit": 360000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 360000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 15,
+          "deposit": 600000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 600000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        }
+      ]
     },
     {
       "name": "오카리나 고급",
       "paid": 38,
-      "sourcePaid": 38
+      "sourcePaid": 38,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 41,
+          "deposit": 2400000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 2340000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 60000,
+          "refundCount": 2,
+          "refund": 106600,
+          "balance": -46600
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 14,
+          "deposit": 520000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 520000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 25,
+          "deposit": 1000000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1000000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": -20000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "생활체조",
       "paid": 58,
-      "sourcePaid": 58
+      "sourcePaid": 58,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 50,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 43,
+          "deposit": null,
+          "refundCount": 20,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 22,
+          "deposit": null,
+          "refundCount": 18,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 3,
+          "deposit": null,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 10,
+          "deposit": null,
+          "refundCount": 14,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 11,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 62,
+          "deposit": null,
+          "refundCount": 18,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 14,
+          "deposit": null,
+          "refundCount": 11,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 3,
+          "deposit": null,
+          "refundCount": 3,
+          "refund": null,
+          "balance": null
+        }
+      ]
     },
     {
       "name": "기타 초중급",
       "paid": 28,
-      "sourcePaid": 28
+      "sourcePaid": 28,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 18,
+          "deposit": 990000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 990000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 6,
+          "deposit": 530000,
+          "refundCount": 2,
+          "refund": 85000,
+          "balance": 445000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 55000,
+          "refundCount": 1,
+          "refund": 45000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 13,
+          "deposit": 280000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 280000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 15,
+          "deposit": 560000,
+          "refundCount": 2,
+          "refund": 33300,
+          "balance": 526700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 23000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 23000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        }
+      ]
     },
     {
       "name": "기타 고급",
       "paid": 37,
-      "sourcePaid": 37
+      "sourcePaid": 37,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 33,
+          "deposit": 2880000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 2880000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 165000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 165000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 45000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 45000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 13,
+          "deposit": 520000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 520000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 24,
+          "deposit": 960000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 960000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "하모니카 초급",
       "paid": 23,
-      "sourcePaid": 23
+      "sourcePaid": 23,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 21,
+          "deposit": 1020000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 7,
+          "deposit": 352000,
+          "refundCount": 4,
+          "refund": 120000,
+          "balance": 232000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 7,
+          "deposit": 240000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 240000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 19,
+          "deposit": 720000,
+          "refundCount": 2,
+          "refund": 40000,
+          "balance": 680000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 2,
+          "refund": 43300,
+          "balance": -13300
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 16000,
+          "refundCount": 1,
+          "refund": 10000,
+          "balance": 6000
+        }
+      ]
     },
     {
       "name": "신빠람 사물 초급",
       "paid": 13,
-      "sourcePaid": 13
+      "sourcePaid": 13,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 15,
+          "deposit": 90000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 90000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 20000,
+          "refundCount": 3,
+          "refund": 10000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 7,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 5,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "신빠람 사물 중급",
       "paid": 25,
-      "sourcePaid": 25
+      "sourcePaid": 25,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 23,
+          "deposit": 180000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 180000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 12,
+          "deposit": 60000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 60000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 13,
+          "deposit": 120000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 120000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "난타 중급",
       "paid": 35,
-      "sourcePaid": 35
+      "sourcePaid": 35,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 28,
+          "deposit": 1560000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1560000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 8,
+          "deposit": 402000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 342000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 50000,
+          "refundCount": 1,
+          "refund": 46600,
+          "balance": 3400
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 40000,
+          "refundCount": 1,
+          "refund": 30000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": -26600
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 9,
+          "deposit": 280000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 280000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 28,
+          "deposit": 1069000,
+          "refundCount": 3,
+          "refund": 66600,
+          "balance": 1002400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 23000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 23000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "캘리그라피 초급",
       "paid": 12,
-      "sourcePaid": 12
+      "sourcePaid": 12,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 10,
+          "deposit": 360000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 4,
+          "deposit": 222000,
+          "refundCount": 1,
+          "refund": 53000,
+          "balance": 169000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 46600,
+          "balance": -46600
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 35000,
+          "balance": -35000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 5,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 10,
+          "deposit": 316000,
+          "refundCount": 3,
+          "refund": 69900,
+          "balance": 246100
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "동양화",
       "paid": 11,
-      "sourcePaid": 11
+      "sourcePaid": 11,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 11,
+          "deposit": 100000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 100000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 4,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 9,
+          "deposit": 90000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        }
+      ]
     },
     {
       "name": "서예",
       "paid": 12,
-      "sourcePaid": 12
+      "sourcePaid": 12,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 15,
+          "deposit": 660000,
+          "refundCount": 2,
+          "refund": 120000,
+          "balance": 540000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 60000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 45000,
+          "balance": -45000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 27000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 27000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 6,
+          "deposit": 40000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 40000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 8,
+          "deposit": 316000,
+          "refundCount": 2,
+          "refund": 36600,
+          "balance": 279400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "힐링수채화",
-      "paid": 13,
-      "sourcePaid": 13
+      "paid": 14,
+      "sourcePaid": 14,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 11,
+          "deposit": 100000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 100000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 20000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 10000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 5,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 9,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        }
+      ]
     },
     {
       "name": "에어로빅",
-      "paid": 60,
-      "sourcePaid": 60
+      "paid": 57,
+      "sourcePaid": 57,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 41,
+          "deposit": 1980000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 1920000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 38,
+          "deposit": 2070000,
+          "refundCount": 7,
+          "refund": 263200,
+          "balance": 1806800
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 89000,
+          "refundCount": 5,
+          "refund": 171600,
+          "balance": -82600
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 36600,
+          "balance": -36600
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": -20000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 2,
+          "refund": 25000,
+          "balance": -25000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 16,
+          "deposit": 400000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 400000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 47,
+          "deposit": 1861000,
+          "refundCount": 4,
+          "refund": 106600,
+          "balance": 1754400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 26000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 2,
+          "deposit": 13000,
+          "refundCount": 5,
+          "refund": 63200,
+          "balance": -50200
+        }
+      ]
     },
     {
       "name": "연필인물화 초급",
       "paid": 12,
-      "sourcePaid": 12
+      "sourcePaid": 12,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 14,
+          "deposit": 720000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 720000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 7,
+          "deposit": 120000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 120000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 6,
+          "deposit": 240000,
+          "refundCount": 1,
+          "refund": 40000,
+          "balance": 200000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 26000,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": 6000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "민화 1",
       "paid": 10,
-      "sourcePaid": 10
+      "sourcePaid": 10,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 12,
+          "deposit": 720000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 720000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 60000,
+          "refundCount": 2,
+          "refund": 116600,
+          "balance": -56600
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 46000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 46000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 40000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 40000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 5,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 5,
+          "deposit": 193000,
+          "refundCount": 1,
+          "refund": 33300,
+          "balance": 159700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "실용영어",
-      "paid": 17,
-      "sourcePaid": 17
+      "paid": 16,
+      "sourcePaid": 16,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 15,
+          "deposit": 600000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 600000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 120000,
+          "refundCount": 1,
+          "refund": 56600,
+          "balance": 63400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 9,
+          "deposit": 346000,
+          "refundCount": 3,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 36600,
+          "balance": -36600
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 20000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 9,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 16,
+          "deposit": 600000,
+          "refundCount": 7,
+          "refund": 183200,
+          "balance": 416800
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 20000,
+          "balance": -20000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": -16600
+        }
+      ]
     },
     {
       "name": "일본어 초급",
-      "paid": 20,
-      "sourcePaid": 20
+      "paid": 21,
+      "sourcePaid": 21,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 17,
+          "deposit": 150000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 150000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 6,
+          "deposit": 40000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 12,
+          "deposit": 90000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 90000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 8,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 2,
+          "deposit": 10000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        }
+      ]
     },
     {
       "name": "한자 초급",
       "paid": 13,
-      "sourcePaid": 13
+      "sourcePaid": 13,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 18,
+          "deposit": 160000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 160000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 3,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 7,
+          "deposit": 70000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 4,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "한문(논어)",
       "paid": 13,
-      "sourcePaid": 13
+      "sourcePaid": 13,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 15,
+          "deposit": 150000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 150000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 10000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 5,
+          "deposit": 50000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 50000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 8,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "컴퓨터 초급",
-      "paid": 19,
-      "sourcePaid": 19
+      "paid": 18,
+      "sourcePaid": 18,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 16,
+          "deposit": 140000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 140000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 5,
+          "deposit": 20000,
+          "refundCount": 3,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 4,
+          "deposit": 40000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 11,
+          "deposit": 70000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 70000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 9,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        }
+      ]
     },
     {
       "name": "스마트폰 중급",
-      "paid": 19,
-      "sourcePaid": 19
+      "paid": 18,
+      "sourcePaid": 18,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 16,
+          "deposit": 780000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 780000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 180000,
+          "refundCount": 2,
+          "refund": 55000,
+          "balance": 125000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 4,
+          "deposit": 146000,
+          "refundCount": 2,
+          "refund": 91600,
+          "balance": 54400
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 33000,
+          "refundCount": 2,
+          "refund": 35000,
+          "balance": -2000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 7,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 14,
+          "deposit": 469000,
+          "refundCount": 2,
+          "refund": 66600,
+          "balance": 402400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": 23300,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 13300,
+          "balance": -13300
+        }
+      ]
     },
     {
       "name": "스마트폰 초급",
-      "paid": 19,
-      "sourcePaid": 19
+      "paid": 20,
+      "sourcePaid": 20,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 13,
+          "deposit": 480000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 480000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 8,
+          "deposit": 289000,
+          "refundCount": 1,
+          "refund": 56600,
+          "balance": 232400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 3,
+          "deposit": 43000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 2,
+          "deposit": 36000,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 2,
+          "deposit": 23000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 23000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 8,
+          "deposit": 80000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 80000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 12,
+          "deposit": 476000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 476000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 13000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 13000
+        }
+      ]
     },
     {
       "name": "컴퓨터 활용",
-      "paid": 19,
-      "sourcePaid": 19
+      "paid": 18,
+      "sourcePaid": 18,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 16,
+          "deposit": 780000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 780000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": null,
+          "refundCount": 3,
+          "refund": 173200,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 7,
+          "deposit": 160000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 160000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 12,
+          "deposit": 480000,
+          "refundCount": 1,
+          "refund": 33300,
+          "balance": 446700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "풀잎합창단",
       "paid": 40,
-      "sourcePaid": 40
+      "sourcePaid": 40,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 31,
+          "deposit": 1680000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1680000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 6,
+          "deposit": 356000,
+          "refundCount": 3,
+          "refund": 166600,
+          "balance": 189400
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 96000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 2,
+          "deposit": 33000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 33000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 6,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 35,
+          "deposit": 1352000,
+          "refundCount": 1,
+          "refund": 40000,
+          "balance": 1312000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "하모니카 중급",
       "paid": 26,
-      "sourcePaid": 26
+      "sourcePaid": 26,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 27,
+          "deposit": 1560000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1560000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 60000,
+          "refundCount": 1,
+          "refund": 50000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 2,
+          "deposit": 40000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 40000
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 12,
+          "deposit": 440000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 440000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 17,
+          "deposit": 676000,
+          "refundCount": 4,
+          "refund": 152600,
+          "balance": 523400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 30000
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "민화 2",
       "paid": 7,
-      "sourcePaid": 7
+      "sourcePaid": 7,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 5,
+          "deposit": 300000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 300000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 180000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 180000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 43000,
+          "refundCount": 3,
+          "refund": 133200,
+          "balance": -90200
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 30000,
+          "balance": -30000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 5,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 3,
+          "deposit": 120000,
+          "refundCount": 1,
+          "refund": 40000,
+          "balance": 80000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "연필인물화 중급",
       "paid": 15,
-      "sourcePaid": 15
+      "sourcePaid": 15,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 13,
+          "deposit": 660000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 660000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 113000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 113000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 46600,
+          "balance": -46600
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 3,
+          "deposit": 120000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 120000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 13,
+          "deposit": 513000,
+          "refundCount": 1,
+          "refund": 33300,
+          "balance": 479700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "캘리그라피 중급",
-      "paid": 9,
-      "sourcePaid": 9
+      "paid": 10,
+      "sourcePaid": 10,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 14,
+          "deposit": 660000,
+          "refundCount": 1,
+          "refund": 60000,
+          "balance": 600000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 3,
+          "refund": 110000,
+          "balance": -110000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 4,
+          "deposit": 120000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 120000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 6,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": 3400
+        }
+      ]
     },
     {
       "name": "우쿨렐레",
-      "paid": 21,
-      "sourcePaid": 21
+      "paid": 20,
+      "sourcePaid": 20,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 19,
+          "deposit": 960000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 960000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 1,
+          "deposit": 60000,
+          "refundCount": 1,
+          "refund": 50000,
+          "balance": 10000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 50000,
+          "refundCount": 2,
+          "refund": 80000,
+          "balance": -30000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 8,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 13,
+          "deposit": 520000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 520000
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 20000,
+          "refundCount": 2,
+          "refund": 29900,
+          "balance": -9900
+        }
+      ]
     },
     {
       "name": "건강100세 운동교실",
-      "paid": 80,
-      "sourcePaid": 80
+      "paid": 78,
+      "sourcePaid": 80,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 81,
+          "deposit": null,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 4,
+          "deposit": null,
+          "refundCount": 4,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 3,
+          "deposit": null,
+          "refundCount": 3,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 80,
+          "deposit": null,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": null
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 2,
+          "deposit": null,
+          "refundCount": 2,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "가락장구",
       "paid": 29,
-      "sourcePaid": 29
+      "sourcePaid": 29,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 26,
+          "deposit": 1320000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 1320000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 3,
+          "deposit": 109000,
+          "refundCount": 3,
+          "refund": 110000,
+          "balance": -1000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 3,
+          "deposit": null,
+          "refundCount": 3,
+          "refund": 45000,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 1,
+          "deposit": 33000,
+          "refundCount": 3,
+          "refund": 103200,
+          "balance": -70200
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": 3400
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 9,
+          "deposit": 240000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 240000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 21,
+          "deposit": 800000,
+          "refundCount": 1,
+          "refund": 33300,
+          "balance": 766700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 1,
+          "deposit": 30000,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": 3400
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        }
+      ]
     },
     {
       "name": "숟가락 난타",
-      "paid": 14,
-      "sourcePaid": 14
+      "paid": 15,
+      "sourcePaid": 15,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 24,
+          "deposit": 960000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 960000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 6,
+          "deposit": 120000,
+          "refundCount": 2,
+          "refund": 100000,
+          "balance": 20000
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 2,
+          "deposit": 46000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 2,
+          "deposit": 40000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 8,
+          "deposit": 240000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 240000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 9,
+          "deposit": 360000,
+          "refundCount": 2,
+          "refund": 66600,
+          "balance": 293400
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 26600,
+          "balance": -26600
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 1,
+          "deposit": 16000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 16000
+        }
+      ]
     },
     {
       "name": "금빛스케치",
-      "paid": 14,
-      "sourcePaid": 14
+      "paid": 13,
+      "sourcePaid": 13,
+      "months": [
+        {
+          "month": "2026-01",
+          "depositCount": 12,
+          "deposit": 600000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 600000
+        },
+        {
+          "month": "2026-02",
+          "depositCount": 2,
+          "deposit": 116000,
+          "refundCount": 1,
+          "refund": null,
+          "balance": null
+        },
+        {
+          "month": "2026-03",
+          "depositCount": 1,
+          "deposit": 46000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 46000
+        },
+        {
+          "month": "2026-04",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 30000,
+          "balance": -30000
+        },
+        {
+          "month": "2026-05",
+          "depositCount": 1,
+          "deposit": 27000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 27000
+        },
+        {
+          "month": "2026-06",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-07",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-08",
+          "depositCount": 6,
+          "deposit": 200000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 200000
+        },
+        {
+          "month": "2026-09",
+          "depositCount": 10,
+          "deposit": 393000,
+          "refundCount": 2,
+          "refund": 73300,
+          "balance": 319700
+        },
+        {
+          "month": "2026-10",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 0
+        },
+        {
+          "month": "2026-11",
+          "depositCount": 0,
+          "deposit": 0,
+          "refundCount": 1,
+          "refund": 16600,
+          "balance": -16600
+        }
+      ]
     }
   ],
   "reconciliation": [
     {
       "name": "난타 초급",
-      "paid": 32,
-      "sourcePaid": 31
-    },
-    {
-      "name": "힐링노래교실",
-      "paid": 70,
-      "sourcePaid": 71
+      "paid": 33,
+      "sourcePaid": 32
     },
     {
       "name": "오카리나 초급",
       "paid": 24,
       "sourcePaid": 25
+    },
+    {
+      "name": "건강100세 운동교실",
+      "paid": 78,
+      "sourcePaid": 80
     }
   ],
   "verification": {
@@ -329,7 +4379,7 @@
     },
     {
       "month": "2026-09",
-      "depositCount": 877,
+      "depositCount": 876,
       "deposit": 28648000,
       "refundCount": 105,
       "refund": 2652600
@@ -343,18 +4393,20 @@
     },
     {
       "month": "2026-11",
-      "depositCount": 6,
-      "deposit": 100000,
-      "refundCount": 6,
-      "refund": 74800
+      "depositCount": 22,
+      "deposit": 241000,
+      "refundCount": 24,
+      "refund": 257700
     }
   ],
   "paymentRange": [
     "2026-01-26",
-    "2026-11-03"
+    "2026-11-27"
   ],
   "refundRange": [
     "2026-01-27",
-    "2026-11-04"
-  ]
+    "2026-11-30"
+  ],
+  "attendanceEvidenceAsOf": "2026-11-04",
+  "coverageNote": "이번 PDF에는 개강·종강 열이 없어 기존 기록은 이전에 검증한 강좌 기간을 연결하고, 새 하반기 중도 등록은 사용자 확인 운영기간 9.7~12.18 및 입금일부터 포함하는 규칙을 적용했습니다. 출석 검증 자료는 11.4 기준 유지."
 }

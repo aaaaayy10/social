@@ -687,9 +687,9 @@
         "name": "금빛스케치",
         "depositCount": 32,
         "deposit": 1382000,
-        "count": 4,
-        "refund": 103300,
-        "balance": 1278700
+        "count": 5,
+        "refund": 119900,
+        "balance": 1262100
       }
     },
     {
@@ -1219,11 +1219,11 @@
       },
       "refundReport": {
         "name": "난타 초급",
-        "depositCount": 65,
-        "deposit": 570000,
+        "depositCount": 66,
+        "deposit": 580000,
         "count": 6,
         "refund": null,
-        "balance": 570000
+        "balance": 580000
       }
     },
     {
@@ -1598,11 +1598,11 @@
       },
       "refundReport": {
         "name": "라인댄스 1",
-        "depositCount": 148,
-        "deposit": 6559000,
-        "count": 30,
-        "refund": 1044300,
-        "balance": 5514700
+        "depositCount": 149,
+        "deposit": 6579000,
+        "count": 31,
+        "refund": 1054300,
+        "balance": 5524700
       }
     },
     {
@@ -2111,9 +2111,9 @@
       },
       "refundReport": {
         "name": "생활체조",
-        "depositCount": 216,
+        "depositCount": 219,
         "deposit": null,
-        "count": 85,
+        "count": 88,
         "refund": null,
         "balance": null
       }
@@ -2359,11 +2359,11 @@
       },
       "refundReport": {
         "name": "숟가락 난타",
-        "depositCount": 51,
-        "deposit": 1766000,
+        "depositCount": 52,
+        "deposit": 1782000,
         "count": 7,
         "refund": 193200,
-        "balance": 1572800
+        "balance": 1588800
       }
     },
     {
@@ -2497,9 +2497,9 @@
         "name": "스마트폰 중급",
         "depositCount": 46,
         "deposit": 1688000,
-        "count": 9,
-        "refund": 271500,
-        "balance": 1416500
+        "count": 10,
+        "refund": 284800,
+        "balance": 1403200
       }
     },
     {
@@ -2630,11 +2630,11 @@
       },
       "refundReport": {
         "name": "스마트폰 초급",
-        "depositCount": 48,
-        "deposit": 1427000,
+        "depositCount": 49,
+        "deposit": 1440000,
         "count": 6,
         "refund": 56600,
-        "balance": 1370400
+        "balance": 1383400
       }
     },
     {
@@ -2995,9 +2995,9 @@
         "name": "실용영어",
         "depositCount": 53,
         "deposit": 1886000,
-        "count": 13,
-        "refund": 296400,
-        "balance": 1589600
+        "count": 14,
+        "refund": 313000,
+        "balance": 1573000
       }
     },
     {
@@ -3118,11 +3118,11 @@
       },
       "refundReport": {
         "name": "에어로빅",
-        "depositCount": 146,
-        "deposit": 6426000,
-        "count": 22,
-        "refund": 683000,
-        "balance": 5743000
+        "depositCount": 148,
+        "deposit": 6439000,
+        "count": 27,
+        "refund": 746200,
+        "balance": 5692800
       }
     },
     {
@@ -3582,7 +3582,7 @@
       },
       "refundReport": {
         "name": "오카리나 중급",
-        "depositCount": 52,
+        "depositCount": 53,
         "deposit": 2406000,
         "count": 1,
         "refund": 30000,
@@ -3843,9 +3843,9 @@
         "name": "요가 1",
         "depositCount": 111,
         "deposit": 4406000,
-        "count": 17,
-        "refund": 518100,
-        "balance": 3887900
+        "count": 18,
+        "refund": 528100,
+        "balance": 3877900
       }
     },
     {
@@ -3991,9 +3991,9 @@
         "name": "요가 2",
         "depositCount": 110,
         "deposit": 4275000,
-        "count": 16,
-        "refund": 624400,
-        "balance": 3650600
+        "count": 17,
+        "refund": 641000,
+        "balance": 3634000
       }
     },
     {
@@ -4116,9 +4116,9 @@
         "name": "우쿨렐레",
         "depositCount": 43,
         "deposit": 1810000,
-        "count": 4,
-        "refund": 146600,
-        "balance": 1663400
+        "count": 5,
+        "refund": 159900,
+        "balance": 1650100
       }
     },
     {
@@ -4239,11 +4239,11 @@
       },
       "refundReport": {
         "name": "일본어 초급",
-        "depositCount": 50,
-        "deposit": 400000,
+        "depositCount": 51,
+        "deposit": 410000,
         "count": 7,
         "refund": null,
-        "balance": 400000
+        "balance": 410000
       }
     },
     {
@@ -4323,7 +4323,7 @@
         "name": "찾아가는 시니어 디지털 스쿨",
         "depositCount": 20,
         "deposit": null,
-        "count": null,
+        "count": 0,
         "refund": null,
         "balance": null
       }
@@ -4499,11 +4499,11 @@
       },
       "refundReport": {
         "name": "캘리그라피 중급",
-        "depositCount": 24,
-        "deposit": 980000,
+        "depositCount": 25,
+        "deposit": 1000000,
         "count": 5,
         "refund": 186600,
-        "balance": 793400
+        "balance": 813400
       }
     },
     {
@@ -4742,7 +4742,7 @@
         "name": "컴퓨터 초급",
         "depositCount": 46,
         "deposit": 350000,
-        "count": 6,
+        "count": 7,
         "refund": null,
         "balance": 350000
       }
@@ -4854,7 +4854,7 @@
       },
       "refundReport": {
         "name": "컴퓨터 활용",
-        "depositCount": 39,
+        "depositCount": 38,
         "deposit": 1420000,
         "count": 6,
         "refund": 206500,
@@ -5106,9 +5106,9 @@
         "name": "필라테스 1",
         "depositCount": 95,
         "deposit": 4136000,
-        "count": 11,
-        "refund": 333300,
-        "balance": 3802700
+        "count": 12,
+        "refund": 346600,
+        "balance": 3789400
       }
     },
     {
@@ -5243,11 +5243,11 @@
       },
       "refundReport": {
         "name": "필라테스 2",
-        "depositCount": 117,
-        "deposit": 5201000,
+        "depositCount": 119,
+        "deposit": 5214000,
         "count": 20,
         "refund": 841100,
-        "balance": 4359900
+        "balance": 4372900
       }
     },
     {
@@ -5505,11 +5505,11 @@
       },
       "refundReport": {
         "name": "하모니카 초급",
-        "depositCount": 57,
-        "deposit": 2432000,
-        "count": 9,
-        "refund": 203300,
-        "balance": 2228700
+        "depositCount": 58,
+        "deposit": 2448000,
+        "count": 10,
+        "refund": 213300,
+        "balance": 2234700
       }
     },
     {
@@ -6035,37 +6035,37 @@
       },
       "refundReport": {
         "name": "힐링수채화",
-        "depositCount": 32,
-        "deposit": 280000,
+        "depositCount": 33,
+        "deposit": 290000,
         "count": 5,
         "refund": null,
-        "balance": 280000
+        "balance": 290000
       }
     }
   ],
   "refundReport": {
-    "source": "11. 4. 기준 환불, 수납 금액.pdf",
-    "sourceSha256": "a11a160c65087587f633f5ead07852a5a8c44f04828c8fb829583ce16b0b968b",
-    "sourcePages": 1,
-    "periodStart": null,
-    "periodEnd": "2026-11-04",
-    "periodLabel": "2026.11.04 기준 · 집계 시작일 원본 미표기",
+    "source": "수납 세부 내역(11. 30. 기준).pdf / 환불 세부 내역(11. 30. 기준).pdf",
+    "sourceSha256": "6c66efbf29dc927aa9c3b84d5d3d591f7604cf9d19be6312a101fad70510f04d",
+    "sourcePages": 87,
+    "periodStart": "2026-01-26",
+    "periodEnd": "2026-11-30",
+    "periodLabel": "2026.01.26~11.30 수납·환불 세부 명부 누계",
     "totals": {
       "name": "전체합계:",
-      "depositCount": 3170,
-      "deposit": 102022000,
-      "count": 457,
-      "refund": 10621200,
-      "balance": 91400800
+      "depositCount": 3185,
+      "deposit": 102163000,
+      "count": 475,
+      "refund": 10804100,
+      "balance": 91358900
     },
     "programs": [
       {
         "name": "난타 초급",
-        "depositCount": 65,
-        "deposit": 570000,
+        "depositCount": 66,
+        "deposit": 580000,
         "count": 6,
         "refund": null,
-        "balance": 570000
+        "balance": 580000
       },
       {
         "name": "건강체조",
@@ -6079,33 +6079,33 @@
         "name": "필라테스 1",
         "depositCount": 95,
         "deposit": 4136000,
-        "count": 11,
-        "refund": 333300,
-        "balance": 3802700
+        "count": 12,
+        "refund": 346600,
+        "balance": 3789400
       },
       {
         "name": "필라테스 2",
-        "depositCount": 117,
-        "deposit": 5201000,
+        "depositCount": 119,
+        "deposit": 5214000,
         "count": 20,
         "refund": 841100,
-        "balance": 4359900
+        "balance": 4372900
       },
       {
         "name": "요가 1",
         "depositCount": 111,
         "deposit": 4406000,
-        "count": 17,
-        "refund": 518100,
-        "balance": 3887900
+        "count": 18,
+        "refund": 528100,
+        "balance": 3877900
       },
       {
         "name": "요가 2",
         "depositCount": 110,
         "deposit": 4275000,
-        "count": 16,
-        "refund": 624400,
-        "balance": 3650600
+        "count": 17,
+        "refund": 641000,
+        "balance": 3634000
       },
       {
         "name": "댄스스포츠",
@@ -6117,11 +6117,11 @@
       },
       {
         "name": "라인댄스 1",
-        "depositCount": 148,
-        "deposit": 6559000,
-        "count": 30,
-        "refund": 1044300,
-        "balance": 5514700
+        "depositCount": 149,
+        "deposit": 6579000,
+        "count": 31,
+        "refund": 1054300,
+        "balance": 5524700
       },
       {
         "name": "라인댄스 2",
@@ -6141,7 +6141,7 @@
       },
       {
         "name": "오카리나 중급",
-        "depositCount": 52,
+        "depositCount": 53,
         "deposit": 2406000,
         "count": 1,
         "refund": 30000,
@@ -6165,9 +6165,9 @@
       },
       {
         "name": "생활체조",
-        "depositCount": 216,
+        "depositCount": 219,
         "deposit": null,
-        "count": 85,
+        "count": 88,
         "refund": null,
         "balance": null
       },
@@ -6189,11 +6189,11 @@
       },
       {
         "name": "하모니카 초급",
-        "depositCount": 57,
-        "deposit": 2432000,
-        "count": 9,
-        "refund": 203300,
-        "balance": 2228700
+        "depositCount": 58,
+        "deposit": 2448000,
+        "count": 10,
+        "refund": 213300,
+        "balance": 2234700
       },
       {
         "name": "신빠람 사물 초급",
@@ -6247,17 +6247,17 @@
         "name": "금빛스케치",
         "depositCount": 32,
         "deposit": 1382000,
-        "count": 4,
-        "refund": 103300,
-        "balance": 1278700
+        "count": 5,
+        "refund": 119900,
+        "balance": 1262100
       },
       {
         "name": "에어로빅",
-        "depositCount": 146,
-        "deposit": 6426000,
-        "count": 22,
-        "refund": 683000,
-        "balance": 5743000
+        "depositCount": 148,
+        "deposit": 6439000,
+        "count": 27,
+        "refund": 746200,
+        "balance": 5692800
       },
       {
         "name": "연필인물화 초급",
@@ -6279,17 +6279,17 @@
         "name": "실용영어",
         "depositCount": 53,
         "deposit": 1886000,
-        "count": 13,
-        "refund": 296400,
-        "balance": 1589600
+        "count": 14,
+        "refund": 313000,
+        "balance": 1573000
       },
       {
         "name": "일본어 초급",
-        "depositCount": 50,
-        "deposit": 400000,
+        "depositCount": 51,
+        "deposit": 410000,
         "count": 7,
         "refund": null,
-        "balance": 400000
+        "balance": 410000
       },
       {
         "name": "한자 초급",
@@ -6311,7 +6311,7 @@
         "name": "컴퓨터 초급",
         "depositCount": 46,
         "deposit": 350000,
-        "count": 6,
+        "count": 7,
         "refund": null,
         "balance": 350000
       },
@@ -6319,21 +6319,21 @@
         "name": "스마트폰 중급",
         "depositCount": 46,
         "deposit": 1688000,
-        "count": 9,
-        "refund": 271500,
-        "balance": 1416500
+        "count": 10,
+        "refund": 284800,
+        "balance": 1403200
       },
       {
         "name": "스마트폰 초급",
-        "depositCount": 48,
-        "deposit": 1427000,
+        "depositCount": 49,
+        "deposit": 1440000,
         "count": 6,
         "refund": 56600,
-        "balance": 1370400
+        "balance": 1383400
       },
       {
         "name": "컴퓨터 활용",
-        "depositCount": 39,
+        "depositCount": 38,
         "deposit": 1420000,
         "count": 6,
         "refund": 206500,
@@ -6359,7 +6359,7 @@
         "name": "찾아가는 시니어 디지털 스쿨",
         "depositCount": 20,
         "deposit": null,
-        "count": null,
+        "count": 0,
         "refund": null,
         "balance": null
       },
@@ -6381,27 +6381,27 @@
       },
       {
         "name": "캘리그라피 중급",
-        "depositCount": 24,
-        "deposit": 980000,
+        "depositCount": 25,
+        "deposit": 1000000,
         "count": 5,
         "refund": 186600,
-        "balance": 793400
+        "balance": 813400
       },
       {
         "name": "힐링수채화",
-        "depositCount": 32,
-        "deposit": 280000,
+        "depositCount": 33,
+        "deposit": 290000,
         "count": 5,
         "refund": null,
-        "balance": 280000
+        "balance": 290000
       },
       {
         "name": "우쿨렐레",
         "depositCount": 43,
         "deposit": 1810000,
-        "count": 4,
-        "refund": 146600,
-        "balance": 1663400
+        "count": 5,
+        "refund": 159900,
+        "balance": 1650100
       },
       {
         "name": "건강100세 운동교실",
@@ -6421,12 +6421,23 @@
       },
       {
         "name": "숟가락 난타",
-        "depositCount": 51,
-        "deposit": 1766000,
+        "depositCount": 52,
+        "deposit": 1782000,
         "count": 7,
         "refund": 193200,
-        "balance": 1572800
+        "balance": 1588800
       }
-    ]
+    ],
+    "sources": [
+      {
+        "name": "수납 세부 내역(11. 30. 기준).pdf",
+        "sha256": "a3442241f1cee80aaad36240c4b57ca4d4843c05292c6eda244d0c48b90c3954"
+      },
+      {
+        "name": "환불 세부 내역(11. 30. 기준).pdf",
+        "sha256": "2c3580ed952b19bac1674f00502e9b25f25573160f971beb36dea94506e9e463"
+      }
+    ],
+    "amountBasis": "수납은 입금액, 환불은 환불액 열을 각각 합산. 프로그램별·전체·거래월별 일치 검증. 빈칸을 임의 0원으로 표시하지 않음."
   }
 }

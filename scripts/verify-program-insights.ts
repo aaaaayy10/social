@@ -50,7 +50,7 @@ for (const item of all.items) {
 }
 const demand = all.items.find((i) => i.category === "신청·대기")!;
 assert.ok(demand.facts.join(" ").includes("스마트폰 초급"));
-assert.ok(demand.facts.join(" ").includes("39건"));
+assert.ok(demand.facts.join(" ").includes("37건"));
 assert.ok(demand.basis.includes("고유 대기자 수 아님"));
 const gender = all.items.find((i) => i.category === "성별")!;
 assert.equal(all.genderFieldUse.totals.male, 403);
@@ -114,13 +114,13 @@ assert.ok(
   all.items
     .find((i) => i.category === "중복 수강")!
     .facts.join(" ")
-    .includes("20명"),
+    .includes("18명"),
 );
 assert.ok(
   all.items
     .find((i) => i.category === "프로그램 분야")!
     .facts.join(" ")
-    .includes("92명"),
+    .includes("93명"),
 );
 assert.ok(
   all.items
@@ -174,7 +174,7 @@ assert.equal(base.summary.attended, 43175);
 assert.equal(base.summary.expected, 58989);
 const report = buildProgramAnalysisInsightReport(all);
 assert.ok(report.includes("A4 landscape"));
-assert.ok(report.includes("39건"));
+assert.ok(report.includes("37건"));
 assert.ok(report.includes("외부 AI 모델 미사용"));
 for (const prohibited of [
   "담당자 검토 의견",
@@ -215,10 +215,10 @@ console.log(
   }),
 );
 
-assert.equal(all.asOf,'2026-11-06');
+assert.equal(all.asOf,'2026-11-30');
 assert.equal(base.characteristics.combinationValid,true);
-assert.equal(base.characteristics.combinations.asOf,'2026-11-04');
-assert.ok(all.items.find(item=>item.category==='신청·대기')!.source==='수강신청프로그램현황.pdf');
+assert.equal(base.characteristics.combinations.asOf,'2026-11-30');
+assert.ok(all.items.find(item=>item.category==='신청·대기')!.source==='11. 30.수강신청프로그램현황.pdf');
 
 // Requested demand/EBG cards retain actual source scopes and never infer a trend or wait-list demographics.
 assert.equal(all.items.length,8);
@@ -226,11 +226,11 @@ assert.equal(january.items.length,6);
 assert.equal(all.items[1].id,'demand-health-pattern');
 assert.equal(all.items[2].id,'participation-song-ebg');
 assert.ok(!all.items.some(item=>item.id.startsWith('volume-')));
-assert.ok(demand.programs.includes('컴퓨터 초급')&&demand.programs.includes('컴퓨터 활용'));
+assert.ok(!demand.programs.includes('컴퓨터 초급')&&demand.programs.includes('컴퓨터 활용'));
 assert.ok(demand.basis.includes('시계열'));
 assert.ok(!demand.insight.includes('점점'));
 const health=all.items[1];
-for(const value of ['213/296건','72.0%','91.1%','76.4세','98.8%','75.7세'])assert.ok(health.facts.join(' ').includes(value));
+for(const value of ['197/265건','74.3%','91.1%','76.4세','98.8%','75.7세'])assert.ok(health.facts.join(' ').includes(value));
 assert.ok(health.basis.includes('9/11강좌'));
 assert.ok(health.basis.includes('대기자 명부 아님'));
 assert.ok(health.basis.includes('모든 강좌가 평균 75세 이상인 것은 아님'));

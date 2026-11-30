@@ -28,7 +28,7 @@ export function ProgramOverviewDashboard() {
   return <section aria-label="프로그램 운영 요약 대시보드" className="space-y-5">
     <StatsGrid className="grid-cols-2 xl:grid-cols-4">
       <StatCard label="운영 프로그램" value={`${programMetrics.programs}개`} description="RF 10개 · 수기 35개" tone="brand" />
-      <StatCard label={metricDefinitions.paidUnique} value={`${number(programMetrics.currentPaidUnique)}명`} description="11월 4일 유효 수납 명부 · 강좌 간 중복 제외" />
+      <StatCard label={metricDefinitions.paidUnique} value={`${number(programMetrics.currentPaidUnique)}명`} description={`${programMetrics.ledgerAsOf} 유효 수납 명부 · 강좌 간 중복 제외`} />
       <StatCard label={metricDefinitions.registrations} value={`${number(programMetrics.totals.applications)}건`} description={`강좌 간 중복 포함 · ${programMetrics.asOf} 현황표`} />
       <Link href="/dashboard/revenues" className="rounded-2xl focus-visible:outline-2 focus-visible:outline-ring"><StatCard label="관리 필요 · 미완료" value={management ? `${management.pending}건` : failed ? "조회 실패" : "조회 중"} description={management ? `전체 ${management.total}건 · 상세 확인 →` : "관리 필요에서 다시 확인 →"} tone="warning" /></Link>
     </StatsGrid>
@@ -49,6 +49,6 @@ export function ProgramOverviewDashboard() {
         </AnalysisPanel>
       </div>
     </div>
-    <p className="text-xs leading-6 text-muted-foreground">자료별 기준: 등록·대기·수납·환불 건수는 11월 6일 현황표입니다. 실인원·성별·연령과 금액은 11월 4일 자료를 유지하며, 참여 연인원과 출석 대상 건수는 기존 날짜별 기록을 유지합니다. 현황표만으로 개인별 수납자 변경을 추정하지 않습니다.</p>
+    <p className="text-xs leading-6 text-muted-foreground">자료별 기준: 등록·대기·수납·환불 현황은 {programMetrics.asOf} 현황표, 수납 실인원·금액은 {programMetrics.ledgerAsOf} 세부 명부입니다. 성별·연령과 실제 출석은 11월 4일 자료 범위를 유지합니다. 최신 현황표와 명부의 차이는 구분하며 현재 수납 인원으로 과거 출석 대상을 추정하지 않습니다.</p>
   </section>;
 }

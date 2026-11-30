@@ -1,22 +1,22 @@
 {
-  "asOf": "2026-11-06",
-  "source": "수강신청프로그램현황.pdf",
-  "uniqueRegistrants": 945,
+  "asOf": "2026-11-30",
+  "source": "11. 30.수강신청프로그램현황.pdf",
+  "uniqueRegistrants": null,
   "programs": [
     {
       "id": "course-1",
       "name": "난타 초급",
-      "capacity": 31,
+      "capacity": 32,
       "waiting": 0,
-      "applications": 31,
-      "paid": 31,
+      "applications": 32,
+      "paid": 32,
       "refunds": 2
     },
     {
       "id": "course-2",
       "name": "건강체조",
       "capacity": 60,
-      "waiting": 50,
+      "waiting": 48,
       "applications": 59,
       "paid": 59,
       "refunds": 3
@@ -26,17 +26,17 @@
       "name": "필라테스 1",
       "capacity": 50,
       "waiting": null,
-      "applications": 43,
-      "paid": 42,
-      "refunds": 5
+      "applications": 42,
+      "paid": 41,
+      "refunds": 6
     },
     {
       "id": "course-4",
       "name": "필라테스 2",
       "capacity": 50,
-      "waiting": 5,
+      "waiting": 3,
       "applications": 50,
-      "paid": 48,
+      "paid": 50,
       "refunds": 7
     },
     {
@@ -44,15 +44,15 @@
       "name": "요가 1",
       "capacity": 50,
       "waiting": 0,
-      "applications": 46,
-      "paid": 46,
-      "refunds": 7
+      "applications": 45,
+      "paid": 45,
+      "refunds": 8
     },
     {
       "id": "course-6",
       "name": "요가 2",
       "capacity": 50,
-      "waiting": 5,
+      "waiting": 3,
       "applications": 49,
       "paid": 49,
       "refunds": 3
@@ -70,10 +70,10 @@
       "id": "course-8",
       "name": "라인댄스 1",
       "capacity": 60,
-      "waiting": 5,
+      "waiting": 4,
       "applications": 59,
       "paid": 59,
-      "refunds": 15
+      "refunds": 16
     },
     {
       "id": "course-9",
@@ -107,8 +107,8 @@
       "name": "오카리나 중급",
       "capacity": 40,
       "waiting": null,
-      "applications": 25,
-      "paid": 25,
+      "applications": 26,
+      "paid": 26,
       "refunds": null
     },
     {
@@ -124,10 +124,10 @@
       "id": "course-14",
       "name": "생활체조",
       "capacity": 60,
-      "waiting": 74,
-      "applications": 56,
-      "paid": 56,
-      "refunds": 31
+      "waiting": 69,
+      "applications": 58,
+      "paid": 58,
+      "refunds": 32
     },
     {
       "id": "course-15",
@@ -151,10 +151,10 @@
       "id": "course-17",
       "name": "하모니카 초급",
       "capacity": 25,
-      "waiting": 7,
-      "applications": 24,
+      "waiting": 5,
+      "applications": 23,
       "paid": 23,
-      "refunds": 4
+      "refunds": 5
     },
     {
       "id": "course-18",
@@ -214,19 +214,19 @@
       "id": "course-24",
       "name": "힐링수채화",
       "capacity": 14,
-      "waiting": 9,
-      "applications": 13,
-      "paid": 13,
+      "waiting": 7,
+      "applications": 14,
+      "paid": 14,
       "refunds": 2
     },
     {
       "id": "course-25",
       "name": "에어로빅",
       "capacity": 60,
-      "waiting": 29,
-      "applications": 60,
-      "paid": 60,
-      "refunds": 5
+      "waiting": 25,
+      "applications": 57,
+      "paid": 57,
+      "refunds": 10
     },
     {
       "id": "course-26",
@@ -259,9 +259,9 @@
       "id": "course-29",
       "name": "일본어 초급",
       "capacity": 21,
-      "waiting": 11,
-      "applications": 20,
-      "paid": 20,
+      "waiting": 9,
+      "applications": 21,
+      "paid": 21,
       "refunds": 2
     },
     {
@@ -286,36 +286,36 @@
       "id": "course-32",
       "name": "컴퓨터 초급",
       "capacity": 20,
-      "waiting": 3,
-      "applications": 20,
-      "paid": 19,
-      "refunds": 1
+      "waiting": 0,
+      "applications": 18,
+      "paid": 18,
+      "refunds": 2
     },
     {
       "id": "course-33",
       "name": "스마트폰 중급",
       "capacity": 20,
       "waiting": 0,
-      "applications": 19,
-      "paid": 19,
-      "refunds": 3
+      "applications": 18,
+      "paid": 18,
+      "refunds": 4
     },
     {
       "id": "course-34",
       "name": "스마트폰 초급",
       "capacity": 20,
-      "waiting": 39,
+      "waiting": 37,
       "applications": 20,
-      "paid": 19,
+      "paid": 20,
       "refunds": 1
     },
     {
       "id": "course-35",
       "name": "컴퓨터 활용",
       "capacity": 20,
-      "waiting": 3,
-      "applications": 19,
-      "paid": 19,
+      "waiting": 1,
+      "applications": 18,
+      "paid": 18,
       "refunds": 1
     },
     {
@@ -368,9 +368,9 @@
       "name": "우쿨렐레",
       "capacity": 30,
       "waiting": null,
-      "applications": 21,
-      "paid": 21,
-      "refunds": 1
+      "applications": 20,
+      "paid": 20,
+      "refunds": 2
     },
     {
       "id": "course-42",
@@ -384,9 +384,9 @@
     {
       "id": "course-43",
       "name": "가락장구",
-      "capacity": 30,
-      "waiting": 1,
-      "applications": 30,
+      "capacity": 31,
+      "waiting": 0,
+      "applications": 29,
       "paid": 29,
       "refunds": 2
     },
@@ -395,18 +395,18 @@
       "name": "숟가락 난타",
       "capacity": 40,
       "waiting": null,
-      "applications": 14,
-      "paid": 14,
+      "applications": 15,
+      "paid": 15,
       "refunds": 3
     },
     {
       "id": "course-45",
       "name": "금빛스케치",
       "capacity": 14,
-      "waiting": 5,
-      "applications": 14,
-      "paid": 14,
-      "refunds": 2
+      "waiting": 4,
+      "applications": 13,
+      "paid": 13,
+      "refunds": 3
     }
   ],
   "rosterAsOf": "2026-11-04",
@@ -417,10 +417,10 @@
   "rosterProgramEnrollments": 1810,
   "rosterProgramCount": 47,
   "paidReconciliation": {
-    "asOf": "2026-11-04",
+    "asOf": "2026-11-30",
     "source": [
-      "수납 세부 내역(시기별 수강 인원 파악용).pdf",
-      "환불세부 내역(시기별 수강 인원 파악용).pdf"
+      "수납 세부 내역(11. 30. 기준).pdf",
+      "환불 세부 내역(11. 30. 기준).pdf"
     ],
     "rules": {
       "start": "입금일과 개강일 중 늦은 날부터 포함",
@@ -431,27 +431,28 @@
     "changes": [
       {
         "name": "난타 초급",
-        "paid": 32,
-        "sourcePaid": 31
-      },
-      {
-        "name": "힐링노래교실",
-        "paid": 70,
-        "sourcePaid": 71
+        "paid": 33,
+        "sourcePaid": 32
       },
       {
         "name": "오카리나 초급",
         "paid": 24,
         "sourcePaid": 25
+      },
+      {
+        "name": "건강100세 운동교실",
+        "paid": 78,
+        "sourcePaid": 80
       }
-    ]
+    ],
+    "comparisonOnly": true
   },
-  "sourceSha256": "7ae8162eb073e730e2f4659888820a13bcb75cb5589822cbaa2767868892e463",
-  "paidAsOf": "2026-11-06",
+  "sourceSha256": "8d8e8221bb07c61a1ab2ebdbace35c9753f171707d7cb234d53888aa2a7e8279",
+  "paidAsOf": "2026-11-30",
   "paidBasis": "latest-program-snapshot",
   "previousSnapshot": {
-    "asOf": "2026-11-04",
-    "source": "11. 4. 기준 수강신청프로그램현황.pdf",
+    "asOf": "2026-11-06",
+    "source": "수강신청프로그램현황.pdf",
     "programs": [
       {
         "id": "course-1",
@@ -459,7 +460,7 @@
         "capacity": 31,
         "waiting": 0,
         "applications": 31,
-        "paid": 32,
+        "paid": 31,
         "refunds": 2
       },
       {
@@ -503,9 +504,9 @@
         "name": "요가 2",
         "capacity": 50,
         "waiting": 5,
-        "applications": 50,
-        "paid": 50,
-        "refunds": 2
+        "applications": 49,
+        "paid": 49,
+        "refunds": 3
       },
       {
         "id": "course-7",
@@ -539,9 +540,9 @@
         "name": "힐링노래교실",
         "capacity": 80,
         "waiting": 0,
-        "applications": 71,
+        "applications": 70,
         "paid": 70,
-        "refunds": 11
+        "refunds": 12
       },
       {
         "id": "course-11",
@@ -549,7 +550,7 @@
         "capacity": 40,
         "waiting": null,
         "applications": 25,
-        "paid": 24,
+        "paid": 25,
         "refunds": 1
       },
       {
@@ -575,9 +576,9 @@
         "name": "생활체조",
         "capacity": 60,
         "waiting": 74,
-        "applications": 58,
-        "paid": 58,
-        "refunds": 29
+        "applications": 56,
+        "paid": 56,
+        "refunds": 31
       },
       {
         "id": "course-15",
@@ -701,9 +702,9 @@
         "name": "실용영어",
         "capacity": 25,
         "waiting": 0,
-        "applications": 17,
-        "paid": 17,
-        "refunds": 8
+        "applications": 16,
+        "paid": 16,
+        "refunds": 9
       },
       {
         "id": "course-29",
@@ -809,8 +810,8 @@
         "name": "캘리그라피 중급",
         "capacity": 14,
         "waiting": null,
-        "applications": 9,
-        "paid": 9,
+        "applications": 10,
+        "paid": 10,
         "refunds": 1
       },
       {
@@ -860,5 +861,5 @@
       }
     ]
   },
-  "updateNote": "11월 6일 현황표의 정원·등록·대기·수납·환불 기재값을 반영. 개인별 명부·성별·연령·금액·출석·강좌 조합은 11월 4일 자료 유지."
+  "updateNote": "11월 30일 프로그램 현황표와 수납·환불 세부 명부 갱신. 성별·연령 및 실제 출석자료는 기존 기준일 유지. 관리 항목 식별자와 처리 기록 유지."
 }

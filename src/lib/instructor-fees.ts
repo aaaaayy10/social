@@ -6,6 +6,8 @@ const key = (name: string) => name.normalize("NFKC").replace(/\s/g, "").toLocale
 const names = [...new Set([...details.programs.map(row => row.name), ...details.refundReport.programs.map(row => row.name), ...fees.programs.map(row => row.name)])].filter(includedInFinancialAnalysis);
 
 export const instructorFees = fees;
+export const instructorFinancialAsOf = details.refundReport.periodEnd;
+export const instructorFinancialSource = details.refundReport.source;
 export const instructorFeeRows = names.map(name => {
   const expense = fees.programs.find(row => key(row.name) === key(name));
   const report = details.refundReport.programs.find(row => key(row.name) === key(name));

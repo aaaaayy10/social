@@ -1,40 +1,40 @@
 {
-  "asOf": "2026-11-04",
+  "asOf": "2026-11-30",
   "scope": "45개 현재 프로그램의 기준일 유효 수납 이용자 · 0원 수납 포함 · 이용자번호/강좌 중복 제거 · 실제 동시 출석 또는 시간표 조합 아님",
   "sources": [
     {
-      "name": "수납 세부 내역(시기별 수강 인원 파악용).pdf",
-      "sha256": "4e47711a7caed9ccce60c9477533090ba039ae83899b1cfd8687a44328e8e3da"
+      "name": "수납 세부 내역(11. 30. 기준).pdf",
+      "sha256": "a3442241f1cee80aaad36240c4b57ca4d4843c05292c6eda244d0c48b90c3954"
     },
     {
-      "name": "환불세부 내역(시기별 수강 인원 파악용).pdf",
-      "sha256": "909986302a7f32cba38ae09ab27e5d0aa11db484fab1e094689d8f460d9b95bf"
+      "name": "환불 세부 내역(11. 30. 기준).pdf",
+      "sha256": "2c3580ed952b19bac1674f00502e9b25f25573160f971beb36dea94506e9e463"
     }
   ],
   "programCount": 45,
-  "people": 763,
-  "enrollments": 1309,
+  "people": 761,
+  "enrollments": 1304,
   "multiplePeople": 358,
   "distribution": [
     {
       "courses": 1,
-      "people": 405
+      "people": 403
     },
     {
       "courses": 2,
-      "people": 234
+      "people": 232
     },
     {
       "courses": 3,
-      "people": 78
+      "people": 84
     },
     {
       "courses": 4,
-      "people": 29
+      "people": 26
     },
     {
       "courses": 5,
-      "people": 16
+      "people": 15
     },
     {
       "courses": 6,
@@ -45,7 +45,7 @@
     {
       "programId": "course-1",
       "name": "난타 초급",
-      "people": 32
+      "people": 33
     },
     {
       "programId": "course-2",
@@ -55,22 +55,22 @@
     {
       "programId": "course-3",
       "name": "필라테스 1",
-      "people": 42
+      "people": 41
     },
     {
       "programId": "course-4",
       "name": "필라테스 2",
-      "people": 48
+      "people": 50
     },
     {
       "programId": "course-5",
       "name": "요가 1",
-      "people": 46
+      "people": 45
     },
     {
       "programId": "course-6",
       "name": "요가 2",
-      "people": 50
+      "people": 49
     },
     {
       "programId": "course-7",
@@ -100,7 +100,7 @@
     {
       "programId": "course-12",
       "name": "오카리나 중급",
-      "people": 25
+      "people": 26
     },
     {
       "programId": "course-13",
@@ -160,12 +160,12 @@
     {
       "programId": "course-24",
       "name": "힐링수채화",
-      "people": 13
+      "people": 14
     },
     {
       "programId": "course-25",
       "name": "에어로빅",
-      "people": 60
+      "people": 57
     },
     {
       "programId": "course-26",
@@ -180,12 +180,12 @@
     {
       "programId": "course-28",
       "name": "실용영어",
-      "people": 17
+      "people": 16
     },
     {
       "programId": "course-29",
       "name": "일본어 초급",
-      "people": 20
+      "people": 21
     },
     {
       "programId": "course-30",
@@ -200,22 +200,22 @@
     {
       "programId": "course-32",
       "name": "컴퓨터 초급",
-      "people": 19
+      "people": 18
     },
     {
       "programId": "course-33",
       "name": "스마트폰 중급",
-      "people": 19
+      "people": 18
     },
     {
       "programId": "course-34",
       "name": "스마트폰 초급",
-      "people": 19
+      "people": 20
     },
     {
       "programId": "course-35",
       "name": "컴퓨터 활용",
-      "people": 19
+      "people": 18
     },
     {
       "programId": "course-36",
@@ -240,17 +240,17 @@
     {
       "programId": "course-40",
       "name": "캘리그라피 중급",
-      "people": 9
+      "people": 10
     },
     {
       "programId": "course-41",
       "name": "우쿨렐레",
-      "people": 21
+      "people": 20
     },
     {
       "programId": "course-42",
       "name": "건강100세 운동교실",
-      "people": 80
+      "people": 78
     },
     {
       "programId": "course-43",
@@ -260,22 +260,15 @@
     {
       "programId": "course-44",
       "name": "숟가락 난타",
-      "people": 14
+      "people": 15
     },
     {
       "programId": "course-45",
       "name": "금빛스케치",
-      "people": 14
+      "people": 13
     }
   ],
   "programPairs": [
-    {
-      "a": "course-25",
-      "b": "course-42",
-      "aName": "에어로빅",
-      "bName": "건강100세 운동교실",
-      "people": 20
-    },
     {
       "a": "course-2",
       "b": "course-42",
@@ -284,11 +277,11 @@
       "people": 18
     },
     {
-      "a": "course-14",
+      "a": "course-25",
       "b": "course-42",
-      "aName": "생활체조",
+      "aName": "에어로빅",
       "bName": "건강100세 운동교실",
-      "people": 17
+      "people": 18
     },
     {
       "a": "course-42",
@@ -298,11 +291,11 @@
       "people": 17
     },
     {
-      "a": "course-42",
-      "b": "course-5",
-      "aName": "건강100세 운동교실",
-      "bName": "요가 1",
-      "people": 14
+      "a": "course-14",
+      "b": "course-42",
+      "aName": "생활체조",
+      "bName": "건강100세 운동교실",
+      "people": 15
     },
     {
       "a": "course-42",
@@ -312,17 +305,17 @@
       "people": 14
     },
     {
+      "a": "course-42",
+      "b": "course-5",
+      "aName": "건강100세 운동교실",
+      "bName": "요가 1",
+      "people": 13
+    },
+    {
       "a": "course-10",
       "b": "course-2",
       "aName": "힐링노래교실",
       "bName": "건강체조",
-      "people": 12
-    },
-    {
-      "a": "course-25",
-      "b": "course-8",
-      "aName": "에어로빅",
-      "bName": "라인댄스 1",
       "people": 12
     },
     {
@@ -340,10 +333,10 @@
       "people": 12
     },
     {
-      "a": "course-3",
-      "b": "course-42",
-      "aName": "필라테스 1",
-      "bName": "건강100세 운동교실",
+      "a": "course-25",
+      "b": "course-8",
+      "aName": "에어로빅",
+      "bName": "라인댄스 1",
       "people": 11
     },
     {
@@ -354,6 +347,13 @@
       "people": 11
     },
     {
+      "a": "course-3",
+      "b": "course-42",
+      "aName": "필라테스 1",
+      "bName": "건강100세 운동교실",
+      "people": 10
+    },
+    {
       "a": "course-10",
       "b": "course-5",
       "aName": "힐링노래교실",
@@ -361,18 +361,11 @@
       "people": 9
     },
     {
-      "a": "course-2",
-      "b": "course-25",
-      "aName": "건강체조",
-      "bName": "에어로빅",
-      "people": 9
-    },
-    {
       "a": "course-12",
       "b": "course-36",
       "aName": "오카리나 중급",
       "bName": "풀잎합창단",
-      "people": 8
+      "people": 9
     },
     {
       "a": "course-13",
@@ -396,23 +389,16 @@
       "people": 8
     },
     {
-      "a": "course-25",
-      "b": "course-3",
-      "aName": "에어로빅",
-      "bName": "필라테스 1",
+      "a": "course-2",
+      "b": "course-25",
+      "aName": "건강체조",
+      "bName": "에어로빅",
       "people": 8
     },
     {
-      "a": "course-25",
-      "b": "course-4",
-      "aName": "에어로빅",
-      "bName": "필라테스 2",
-      "people": 8
-    },
-    {
-      "a": "course-25",
+      "a": "course-4",
       "b": "course-6",
-      "aName": "에어로빅",
+      "aName": "필라테스 2",
       "bName": "요가 2",
       "people": 8
     },
@@ -439,6 +425,27 @@
     },
     {
       "a": "course-25",
+      "b": "course-3",
+      "aName": "에어로빅",
+      "bName": "필라테스 1",
+      "people": 7
+    },
+    {
+      "a": "course-25",
+      "b": "course-4",
+      "aName": "에어로빅",
+      "bName": "필라테스 2",
+      "people": 7
+    },
+    {
+      "a": "course-25",
+      "b": "course-6",
+      "aName": "에어로빅",
+      "bName": "요가 2",
+      "people": 7
+    },
+    {
+      "a": "course-25",
       "b": "course-9",
       "aName": "에어로빅",
       "bName": "라인댄스 2",
@@ -453,9 +460,9 @@
     },
     {
       "a": "course-4",
-      "b": "course-6",
+      "b": "course-42",
       "aName": "필라테스 2",
-      "bName": "요가 2",
+      "bName": "건강100세 운동교실",
       "people": 7
     },
     {
@@ -474,16 +481,16 @@
     },
     {
       "a": "course-4",
-      "b": "course-42",
+      "b": "course-8",
       "aName": "필라테스 2",
-      "bName": "건강100세 운동교실",
+      "bName": "라인댄스 1",
       "people": 6
     },
     {
       "a": "course-4",
-      "b": "course-8",
+      "b": "course-9",
       "aName": "필라테스 2",
-      "bName": "라인댄스 1",
+      "bName": "라인댄스 2",
       "people": 6
     },
     {
@@ -515,13 +522,6 @@
       "people": 5
     },
     {
-      "a": "course-14",
-      "b": "course-4",
-      "aName": "생활체조",
-      "bName": "필라테스 2",
-      "people": 5
-    },
-    {
       "a": "course-16",
       "b": "course-36",
       "aName": "기타 고급",
@@ -529,24 +529,10 @@
       "people": 5
     },
     {
-      "a": "course-25",
-      "b": "course-5",
-      "aName": "에어로빅",
-      "bName": "요가 1",
-      "people": 5
-    },
-    {
       "a": "course-36",
       "b": "course-37",
       "aName": "풀잎합창단",
       "bName": "하모니카 중급",
-      "people": 5
-    },
-    {
-      "a": "course-4",
-      "b": "course-9",
-      "aName": "필라테스 2",
-      "bName": "라인댄스 2",
       "people": 5
     },
     {
@@ -568,6 +554,13 @@
       "b": "course-36",
       "aName": "오카리나 고급",
       "bName": "풀잎합창단",
+      "people": 4
+    },
+    {
+      "a": "course-14",
+      "b": "course-4",
+      "aName": "생활체조",
+      "bName": "필라테스 2",
       "people": 4
     },
     {
@@ -613,6 +606,20 @@
       "people": 4
     },
     {
+      "a": "course-25",
+      "b": "course-5",
+      "aName": "에어로빅",
+      "bName": "요가 1",
+      "people": 4
+    },
+    {
+      "a": "course-32",
+      "b": "course-34",
+      "aName": "컴퓨터 초급",
+      "bName": "스마트폰 초급",
+      "people": 4
+    },
+    {
       "a": "course-36",
       "b": "course-9",
       "aName": "풀잎합창단",
@@ -620,10 +627,10 @@
       "people": 4
     },
     {
-      "a": "course-42",
-      "b": "course-8",
-      "aName": "건강100세 운동교실",
-      "bName": "라인댄스 1",
+      "a": "course-4",
+      "b": "course-5",
+      "aName": "필라테스 2",
+      "bName": "요가 1",
       "people": 4
     },
     {
@@ -795,13 +802,6 @@
       "people": 3
     },
     {
-      "a": "course-32",
-      "b": "course-34",
-      "aName": "컴퓨터 초급",
-      "bName": "스마트폰 초급",
-      "people": 3
-    },
-    {
       "a": "course-36",
       "b": "course-41",
       "aName": "풀잎합창단",
@@ -809,10 +809,10 @@
       "people": 3
     },
     {
-      "a": "course-4",
-      "b": "course-5",
-      "aName": "필라테스 2",
-      "bName": "요가 1",
+      "a": "course-42",
+      "b": "course-8",
+      "aName": "건강100세 운동교실",
+      "bName": "라인댄스 1",
       "people": 3
     },
     {
@@ -851,17 +851,17 @@
       "people": 2
     },
     {
-      "a": "course-1",
-      "b": "course-41",
-      "aName": "난타 초급",
-      "bName": "우쿨렐레",
-      "people": 2
-    },
-    {
       "a": "course-10",
       "b": "course-19",
       "aName": "힐링노래교실",
       "bName": "신빠람 사물 중급",
+      "people": 2
+    },
+    {
+      "a": "course-10",
+      "b": "course-25",
+      "aName": "힐링노래교실",
+      "bName": "에어로빅",
       "people": 2
     },
     {
@@ -936,6 +936,13 @@
     },
     {
       "a": "course-14",
+      "b": "course-36",
+      "aName": "생활체조",
+      "bName": "풀잎합창단",
+      "people": 2
+    },
+    {
+      "a": "course-14",
       "b": "course-43",
       "aName": "생활체조",
       "bName": "가락장구",
@@ -960,13 +967,6 @@
       "b": "course-37",
       "aName": "기타 초중급",
       "bName": "하모니카 중급",
-      "people": 2
-    },
-    {
-      "a": "course-15",
-      "b": "course-41",
-      "aName": "기타 초중급",
-      "bName": "우쿨렐레",
       "people": 2
     },
     {
@@ -1173,10 +1173,10 @@
       "people": 2
     },
     {
-      "a": "course-35",
-      "b": "course-36",
-      "aName": "컴퓨터 활용",
-      "bName": "풀잎합창단",
+      "a": "course-34",
+      "b": "course-7",
+      "aName": "스마트폰 초급",
+      "bName": "댄스스포츠",
       "people": 2
     },
     {
@@ -1184,13 +1184,6 @@
       "b": "course-4",
       "aName": "풀잎합창단",
       "bName": "필라테스 2",
-      "people": 2
-    },
-    {
-      "a": "course-36",
-      "b": "course-45",
-      "aName": "풀잎합창단",
-      "bName": "금빛스케치",
       "people": 2
     },
     {
@@ -1239,13 +1232,6 @@
       "a": "course-44",
       "b": "course-8",
       "aName": "숟가락 난타",
-      "bName": "라인댄스 1",
-      "people": 2
-    },
-    {
-      "a": "course-5",
-      "b": "course-8",
-      "aName": "요가 1",
       "bName": "라인댄스 1",
       "people": 2
     },
@@ -1321,9 +1307,9 @@
     },
     {
       "a": "course-1",
-      "b": "course-42",
+      "b": "course-41",
       "aName": "난타 초급",
-      "bName": "건강100세 운동교실",
+      "bName": "우쿨렐레",
       "people": 1
     },
     {
@@ -1366,13 +1352,6 @@
       "b": "course-20",
       "aName": "힐링노래교실",
       "bName": "난타 중급",
-      "people": 1
-    },
-    {
-      "a": "course-10",
-      "b": "course-25",
-      "aName": "힐링노래교실",
-      "bName": "에어로빅",
       "people": 1
     },
     {
@@ -1429,6 +1408,13 @@
       "b": "course-35",
       "aName": "힐링노래교실",
       "bName": "컴퓨터 활용",
+      "people": 1
+    },
+    {
+      "a": "course-10",
+      "b": "course-4",
+      "aName": "힐링노래교실",
+      "bName": "필라테스 2",
       "people": 1
     },
     {
@@ -1601,13 +1587,6 @@
     },
     {
       "a": "course-13",
-      "b": "course-25",
-      "aName": "오카리나 고급",
-      "bName": "에어로빅",
-      "people": 1
-    },
-    {
-      "a": "course-13",
       "b": "course-34",
       "aName": "오카리나 고급",
       "bName": "스마트폰 초급",
@@ -1650,20 +1629,6 @@
     },
     {
       "a": "course-14",
-      "b": "course-33",
-      "aName": "생활체조",
-      "bName": "스마트폰 중급",
-      "people": 1
-    },
-    {
-      "a": "course-14",
-      "b": "course-36",
-      "aName": "생활체조",
-      "bName": "풀잎합창단",
-      "people": 1
-    },
-    {
-      "a": "course-14",
       "b": "course-39",
       "aName": "생활체조",
       "bName": "연필인물화 중급",
@@ -1674,13 +1639,6 @@
       "b": "course-41",
       "aName": "생활체조",
       "bName": "우쿨렐레",
-      "people": 1
-    },
-    {
-      "a": "course-14",
-      "b": "course-45",
-      "aName": "생활체조",
-      "bName": "금빛스케치",
       "people": 1
     },
     {
@@ -1727,6 +1685,13 @@
     },
     {
       "a": "course-15",
+      "b": "course-41",
+      "aName": "기타 초중급",
+      "bName": "우쿨렐레",
+      "people": 1
+    },
+    {
+      "a": "course-15",
       "b": "course-45",
       "aName": "기타 초중급",
       "bName": "금빛스케치",
@@ -1769,6 +1734,13 @@
     },
     {
       "a": "course-17",
+      "b": "course-18",
+      "aName": "하모니카 초급",
+      "bName": "신빠람 사물 초급",
+      "people": 1
+    },
+    {
+      "a": "course-17",
       "b": "course-19",
       "aName": "하모니카 초급",
       "bName": "신빠람 사물 중급",
@@ -1786,6 +1758,13 @@
       "b": "course-24",
       "aName": "하모니카 초급",
       "bName": "힐링수채화",
+      "people": 1
+    },
+    {
+      "a": "course-17",
+      "b": "course-26",
+      "aName": "하모니카 초급",
+      "bName": "연필인물화 초급",
       "people": 1
     },
     {
@@ -2112,6 +2091,13 @@
     },
     {
       "a": "course-24",
+      "b": "course-28",
+      "aName": "힐링수채화",
+      "bName": "실용영어",
+      "people": 1
+    },
+    {
+      "a": "course-24",
       "b": "course-31",
       "aName": "힐링수채화",
       "bName": "한문(논어)",
@@ -2136,6 +2122,13 @@
       "b": "course-38",
       "aName": "힐링수채화",
       "bName": "민화 2",
+      "people": 1
+    },
+    {
+      "a": "course-24",
+      "b": "course-39",
+      "aName": "힐링수채화",
+      "bName": "연필인물화 중급",
       "people": 1
     },
     {
@@ -2259,6 +2252,13 @@
     },
     {
       "a": "course-28",
+      "b": "course-29",
+      "aName": "실용영어",
+      "bName": "일본어 초급",
+      "people": 1
+    },
+    {
+      "a": "course-28",
       "b": "course-39",
       "aName": "실용영어",
       "bName": "연필인물화 중급",
@@ -2297,13 +2297,6 @@
       "b": "course-31",
       "aName": "일본어 초급",
       "bName": "한문(논어)",
-      "people": 1
-    },
-    {
-      "a": "course-29",
-      "b": "course-32",
-      "aName": "일본어 초급",
-      "bName": "컴퓨터 초급",
       "people": 1
     },
     {
@@ -2504,16 +2497,16 @@
     },
     {
       "a": "course-34",
-      "b": "course-7",
-      "aName": "스마트폰 초급",
-      "bName": "댄스스포츠",
-      "people": 1
-    },
-    {
-      "a": "course-34",
       "b": "course-9",
       "aName": "스마트폰 초급",
       "bName": "라인댄스 2",
+      "people": 1
+    },
+    {
+      "a": "course-35",
+      "b": "course-36",
+      "aName": "컴퓨터 활용",
+      "bName": "풀잎합창단",
       "people": 1
     },
     {
@@ -2528,6 +2521,13 @@
       "b": "course-39",
       "aName": "풀잎합창단",
       "bName": "연필인물화 중급",
+      "people": 1
+    },
+    {
+      "a": "course-36",
+      "b": "course-45",
+      "aName": "풀잎합창단",
+      "bName": "금빛스케치",
       "people": 1
     },
     {
@@ -2556,13 +2556,6 @@
       "b": "course-40",
       "aName": "하모니카 중급",
       "bName": "캘리그라피 중급",
-      "people": 1
-    },
-    {
-      "a": "course-37",
-      "b": "course-41",
-      "aName": "하모니카 중급",
-      "bName": "우쿨렐레",
       "people": 1
     },
     {
@@ -2637,13 +2630,6 @@
     },
     {
       "a": "course-41",
-      "b": "course-45",
-      "aName": "우쿨렐레",
-      "bName": "금빛스케치",
-      "people": 1
-    },
-    {
-      "a": "course-41",
       "b": "course-7",
       "aName": "우쿨렐레",
       "bName": "댄스스포츠",
@@ -2692,10 +2678,10 @@
       "people": 1
     },
     {
-      "a": "course-45",
-      "b": "course-7",
-      "aName": "금빛스케치",
-      "bName": "댄스스포츠",
+      "a": "course-5",
+      "b": "course-8",
+      "aName": "요가 1",
+      "bName": "라인댄스 1",
       "people": 1
     },
     {
@@ -2724,15 +2710,15 @@
   "fieldCounts": [
     {
       "fieldId": "music",
-      "people": 385
+      "people": 386
     },
     {
       "fieldId": "health",
-      "people": 348
+      "people": 347
     },
     {
       "fieldId": "digital",
-      "people": 70
+      "people": 67
     },
     {
       "fieldId": "art",
@@ -2740,29 +2726,29 @@
     },
     {
       "fieldId": "culture",
-      "people": 56
+      "people": 55
     }
   ],
   "fieldPairs": [
     {
       "a": "health",
       "b": "music",
-      "people": 92
+      "people": 93
     },
     {
       "a": "art",
       "b": "music",
-      "people": 29
+      "people": 28
     },
     {
       "a": "art",
       "b": "health",
-      "people": 23
+      "people": 22
     },
     {
       "a": "digital",
       "b": "music",
-      "people": 16
+      "people": 15
     },
     {
       "a": "culture",
@@ -2786,12 +2772,12 @@
     },
     {
       "a": "culture",
-      "b": "digital",
-      "people": 7
+      "b": "health",
+      "people": 6
     },
     {
       "a": "culture",
-      "b": "health",
+      "b": "digital",
       "people": 6
     }
   ]
