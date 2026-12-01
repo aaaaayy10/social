@@ -4,7 +4,7 @@ import type { User } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Lightbulb, ClipboardCheck, UserStar, Wallet } from "lucide-react";
+import { Lightbulb, ClipboardCheck, UserStar, Wallet, Radio } from "lucide-react";
 import { usePathname } from "next/navigation";
 
 import { Button } from "@/components/ui/button";
@@ -106,6 +106,11 @@ const menuSections: MenuSection[] = [
             <line x1="10" x2="8" y1="9" y2="9" />
           </svg>
         ),
+      },
+      {
+        label: "RF 가동률 측정",
+        href: "/dashboard/rf-utilization",
+        icon: <Radio className="size-5" aria-hidden="true" />,
       },
       {
         label: "관리 필요",

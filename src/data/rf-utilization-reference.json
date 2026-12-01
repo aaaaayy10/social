@@ -1,0 +1,73 @@
+{
+  "goalPercent": 80,
+  "periodStart": "2026-02",
+  "periodEnd": "2026-10",
+  "semesterSplit": {
+    "upper": [
+      "2026-02",
+      "2026-08"
+    ],
+    "lower": [
+      "2026-09",
+      "2026-10"
+    ]
+  },
+  "sources": [
+    {
+      "file": "2026년 2월 RF 시스템 가동률.xlsx",
+      "sha256": "7dde01d506338c917c31ac93e5703d43ca99aabbca4ab0528cae4a19a5d415b7",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 3월 RF 시스템 가동률.xlsx",
+      "sha256": "88138e6338bb058fcf7e25c0bda38b207b554c12eccb17e634db96f278e85e86",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 4월 RF 시스템 가동률.xlsx",
+      "sha256": "d389858eaf708c563833a297a5b769d30d80a4a32273b480c9fcde073d0b5b8b",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 5~6월 RF 시스템 가동률.xlsx",
+      "sha256": "0d1982b46afc4fd924733c209fe3069a847d20b468d046e2d88dea3fc4e8bc6a",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 7월 RF 시스템 가동률(상반기).xlsx",
+      "sha256": "d89d53592de83d00e9b6dd93338d40aa34243b37500f0fb120820029566d2ae7",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 8월 RF 시스템 가동률.xlsx",
+      "sha256": "f9ba0b734a489951752409a2c6fea4abd82077d5ba1a389e1c315eaf3e3b3f00",
+      "sheet": "Sheet1",
+      "rateFormula": "E12/D12"
+    },
+    {
+      "file": "2026년 9월 RF 시스템 가동률(9. 14. 기준).xlsx",
+      "sha256": "9ff9c8eac5e2b5582d1c2374c539a68ec8a5d84d2825c036fee611d0e4908b46",
+      "sheet": "Sheet1",
+      "goalFormula": "B2*C2*80%",
+      "rateFormula": "E12/D12"
+    }
+  ],
+  "septemberReference": {
+    "asOf": "2026-09-14",
+    "file": "2026년 9월 RF 시스템 가동률(9. 14. 기준).xlsx",
+    "attended": 1024,
+    "target": 1016.8,
+    "sessions": 23
+  },
+  "policy": "기존 엑셀의 목표 80%를 유지하되 과거 대상 인원은 각 수업일 유효 수납 명부로 집계합니다. 반기 및 전체 가동률은 출석 합계/목표 합계로 계산하며 중간 목표값을 반올림하지 않습니다."
+}
