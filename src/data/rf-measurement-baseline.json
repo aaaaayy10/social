@@ -1,0 +1,529 @@
+{
+  "asOf": "2026-08",
+  "source": "2026년 8월 RF 시스템 가동률.xlsx",
+  "sourceSha256": "f9ba0b734a489951752409a2c6fea4abd82077d5ba1a389e1c315eaf3e3b3f00",
+  "programs": [
+    {
+      "name": "건강체조",
+      "paid": 80,
+      "cumulativeSessions": 31,
+      "cumulativeAttended": 1517,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "필라테스 1",
+      "paid": 42,
+      "cumulativeSessions": 35,
+      "cumulativeAttended": 1131,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "필라테스 2",
+      "paid": 49,
+      "cumulativeSessions": 34,
+      "cumulativeAttended": 1133,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "요가 1",
+      "paid": 48,
+      "cumulativeSessions": 34,
+      "cumulativeAttended": 1036,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "요가 2",
+      "paid": 44,
+      "cumulativeSessions": 34,
+      "cumulativeAttended": 1059,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "라인댄스 1",
+      "paid": 59,
+      "cumulativeSessions": 35,
+      "cumulativeAttended": 1516,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "생활체조",
+      "paid": 47,
+      "cumulativeSessions": 28,
+      "cumulativeAttended": 1286,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "에어로빅",
+      "paid": 64,
+      "cumulativeSessions": 35,
+      "cumulativeAttended": 1770,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    },
+    {
+      "name": "건강100세 운동교실",
+      "paid": 80,
+      "cumulativeSessions": 33,
+      "cumulativeAttended": 2267,
+      "monthlySessions": 8,
+      "monthlyAttended": 569
+    },
+    {
+      "name": "힐링노래교실",
+      "paid": 99,
+      "cumulativeSessions": 16,
+      "cumulativeAttended": 772,
+      "monthlySessions": 0,
+      "monthlyAttended": 0
+    }
+  ],
+  "history": [
+    {
+      "month": "2026-02",
+      "monthlyLabel": "2월",
+      "source": "2026년 2월 RF 시스템 가동률.xlsx",
+      "sourceSha256": "7dde01d506338c917c31ac93e5703d43ca99aabbca4ab0528cae4a19a5d415b7",
+      "programs": [
+        {
+          "name": "건강체조",
+          "paid": 73,
+          "monthlySessions": 6,
+          "monthlyAttended": 191,
+          "cumulativeSessions": 6,
+          "cumulativeAttended": 191
+        },
+        {
+          "name": "필라테스 1",
+          "paid": 44,
+          "monthlySessions": 8,
+          "monthlyAttended": 258,
+          "cumulativeSessions": 8,
+          "cumulativeAttended": 258
+        },
+        {
+          "name": "필라테스 2",
+          "paid": 50,
+          "monthlySessions": 5,
+          "monthlyAttended": 166,
+          "cumulativeSessions": 5,
+          "cumulativeAttended": 166
+        },
+        {
+          "name": "요가 1",
+          "paid": 48,
+          "monthlySessions": 5,
+          "monthlyAttended": 153,
+          "cumulativeSessions": 5,
+          "cumulativeAttended": 153
+        },
+        {
+          "name": "요가 2",
+          "paid": 40,
+          "monthlySessions": 7,
+          "monthlyAttended": 209,
+          "cumulativeSessions": 7,
+          "cumulativeAttended": 209
+        },
+        {
+          "name": "라인댄스 1",
+          "paid": 64,
+          "monthlySessions": 7,
+          "monthlyAttended": 271,
+          "cumulativeSessions": 7,
+          "cumulativeAttended": 271
+        },
+        {
+          "name": "생활체조",
+          "paid": 77,
+          "monthlySessions": 5,
+          "monthlyAttended": 161,
+          "cumulativeSessions": 5,
+          "cumulativeAttended": 161
+        },
+        {
+          "name": "에어로빅",
+          "paid": 71,
+          "monthlySessions": 6,
+          "monthlyAttended": 258,
+          "cumulativeSessions": 6,
+          "cumulativeAttended": 258
+        },
+        {
+          "name": "건강100세 운동교실",
+          "paid": 0,
+          "monthlySessions": 0,
+          "monthlyAttended": 0,
+          "cumulativeSessions": 0,
+          "cumulativeAttended": 0
+        },
+        {
+          "name": "힐링노래교실",
+          "paid": 85,
+          "monthlySessions": 2,
+          "monthlyAttended": 98,
+          "cumulativeSessions": 2,
+          "cumulativeAttended": 98
+        }
+      ]
+    },
+    {
+      "month": "2026-03",
+      "monthlyLabel": "3월",
+      "source": "2026년 3월 RF 시스템 가동률.xlsx",
+      "sourceSha256": "88138e6338bb058fcf7e25c0bda38b207b554c12eccb17e634db96f278e85e86",
+      "programs": [
+        {
+          "name": "건강체조",
+          "paid": 77,
+          "monthlySessions": 2,
+          "monthlyAttended": 115,
+          "cumulativeSessions": 8,
+          "cumulativeAttended": 318
+        },
+        {
+          "name": "필라테스 1",
+          "paid": 44,
+          "monthlySessions": 1,
+          "monthlyAttended": 37,
+          "cumulativeSessions": 9,
+          "cumulativeAttended": 299
+        },
+        {
+          "name": "필라테스 2",
+          "paid": 49,
+          "monthlySessions": 3,
+          "monthlyAttended": 111,
+          "cumulativeSessions": 8,
+          "cumulativeAttended": 289
+        },
+        {
+          "name": "요가 1",
+          "paid": 48,
+          "monthlySessions": 3,
+          "monthlyAttended": 103,
+          "cumulativeSessions": 8,
+          "cumulativeAttended": 261
+        },
+        {
+          "name": "요가 2",
+          "paid": 43,
+          "monthlySessions": 2,
+          "monthlyAttended": 78,
+          "cumulativeSessions": 9,
+          "cumulativeAttended": 309
+        },
+        {
+          "name": "라인댄스 1",
+          "paid": 60,
+          "monthlySessions": 2,
+          "monthlyAttended": 105,
+          "cumulativeSessions": 9,
+          "cumulativeAttended": 388
+        },
+        {
+          "name": "생활체조",
+          "paid": 77,
+          "monthlySessions": 1,
+          "monthlyAttended": 58,
+          "cumulativeSessions": 6,
+          "cumulativeAttended": 226
+        },
+        {
+          "name": "에어로빅",
+          "paid": 68,
+          "monthlySessions": 3,
+          "monthlyAttended": 183,
+          "cumulativeSessions": 9,
+          "cumulativeAttended": 450
+        },
+        {
+          "name": "건강100세 운동교실",
+          "paid": 80,
+          "monthlySessions": 1,
+          "monthlyAttended": 75,
+          "cumulativeSessions": 1,
+          "cumulativeAttended": 75
+        },
+        {
+          "name": "힐링노래교실",
+          "paid": 90,
+          "monthlySessions": 1,
+          "monthlyAttended": 3,
+          "cumulativeSessions": 2,
+          "cumulativeAttended": 100
+        }
+      ]
+    },
+    {
+      "month": "2026-04",
+      "monthlyLabel": "4월",
+      "source": "2026년 4월 RF 시스템 가동률.xlsx",
+      "sourceSha256": "d389858eaf708c563833a297a5b769d30d80a4a32273b480c9fcde073d0b5b8b",
+      "programs": [
+        {
+          "name": "건강체조",
+          "paid": 78,
+          "monthlySessions": 9,
+          "monthlyAttended": 482,
+          "cumulativeSessions": 17,
+          "cumulativeAttended": 801
+        },
+        {
+          "name": "필라테스 1",
+          "paid": 44,
+          "monthlySessions": 9,
+          "monthlyAttended": 291,
+          "cumulativeSessions": 18,
+          "cumulativeAttended": 590
+        },
+        {
+          "name": "필라테스 2",
+          "paid": 48,
+          "monthlySessions": 9,
+          "monthlyAttended": 302,
+          "cumulativeSessions": 17,
+          "cumulativeAttended": 591
+        },
+        {
+          "name": "요가 1",
+          "paid": 47,
+          "monthlySessions": 9,
+          "monthlyAttended": 279,
+          "cumulativeSessions": 17,
+          "cumulativeAttended": 541
+        },
+        {
+          "name": "요가 2",
+          "paid": 43,
+          "monthlySessions": 8,
+          "monthlyAttended": 259,
+          "cumulativeSessions": 17,
+          "cumulativeAttended": 568
+        },
+        {
+          "name": "라인댄스 1",
+          "paid": 61,
+          "monthlySessions": 9,
+          "monthlyAttended": 426,
+          "cumulativeSessions": 18,
+          "cumulativeAttended": 814
+        },
+        {
+          "name": "생활체조",
+          "paid": 78,
+          "monthlySessions": 7,
+          "monthlyAttended": 382,
+          "cumulativeSessions": 13,
+          "cumulativeAttended": 611
+        },
+        {
+          "name": "에어로빅",
+          "paid": 67,
+          "monthlySessions": 8,
+          "monthlyAttended": 447,
+          "cumulativeSessions": 17,
+          "cumulativeAttended": 900
+        },
+        {
+          "name": "건강100세 운동교실",
+          "paid": 80,
+          "monthlySessions": 8,
+          "monthlyAttended": 560,
+          "cumulativeSessions": 9,
+          "cumulativeAttended": 635
+        },
+        {
+          "name": "힐링노래교실",
+          "paid": 95,
+          "monthlySessions": 4,
+          "monthlyAttended": 239,
+          "cumulativeSessions": 7,
+          "cumulativeAttended": 342
+        }
+      ]
+    },
+    {
+      "month": "2026-06",
+      "monthlyLabel": "5~6월 합산",
+      "source": "2026년 5~6월 RF 시스템 가동률.xlsx",
+      "sourceSha256": "0d1982b46afc4fd924733c209fe3069a847d20b468d046e2d88dea3fc4e8bc6a",
+      "programs": [
+        {
+          "name": "건강체조",
+          "paid": 80,
+          "monthlySessions": 11,
+          "monthlyAttended": 569,
+          "cumulativeSessions": 28,
+          "cumulativeAttended": 1370
+        },
+        {
+          "name": "필라테스 1",
+          "paid": 42,
+          "monthlySessions": 12,
+          "monthlyAttended": 381,
+          "cumulativeSessions": 30,
+          "cumulativeAttended": 971
+        },
+        {
+          "name": "필라테스 2",
+          "paid": 49,
+          "monthlySessions": 12,
+          "monthlyAttended": 384,
+          "cumulativeSessions": 29,
+          "cumulativeAttended": 975
+        },
+        {
+          "name": "요가 1",
+          "paid": 48,
+          "monthlySessions": 12,
+          "monthlyAttended": 353,
+          "cumulativeSessions": 29,
+          "cumulativeAttended": 894
+        },
+        {
+          "name": "요가 2",
+          "paid": 44,
+          "monthlySessions": 12,
+          "monthlyAttended": 351,
+          "cumulativeSessions": 29,
+          "cumulativeAttended": 919
+        },
+        {
+          "name": "라인댄스 1",
+          "paid": 59,
+          "monthlySessions": 12,
+          "monthlyAttended": 494,
+          "cumulativeSessions": 30,
+          "cumulativeAttended": 1308
+        },
+        {
+          "name": "생활체조",
+          "paid": 47,
+          "monthlySessions": 11,
+          "monthlyAttended": 525,
+          "cumulativeSessions": 24,
+          "cumulativeAttended": 1136
+        },
+        {
+          "name": "에어로빅",
+          "paid": 64,
+          "monthlySessions": 14,
+          "monthlyAttended": 672,
+          "cumulativeSessions": 31,
+          "cumulativeAttended": 1572
+        },
+        {
+          "name": "건강100세 운동교실",
+          "paid": 80,
+          "monthlySessions": 13,
+          "monthlyAttended": 876,
+          "cumulativeSessions": 22,
+          "cumulativeAttended": 1511
+        },
+        {
+          "name": "힐링노래교실",
+          "paid": 99,
+          "monthlySessions": 7,
+          "monthlyAttended": 338,
+          "cumulativeSessions": 14,
+          "cumulativeAttended": 680
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "monthlyLabel": "7월",
+      "source": "2026년 7월 RF 시스템 가동률(상반기).xlsx",
+      "sourceSha256": "d89d53592de83d00e9b6dd93338d40aa34243b37500f0fb120820029566d2ae7",
+      "programs": [
+        {
+          "name": "건강체조",
+          "paid": 80,
+          "monthlySessions": 3,
+          "monthlyAttended": 147,
+          "cumulativeSessions": 31,
+          "cumulativeAttended": 1517
+        },
+        {
+          "name": "필라테스 1",
+          "paid": 42,
+          "monthlySessions": 5,
+          "monthlyAttended": 160,
+          "cumulativeSessions": 35,
+          "cumulativeAttended": 1131
+        },
+        {
+          "name": "필라테스 2",
+          "paid": 49,
+          "monthlySessions": 5,
+          "monthlyAttended": 158,
+          "cumulativeSessions": 34,
+          "cumulativeAttended": 1133
+        },
+        {
+          "name": "요가 1",
+          "paid": 48,
+          "monthlySessions": 5,
+          "monthlyAttended": 142,
+          "cumulativeSessions": 34,
+          "cumulativeAttended": 1036
+        },
+        {
+          "name": "요가 2",
+          "paid": 44,
+          "monthlySessions": 5,
+          "monthlyAttended": 140,
+          "cumulativeSessions": 34,
+          "cumulativeAttended": 1059
+        },
+        {
+          "name": "라인댄스 1",
+          "paid": 59,
+          "monthlySessions": 5,
+          "monthlyAttended": 208,
+          "cumulativeSessions": 35,
+          "cumulativeAttended": 1516
+        },
+        {
+          "name": "생활체조",
+          "paid": 47,
+          "monthlySessions": 4,
+          "monthlyAttended": 150,
+          "cumulativeSessions": 28,
+          "cumulativeAttended": 1286
+        },
+        {
+          "name": "에어로빅",
+          "paid": 64,
+          "monthlySessions": 4,
+          "monthlyAttended": 198,
+          "cumulativeSessions": 35,
+          "cumulativeAttended": 1770
+        },
+        {
+          "name": "건강100세 운동교실",
+          "paid": 80,
+          "monthlySessions": 3,
+          "monthlyAttended": 187,
+          "cumulativeSessions": 25,
+          "cumulativeAttended": 1698
+        },
+        {
+          "name": "힐링노래교실",
+          "paid": 99,
+          "monthlySessions": 2,
+          "monthlyAttended": 92,
+          "cumulativeSessions": 16,
+          "cumulativeAttended": 772
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import { rfMeasurementBaseline, selectRfMonthMeasurement, summarizeRfMonthMeasurement } from "../src/lib/rf-month-measurement";
+
+const august = rfMeasurementBaseline.programs;
+assert.equal(august.length, 10);
+const monthly = summarizeRfMonthMeasurement(august, false);
+const cumulative = summarizeRfMonthMeasurement(august, true);
+assert.equal(monthly.attended, 569);
+assert.equal(monthly.target, 512);
+assert.equal(Math.round(monthly.rate!), 111);
+assert.equal(cumulative.attended, 13487);
+assert.equal(cumulative.sessions, 315);
+assert.equal(cumulative.target, 14871.2);
+assert.equal(Math.round(cumulative.rate!), 91);
+const row = { name: "sample", paid: 20, monthlySessions: 2, monthlyAttended: 30, cumulativeSessions: 10, cumulativeAttended: 140 };
+assert.equal(summarizeRfMonthMeasurement([row], true).target, 160);
+assert.equal(summarizeRfMonthMeasurement([{ ...row, paid: 25 }], true).target, 200, "Measuring month's population must rebase the cumulative goal");
+assert.equal(summarizeRfMonthMeasurement([{ ...row, paid: null }], true).rate, null);
+assert.equal(summarizeRfMonthMeasurement([{ ...row, cumulativeAttended: null }], true).rate, null);
+assert.equal(summarizeRfMonthMeasurement([{ ...row, monthlyAttended: 0, monthlySessions: 0, paid: null }], false).target, 0);
+assert.equal(summarizeRfMonthMeasurement([], true).rate, null);
+assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-09"), true).attended, 16251);
+assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-10"), true).attended, 19233);
+assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-10"), true).rate, null);
+assert.equal(Math.round(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-08", "A1862"), false).rate!), 111);
+console.log("PASS August monthly111/cumulative91, measuring-month snapshot targets, raw precision, no attendance-source changes, missing values and no-operation.");
