@@ -11,6 +11,7 @@ import { rfMeasurementBaseline, rfMeasurementMonths, rfMonthlyMeasurementInputs,
 const number = (value: number | null) => value === null ? "자료 없음" : Math.round(value).toLocaleString("ko-KR");
 const rate = (value: number | null, empty = "집계 불가") => value === null ? empty : `${Math.round(value)}%`;
 const months = [...new Set(rfUtilizationRows.map(row => row.month))].sort();
+const measurementPeriods = rfMeasurementMonths.filter(month => month !== "2026-05");
 const periods = [{ value: "all", label: "전체 2~10월" }, { value: "upper", label: "상반기 2~8월" }, { value: "lower", label: "하반기 9~10월" }];
 const selectClass = "h-10 max-w-full rounded-lg border bg-card px-3 text-sm";
 
@@ -26,7 +27,7 @@ export function RfUtilization() {
   const measurementSource = measurementMonth === "2026-08" ? rfMeasurementBaseline.source : historical?.source ?? (measurementMonth > "2026-08" ? rfMonthlyMeasurementInputs.source : undefined);
   const monthlyLabel = historical?.monthlyLabel ?? `${Number(measurementMonth.slice(5))}월`;
   const semesters = summarizeRfMeasurementSemesters(measurementMonth, program);
-  const measurementSeries = rfMeasurementMonths.filter(month => month <= measurementMonth).map(month => {
+  const measurementSeries = measurementPeriods.filter(month => month <= measurementMonth).map(month => {
     const selected = selectRfMonthMeasurement(month, program), monthlyResult = summarizeRfMonthMeasurement(selected, false), cumulativeResult = summarizeRfMonthMeasurement(selected, true);
     return { month, label: rfMeasurementBaseline.history.find(row => row.month === month)?.monthlyLabel ?? `${Number(month.slice(5))}월`, attended: monthlyResult.attended, target: monthlyResult.target, rate: monthlyResult.rate, cumulativeAttended: cumulativeResult.attended, cumulativeTarget: cumulativeResult.target, cumulativeRate: cumulativeResult.rate };
   });
@@ -62,7 +63,7 @@ export function RfUtilization() {
       <p className="text-xs leading-6 text-muted-foreground">상·하반기 및 전체 요약은 선택한 프로그램 기준입니다. 반기는 기존 엑셀처럼 상반기 2~8월, 하반기 9월 이후로 구분합니다.</p>
     </div>
     <AnalysisPanel title="측정 월 기준 당월·누적 가동률" description="목표는 측정하는 달의 수납 인원을 적용합니다. 누적 실적은 이전 누적 출석에 해당 달 출석을 더합니다.">
-      <label className="inline-grid gap-2 text-xs">누적 종료 월<select aria-label="RF 누적 종료 월" className={selectClass} value={measurementMonth} onChange={event => setMeasurementMonth(event.target.value)}>{rfMeasurementMonths.map(month => <option key={month} value={month}>2월 시작 ~ {Number(month.slice(5))}월</option>)}</select></label>
+      <label className="inline-grid gap-2 text-xs">누적 종료 월<select aria-label="RF 누적 종료 월" className={selectClass} value={measurementMonth} onChange={event => setMeasurementMonth(event.target.value)}>{measurementPeriods.map(month => <option key={month} value={month}>2월 시작 ~ {rfMeasurementBaseline.history.find(row => row.month === month)?.monthlyLabel ?? `${Number(month.slice(5))}월`}</option>)}</select></label>
       <Button variant="outline" className="ml-3" onClick={exportMeasurement}>측정 결과 CSV</Button>
       <div className="mt-4 grid gap-4 md:grid-cols-2" aria-live="polite" aria-label="RF 측정 월 기준 결과">
         <StatCard label={`${monthlyLabel} RF 가동률`} value={rate(measuredMonth.rate, measuredMonth.sessions === 0 ? "미운영" : "자료 확인 필요")} description={`출석 ${number(measuredMonth.attended)} / 목표 ${number(measuredMonth.target)}명·회 · 수업 ${number(measuredMonth.sessions)}회`} />
@@ -76,7 +77,7 @@ export function RfUtilization() {
         { label: `전체 2~${Number(measurementMonth.slice(5))}월`, result: semesters.total },
       ].map(item => <StatCard key={item.label} label={item.label} value={rate(item.result.rate, item.result.sessions === 0 ? "미운영" : "자료 확인 필요")} description={`출석 ${number(item.result.attended)} / 목표 ${number(item.result.target)}명·회`} />)}</StatsGrid>
     </AnalysisPanel>
-    <AnalysisPanel title="측정 월별 당월·누적 가동률 추이" description="당월과 2월부터의 누적값을 비교합니다. 9~11월 목표는 모두 11월 30일 수납 인원 기준입니다. 5월 단독 값은 자료 없음으로 표시합니다.">
+    <AnalysisPanel title="측정 월별 당월·누적 가동률 추이" description="당월과 2월부터의 누적값을 비교합니다. 5~6월은 하나의 합산 기간으로 표시하며, 9~11월 목표는 모두 11월 30일 수납 인원 기준입니다.">
       <div className="h-64 min-w-0" role="img" aria-label="측정 월별 당월 누적 RF 가동률 차트"><ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 700, height: 256 }}><LineChart data={measurementSeries} margin={{ top: 10, left: -10, right: 8 }}><CartesianGrid vertical={false} strokeDasharray="3 3" /><XAxis dataKey="label" tick={{ fontSize: 10 }} /><YAxis domain={[0, "auto"]} tick={{ fontSize: 10 }} tickFormatter={value => `${Math.round(value)}%`} /><Tooltip formatter={(value: unknown) => rate(typeof value === "number" ? value : null)} /><Legend /><ReferenceLine y={100} stroke="#98aaa4" strokeDasharray="4 4" /><Line dataKey="rate" name="당월·측정기간 가동률" stroke="#4f79a4" strokeWidth={2} connectNulls={false} isAnimationActive={false} /><Line dataKey="cumulativeRate" name="2월부터 누적 가동률" stroke="#69a99c" strokeWidth={2} connectNulls={false} isAnimationActive={false} /></LineChart></ResponsiveContainer></div>
       <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[720px] text-xs"><caption className="sr-only">측정 월별 당월 누적 RF 집계</caption><thead><tr>{["측정 월", "당월 출석", "당월 목표", "당월 가동률", "2월부터 누적 출석", "누적 목표", "누적 가동률"].map(label => <th key={label} scope="col" className={tableCell}>{label}</th>)}</tr></thead><tbody>{measurementSeries.map(row => <tr key={row.month} className="border-t"><th scope="row" className={tableCell}>{row.label}</th>{[row.attended, row.target].map((value, index) => <td key={index} className={tableCell}>{number(value)}</td>)}<td className={tableCell}>{rate(row.rate)}</td><td className={tableCell}>{number(row.cumulativeAttended)}</td><td className={tableCell}>{number(row.cumulativeTarget)}</td><td className={tableCell}>{rate(row.cumulativeRate)}</td></tr>)}</tbody></table></div>
     </AnalysisPanel>
