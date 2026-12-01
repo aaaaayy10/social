@@ -6,7 +6,7 @@ import { PageHeader, StatCard, StatsGrid } from "@/components/page-shell";
 import { AnalysisPanel, downloadCsv, tableCell } from "@/components/program-analysis-ui";
 import { Button } from "@/components/ui/button";
 import { rfPrograms, rfUtilizationReference as reference, rfUtilizationRows, selectRfUtilization, summarizeRfUtilization } from "@/lib/rf-utilization";
-import { rfMeasurementBaseline, selectRfMonthMeasurement, summarizeRfMonthMeasurement } from "@/lib/rf-month-measurement";
+import { rfMeasurementBaseline, rfMeasurementMonths, rfMonthlyMeasurementInputs, selectRfMonthMeasurement, summarizeRfMonthMeasurement, summarizeRfMeasurementSemesters } from "@/lib/rf-month-measurement";
 
 const number = (value: number | null) => value === null ? "자료 없음" : Math.round(value).toLocaleString("ko-KR");
 const rate = (value: number | null, empty = "집계 불가") => value === null ? empty : `${Math.round(value)}%`;
@@ -18,13 +18,18 @@ export function RfUtilization() {
   const [program, setProgram] = useState("all");
   const [period, setPeriod] = useState("all");
   const [sort, setSort] = useState("default");
-  const [measurementMonth, setMeasurementMonth] = useState("2026-08");
+  const [measurementMonth, setMeasurementMonth] = useState(rfMeasurementMonths.at(-1)!);
   const measurementRows = selectRfMonthMeasurement(measurementMonth, program);
   const measuredMonth = summarizeRfMonthMeasurement(measurementRows, false);
   const measuredCumulative = summarizeRfMonthMeasurement(measurementRows, true);
   const historical = rfMeasurementBaseline.history.find(row => row.month === measurementMonth);
-  const measurementSource = measurementMonth === "2026-08" ? rfMeasurementBaseline.source : historical?.source;
+  const measurementSource = measurementMonth === "2026-08" ? rfMeasurementBaseline.source : historical?.source ?? (measurementMonth > "2026-08" ? rfMonthlyMeasurementInputs.source : undefined);
   const monthlyLabel = historical?.monthlyLabel ?? `${Number(measurementMonth.slice(5))}월`;
+  const semesters = summarizeRfMeasurementSemesters(measurementMonth, program);
+  const measurementSeries = rfMeasurementMonths.filter(month => month <= measurementMonth).map(month => {
+    const selected = selectRfMonthMeasurement(month, program), monthlyResult = summarizeRfMonthMeasurement(selected, false), cumulativeResult = summarizeRfMonthMeasurement(selected, true);
+    return { month, label: rfMeasurementBaseline.history.find(row => row.month === month)?.monthlyLabel ?? `${Number(month.slice(5))}월`, attended: monthlyResult.attended, target: monthlyResult.target, rate: monthlyResult.rate, cumulativeAttended: cumulativeResult.attended, cumulativeTarget: cumulativeResult.target, cumulativeRate: cumulativeResult.rate };
+  });
   const rows = selectRfUtilization(period, program);
   const summary = summarizeRfUtilization(rows);
   const monthly = months.filter(month => rows.some(row => row.month === month)).map(month => ({ month, ...summarizeRfUtilization(rows.filter(row => row.month === month)) }));
@@ -37,7 +42,7 @@ export function RfUtilization() {
   const periodLabel = periods.find(row => row.value === period)?.label ?? `${Number(period.slice(5))}월`;
   const programLabel = rfPrograms.find(row => row.code === program)?.name ?? "RF 전체 10개 프로그램";
   const exportMeasurement = () => downloadCsv(`RF-측정월기준-${measurementMonth}.csv`, [
-    ["측정 월", "프로그램", "측정 월 수납 인원", "당월 출석", "당월 수업", "당월 목표", "당월 가동률(%)", "2월부터 누적 출석", "누적 수업", "측정 월 인원 기준 누적 목표", "누적 가동률(%)", "출처"],
+    ["측정 월", "프로그램", "목표 적용 수납 인원(9~11월은 11월30일)", "당월 출석", "당월 수업", "당월 목표", "당월 가동률(%)", "2월부터 누적 출석", "누적 수업", "측정 월 인원 기준 누적 목표", "누적 가동률(%)", "출처"],
     ...measurementRows.map(row => {
       const monthlyResult = summarizeRfMonthMeasurement([row], false), cumulativeResult = summarizeRfMonthMeasurement([row], true);
       return [monthlyLabel, row.name, row.paid, row.monthlyAttended, row.monthlySessions, monthlyResult.target === null ? null : Math.round(monthlyResult.target), monthlyResult.rate === null ? null : Math.round(monthlyResult.rate), row.cumulativeAttended, row.cumulativeSessions, cumulativeResult.target === null ? null : Math.round(cumulativeResult.target), cumulativeResult.rate === null ? null : Math.round(cumulativeResult.rate), measurementSource ?? "8월 누적 엑셀 + 이후 RF 원본 · 측정 월 수납 인원 확인 필요"];
@@ -51,26 +56,36 @@ export function RfUtilization() {
   ]);
 
   return <section className="space-y-5" aria-label="RF 가동률 측정 분석">
-    <PageHeader title="RF 가동률 측정" eyebrow="2026년 10월까지 · RF 10개 프로그램" description="기존 엑셀의 80% 출석 목표 대비 실제 RF 출석 실적을 비교합니다." actions={<Button variant="outline" onClick={exportCsv}>RF 가동률 CSV</Button>} />
+    <PageHeader title="RF 가동률 측정" eyebrow="2026년 11월까지 · RF 10개 프로그램" description="측정 월의 수납 인원으로 당월·누적 출석 목표를 계산합니다." actions={<Button variant="outline" onClick={exportMeasurement}>RF 측정 결과 CSV</Button>} />
     <div className="flex flex-wrap items-end gap-3 rounded-2xl border bg-card p-4">
       <label className="grid min-w-0 gap-2 text-xs">프로그램<select aria-label="RF 프로그램 선택" className={selectClass} value={program} onChange={event => setProgram(event.target.value)}><option value="all">RF 전체 10개</option>{rfPrograms.map(row => <option key={row.code} value={row.code}>{row.name}</option>)}</select></label>
       <p className="text-xs leading-6 text-muted-foreground">상·하반기 및 전체 요약은 선택한 프로그램 기준입니다. 반기는 기존 엑셀처럼 상반기 2~8월, 하반기 9월 이후로 구분합니다.</p>
     </div>
     <AnalysisPanel title="측정 월 기준 당월·누적 가동률" description="목표는 측정하는 달의 수납 인원을 적용합니다. 누적 실적은 이전 누적 출석에 해당 달 출석을 더합니다.">
-      <label className="inline-grid gap-2 text-xs">누적 종료 월<select aria-label="RF 누적 종료 월" className={selectClass} value={measurementMonth} onChange={event => setMeasurementMonth(event.target.value)}>{months.map(month => <option key={month} value={month}>2월 시작 ~ {Number(month.slice(5))}월</option>)}</select></label>
+      <label className="inline-grid gap-2 text-xs">누적 종료 월<select aria-label="RF 누적 종료 월" className={selectClass} value={measurementMonth} onChange={event => setMeasurementMonth(event.target.value)}>{rfMeasurementMonths.map(month => <option key={month} value={month}>2월 시작 ~ {Number(month.slice(5))}월</option>)}</select></label>
       <Button variant="outline" className="ml-3" onClick={exportMeasurement}>측정 결과 CSV</Button>
       <div className="mt-4 grid gap-4 md:grid-cols-2" aria-live="polite" aria-label="RF 측정 월 기준 결과">
         <StatCard label={`${monthlyLabel} RF 가동률`} value={rate(measuredMonth.rate, measuredMonth.sessions === 0 ? "미운영" : "자료 확인 필요")} description={`출석 ${number(measuredMonth.attended)} / 목표 ${number(measuredMonth.target)}명·회 · 수업 ${number(measuredMonth.sessions)}회`} />
         <StatCard label={`2~${Number(measurementMonth.slice(5))}월 누적 RF 가동률`} value={rate(measuredCumulative.rate, measuredCumulative.sessions === 0 ? "미운영" : "자료 확인 필요")} description={`누적 출석 ${number(measuredCumulative.attended)} / 목표 ${number(measuredCumulative.target)}명·회 · 누적 수업 ${number(measuredCumulative.sessions)}회`} tone="brand" />
       </div>
-      <p className="mt-3 text-xs leading-6 text-muted-foreground">{measurementSource ? `출처: ${measurementSource} · 기존 측정 엑셀의 수납 인원·출석·누적 수업 횟수 보존 · 목표는 반올림 전 값으로 계산, 화면은 정수 반올림. 원본의 프로그램별 목표 중간 반올림으로 목표 표시 합계가 1명·회 차이날 수 있습니다. 5~6월 자료는 합산 측정값이며 5월 단독으로 나누지 않습니다.` : "9~10월 누적은 8월 엑셀의 누적 출석·수업 횟수에 이후 RF 원본 실적을 더합니다. 해당 월 측정 수납 인원이 없어 목표·가동률은 미확정입니다. 5월 단독 측정 인원·이전 누적값도 별도 자료가 필요합니다. 다른 날짜의 수납 인원을 임의 적용하지 않습니다."}</p>
+      <p className="mt-3 text-xs leading-6 text-muted-foreground">{measurementMonth > "2026-08" ? `출석 출처: ${measurementSource} · 합계 열 대신 날짜별 인원 직접 합산. 8월 엑셀 누적 13,487명·회에서 이어 계산합니다. 목표는 사용자 지정에 따라 9·10·11월 모두 ${rfMonthlyMeasurementInputs.snapshot.asOf} 수납 인원을 적용합니다. 과거 실제 출석 대상 인원이 아닌 RF 측정 목표 기준입니다.` : measurementSource ? `출처: ${measurementSource} · 기존 측정 엑셀의 수납 인원·출석·누적 수업 횟수 보존. 5~6월은 합산 측정값이며 5월 단독으로 나누지 않습니다.` : "5월 단독 측정 수납 인원·이전 누적값은 별도 자료가 필요합니다."} 계산은 반올림 전 값, 화면과 CSV는 정수 반올림입니다.</p>
+      <h3 className="mb-3 mt-5 text-sm font-semibold">측정 월 수납 인원 기준 · 상·하반기 비교</h3>
+      <StatsGrid className="grid-cols-1 md:grid-cols-3">{[
+        { label: `상반기 2~${measurementMonth <= "2026-08" ? Number(measurementMonth.slice(5)) : 8}월`, result: semesters.upper },
+        { label: measurementMonth <= "2026-08" ? "하반기 미운영" : `하반기 9~${Number(measurementMonth.slice(5))}월`, result: semesters.lower },
+        { label: `전체 2~${Number(measurementMonth.slice(5))}월`, result: semesters.total },
+      ].map(item => <StatCard key={item.label} label={item.label} value={rate(item.result.rate, item.result.sessions === 0 ? "미운영" : "자료 확인 필요")} description={`출석 ${number(item.result.attended)} / 목표 ${number(item.result.target)}명·회`} />)}</StatsGrid>
     </AnalysisPanel>
-    <details className="rounded-2xl border bg-card p-5"><summary className="cursor-pointer text-sm font-semibold">수업일별 대상 기준 재집계 참고 통계</summary><div className="mt-4">
+    <AnalysisPanel title="측정 월별 당월·누적 가동률 추이" description="당월과 2월부터의 누적값을 비교합니다. 9~11월 목표는 모두 11월 30일 수납 인원 기준입니다. 5월 단독 값은 자료 없음으로 표시합니다.">
+      <div className="h-64 min-w-0" role="img" aria-label="측정 월별 당월 누적 RF 가동률 차트"><ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 700, height: 256 }}><LineChart data={measurementSeries} margin={{ top: 10, left: -10, right: 8 }}><CartesianGrid vertical={false} strokeDasharray="3 3" /><XAxis dataKey="label" tick={{ fontSize: 10 }} /><YAxis domain={[0, "auto"]} tick={{ fontSize: 10 }} tickFormatter={value => `${Math.round(value)}%`} /><Tooltip formatter={(value: unknown) => rate(typeof value === "number" ? value : null)} /><Legend /><ReferenceLine y={100} stroke="#98aaa4" strokeDasharray="4 4" /><Line dataKey="rate" name="당월·측정기간 가동률" stroke="#4f79a4" strokeWidth={2} connectNulls={false} isAnimationActive={false} /><Line dataKey="cumulativeRate" name="2월부터 누적 가동률" stroke="#69a99c" strokeWidth={2} connectNulls={false} isAnimationActive={false} /></LineChart></ResponsiveContainer></div>
+      <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[720px] text-xs"><caption className="sr-only">측정 월별 당월 누적 RF 집계</caption><thead><tr>{["측정 월", "당월 출석", "당월 목표", "당월 가동률", "2월부터 누적 출석", "누적 목표", "누적 가동률"].map(label => <th key={label} scope="col" className={tableCell}>{label}</th>)}</tr></thead><tbody>{measurementSeries.map(row => <tr key={row.month} className="border-t"><th scope="row" className={tableCell}>{row.label}</th>{[row.attended, row.target].map((value, index) => <td key={index} className={tableCell}>{number(value)}</td>)}<td className={tableCell}>{rate(row.rate)}</td><td className={tableCell}>{number(row.cumulativeAttended)}</td><td className={tableCell}>{number(row.cumulativeTarget)}</td><td className={tableCell}>{rate(row.cumulativeRate)}</td></tr>)}</tbody></table></div>
+    </AnalysisPanel>
+    <details className="rounded-2xl border bg-card p-5"><summary className="cursor-pointer text-sm font-semibold">수업일별 대상 기준 재집계 참고 통계</summary><div className="mt-4 space-y-5">
     <StatsGrid className="grid-cols-1 md:grid-cols-3">
       {periods.map(item => { const result = summarizeRfUtilization(selectRfUtilization(item.value, program)); return <StatCard key={item.value} label={`${item.label} RF 가동률`} value={rate(result.rate, result.status)} description={`출석 ${number(result.attended)} / 목표 ${number(result.target)}명·회 · 수업 ${number(result.sessions)}회`} tone={item.value === "all" ? "brand" : "default"} />; })}
     </StatsGrid>
-    </div></details>
     <AnalysisPanel title="수업일별 대상 재집계 · 선택 기간 분석" description="아래는 수업일별 대상 기준 참고 통계입니다. 기간 선택은 아래 요약·차트·상세표·CSV에 함께 적용되며, 위 측정 월 기준 당월·누적 결과와는 별도로 조회합니다.">
+      <Button variant="outline" className="mb-4" onClick={exportCsv}>RF 참고 통계 CSV</Button>
       <label className="inline-grid gap-2 text-xs">기간<select aria-label="RF 분석 기간" className={selectClass} value={period} onChange={event => setPeriod(event.target.value)}>{periods.map(item => <option key={item.value} value={item.value}>{item.label}</option>)}{months.map(month => <option key={month} value={month}>{Number(month.slice(5))}월</option>)}</select></label>
       <div className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-4" aria-live="polite" aria-label="RF 선택 범위 요약">
         {[['가동률', rate(summary.rate, summary.status)], ['실제 RF 출석', `${number(summary.attended)}명·회`], ['80% 출석 목표', `${number(summary.target)}명·회`], ['운영 수업', `${number(summary.sessions)}회`]].map(([label, value]) => <p key={label} className="rounded-xl bg-secondary/40 p-4 text-xs"><span className="block text-muted-foreground">{label}</span><strong className="mt-2 block text-xl tabular-nums">{value}</strong></p>)}
@@ -96,6 +111,7 @@ export function RfUtilization() {
       <p className="text-sm leading-7">출석 {number(reference.septemberReference.attended)}명·회 · 목표 {number(reference.septemberReference.target)}명·회 · 가동률 <strong>{rate(reference.septemberReference.attended / reference.septemberReference.target * 100)}</strong></p>
       <p className="mt-2 text-xs leading-6 text-muted-foreground">출처: {reference.septemberReference.file}. 당시 수납 인원×횟수로 산출한 참고값이며, 현재 9월 전체 출석 및 수업일별 대상 집계로 덮어쓰지 않습니다.</p>
     </AnalysisPanel>
+    </div></details>
     <details className="rounded-2xl border bg-card p-5 text-xs leading-7"><summary className="cursor-pointer font-semibold">계산 방법·자료 출처·집계 범위</summary>
       <p className="mt-3">측정 월 기준: 당월 목표 = 측정 월 수납 인원 × 당월 수업 횟수 × 80%, 누적 목표 = 측정 월 수납 인원 × 2월부터의 누적 수업 횟수 × 80%. 이전 목표를 단순 합산하지 않으며 측정 월 인원이 바뀌면 누적 목표도 다시 계산합니다. 이 방식은 RF 가동률 측정용이며 기존 출석/결석 관리의 대상·비율은 변경하지 않습니다.</p>
       <p>아래 월별·프로그램별 차트와 상세표 및 기존 CSV는 수업일별 대상 기준 재집계 참고 자료입니다. {reference.policy} 중도 등록은 입금일·개강일 중 늦은 날부터, 환불은 당일부터 제외합니다.</p>
