@@ -12,6 +12,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { AnalysisPanel, downloadCsv, number, percent, tableCell } from "@/components/program-analysis-ui";
 
+function benefitCount(program: (typeof data.programs)[number]): number | null {
+  const profile = detailData.programs.find(row => row.name === program.name);
+  if (!profile || detailData.asOf !== data.asOf || profile.registrants !== program.registrants || Object.values(profile.categories).reduce((sum, value) => sum + value, 0) !== program.registrants) return null;
+  return Object.entries(profile.categories).reduce((sum, [category, count]) => sum + (["수급자", "차상위"].includes(category) ? count : 0), 0);
+}
+
 export function ProgramDemographics() {
   const [selected, setSelected] = useState("all");
   const [programSearch, setProgramSearch] = useState("");
@@ -26,9 +32,12 @@ export function ProgramDemographics() {
   const categories = program ? categoryProfile?.categories ?? null : data.total.categories;
   const ranked = [...data.programs].sort((a, b) => b.registrants - a.registrants);
   const older = current.ageCounts.slice(3).reduce((sum, count) => sum + count, 0);
-  const headers = ["프로그램", "실인원(프로그램 내 중복 제외)", "남", "여", "성별 미상", "평균 만 나이", "나이 유효 인원", "나이 제외 인원", ...data.ageGroups, "기준일"];
+  const headers = ["프로그램", "실인원(프로그램 내 중복 제외)", "남", "여", "감면혜택 대상자(수급자·차상위)", "감면 대상 비율(%)", "성별 미상", "평균 만 나이", "나이 유효 인원", "나이 제외 인원", ...data.ageGroups, "기준일"];
   function exportCsv() {
-    downloadCsv(`성별_연령_현황분석_${data.asOf}.csv`, [headers, ...data.programs.map(row => [row.name, row.registrants, row.genders.male, row.genders.female, row.genders.unknown, row.averageAge, row.ageKnown, row.ageUnknown, ...row.ageCounts, data.asOf])]);
+    downloadCsv(`성별_연령_현황분석_${data.asOf}.csv`, [headers, ...data.programs.map(row => {
+      const count = benefitCount(row);
+      return [row.name, row.registrants, row.genders.male, row.genders.female, count, count === null || row.registrants === 0 ? null : Number((count / row.registrants * 100).toFixed(1)), row.genders.unknown, row.averageAge, row.ageKnown, row.ageUnknown, ...row.ageCounts, data.asOf];
+    })]);
   }
   return <PageShell>
     <PageHeader title="이용자 분석" eyebrow={`${data.asOf} 기준 · 최신 세부 현황 명부`} description="이용자번호 중복을 제거한 성별·연령 구성과 복수 강좌 이용 현황입니다." actions={<Button variant="outline" onClick={exportCsv}><Download className="size-4" />분석 CSV 다운로드</Button>} />
@@ -51,8 +60,8 @@ export function ProgramDemographics() {
       <div className="xl:col-span-2"><AnalysisPanel title="프로그램별 이용 규모 비교" description={'명부 ' + data.programs.length + '개 프로그램 · 프로그램 내 중복 제외 · 강좌 간 중복 포함 ' + number(data.total.programEnrollments) + '건 대비 비중 · ' + data.asOf}><VisualBars label="프로그램별 이용 규모 시각화" values={(program ? [program] : ranked.slice(0,10)).map(row=>({label:row.name,value:row.registrants,share:row.registrants/data.total.programEnrollments*100,detail:program ? '선택한 프로그램 · 비중의 분모는 전체 강좌 이용 건수' : '이용 규모 상위 10개 · 서로 다른 전체 실인원 합계가 아님'}))} /></AnalysisPanel></div>
       <div className="xl:col-span-2">    <AnalysisPanel title="프로그램별 성별·연령 분석표" description={`명부의 ${data.programs.length}개 프로그램 · 이름을 누르면 위 상세 분석이 바뀝니다. 검색은 이 표에만 적용되며 CSV는 전체 명부를 내려받습니다.`}>
       <div className="mb-4 flex flex-wrap items-end gap-3"><label htmlFor="demographic-table-search" className="min-w-0 flex-1 text-xs font-medium">프로그램명 검색<Input id="demographic-table-search" aria-label="프로그램별 성별·연령 표 검색" className="mt-2" value={programSearch} onChange={event=>setProgramSearch(event.target.value)} placeholder="예: 필라테스, 노래, 건강" /></label>{programSearch && <Button variant="ghost" onClick={()=>setProgramSearch('')}>검색 초기화</Button>}<p aria-live="polite" className="py-2 text-xs text-muted-foreground">전체 {data.programs.length}개 중 {tablePrograms.length}개 표시</p></div>
-      <div className="overflow-x-auto"><table className="w-full text-xs"><caption className="sr-only">11월 4일 기준 프로그램별 성별·연령 분석</caption><thead><tr className="border-b"><th scope="col" className="px-3 py-3 text-left">프로그램</th>{["성별·연령 명부 실인원", "남", "여", "평균 만 나이", "75세 이상", "나이 제외"].map(label => <th key={label} scope="col" className={tableCell}>{label}</th>)}</tr></thead><tbody>{tablePrograms.map(row => <tr key={row.id} className="border-b hover:bg-secondary/50"><th scope="row" className="whitespace-nowrap px-3 py-3 text-left font-medium"><button type="button" className="rounded text-primary hover:underline focus-visible:outline-2 focus-visible:outline-ring" onClick={() => { setSelected(row.id); document.getElementById("demographic-program")?.scrollIntoView({ block: "center", behavior: "smooth" }); }}>{row.name}</button></th><td className={tableCell}>{number(row.registrants)}</td><td className={tableCell}>{number(row.genders.male)}</td><td className={tableCell}>{number(row.genders.female)}</td><td className={tableCell}>{row.averageAge.toFixed(1)}세</td><td className={tableCell}>{number(row.ageCounts.slice(3).reduce((sum, value) => sum + value, 0))}</td><td className={tableCell}>{row.ageUnknown}</td></tr>)}{tablePrograms.length===0&&<tr><td colSpan={7} className="p-6 text-center text-muted-foreground">검색 조건에 맞는 프로그램이 없습니다.</td></tr>}</tbody></table></div>
-      <p className="mt-4 text-xs leading-6 text-muted-foreground">출처: {data.source}. 여러 강좌 이용자는 프로그램별 인원에 각각 포함되므로 표의 인원을 합하면 {number(data.total.programEnrollments)}명이고, 전체 중복 제외 실인원 {number(data.total.registrants)}명과 다릅니다. 개인정보 원문은 화면 데이터에 포함하지 않습니다.</p>
+      <div className="overflow-x-auto"><table className="w-full text-xs"><caption className="sr-only">11월 4일 기준 프로그램별 성별·연령 분석</caption><thead><tr className="border-b"><th scope="col" className="px-3 py-3 text-left">프로그램</th>{["성별·연령 명부 실인원", "남", "여", "감면혜택 대상자", "평균 만 나이", "75세 이상", "나이 제외"].map(label => <th key={label} scope="col" className={tableCell}>{label}</th>)}</tr></thead><tbody>{tablePrograms.map(row => { const count = benefitCount(row); return <tr key={row.id} className="border-b hover:bg-secondary/50"><th scope="row" className="whitespace-nowrap px-3 py-3 text-left font-medium"><button type="button" className="rounded text-primary hover:underline focus-visible:outline-2 focus-visible:outline-ring" onClick={() => { setSelected(row.id); document.getElementById("demographic-program")?.scrollIntoView({ block: "center", behavior: "smooth" }); }}>{row.name}</button></th><td className={tableCell}>{number(row.registrants)}</td><td className={tableCell}>{number(row.genders.male)}</td><td className={tableCell}>{number(row.genders.female)}</td><td className={tableCell}>{count === null ? "자료 없음" : count === 0 ? "0명(0%)" : `${number(count)}명(${percent(count, row.registrants)})`}</td><td className={tableCell}>{row.averageAge.toFixed(1)}세</td><td className={tableCell}>{number(row.ageCounts.slice(3).reduce((sum, value) => sum + value, 0))}</td><td className={tableCell}>{row.ageUnknown}</td></tr>; })}{tablePrograms.length===0&&<tr><td colSpan={8} className="p-6 text-center text-muted-foreground">검색 조건에 맞는 프로그램이 없습니다.</td></tr>}</tbody></table></div>
+      <p className="mt-4 text-xs leading-6 text-muted-foreground">출처: {data.source}. 감면혜택 대상자는 수급자·차상위 대상구분 합계이며 수급자(유료)·장애인·기타 구분은 포함하지 않습니다. 비율은 같은 {data.asOf} 명부의 해당 프로그램 실인원 대비이며, 실제 감면 처리 건수 또는 최신 등록자 비율로 해석하지 않습니다. 여러 강좌 이용자는 프로그램별 인원에 각각 포함되므로 표의 인원을 합하면 {number(data.total.programEnrollments)}명이고, 전체 중복 제외 실인원 {number(data.total.registrants)}명과 다릅니다. 개인정보 원문은 화면 데이터에 포함하지 않습니다.</p>
     </AnalysisPanel></div>
     </section>
     <AnalysisPanel title={`${title} · 성별·연령 요약`}>
