@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import november from '../src/data/attendance-november.json';
+import measurement from '../src/data/rf-monthly-measurements.json';
+import {attendance,calculateAttendance,summarizeAttendance,validateAttendance} from '../src/lib/attendance-analysis';
+
+validateAttendance();
+const rows=attendance.records.filter(r=>r.month==='2026-11');
+const total=summarizeAttendance(rows),historical=summarizeAttendance(attendance.records.filter(r=>r.month<'2026-11'));
+assert.equal(rows.length,45);
+assert.equal(new Set(rows.map(r=>r.programCode)).size,45);
+assert.deepEqual([historical.attended,historical.sessions,historical.expected],[43175,1869,58989]);
+assert.deepEqual([total.attended,total.sessions,total.expected,total.absent,total.verifiedCount,total.pendingCount],[6011,272,8276,2265,45,0]);
+assert.deepEqual([summarizeAttendance(attendance.records).attended,summarizeAttendance(attendance.records).sessions,summarizeAttendance(attendance.records).expected],[49186,2141,67265]);
+assert.deepEqual([summarizeAttendance(rows.filter(r=>r.sourceType==='manual')).attended,summarizeAttendance(rows.filter(r=>r.sourceType==='manual')).sessions],[3593,205]);
+assert.deepEqual([summarizeAttendance(rows.filter(r=>r.sourceType==='rf')).attended,summarizeAttendance(rows.filter(r=>r.sourceType==='rf')).sessions],[2418,67]);
+for(const input of measurement.records.filter(r=>r.month==='2026-11'))assert.deepEqual(rows.find(r=>r.programCode===input.code)!.dailyCounts,input.dailyCounts);
+for(const record of rows){const result=calculateAttendance(record),classes=november.classes.find(r=>r.programCode===record.programCode)!;
+ assert.equal(result.attended,classes.classes.reduce((s,c)=>s+c.count,0));
+ assert.equal(result.sessions,classes.classes.length);
+ assert.ok(result.attendanceRate!==null&&result.attendanceRate>=0&&result.attendanceRate<=100);
+ assert.equal(result.expected! -result.attended!,result.absent);
+ assert.ok(classes.classes.every(c=>c.date===null||c.date.startsWith('2026-11-')));
+}
+const find=(name:string)=>rows.map(calculateAttendance).find(r=>r.programName===name)!;
+assert.deepEqual([find('풀잎합창단').attended,find('풀잎합창단').sessions],[110,3]);
+assert.deepEqual([find('힐링수채화').attended,find('힐링수채화').sessions],[37,4]);
+assert.deepEqual([find('라인댄스 2').sourceType,find('라인댄스 2').attended],['manual',419]);
+assert.deepEqual([find('요가 2').attended,find('필라테스 2').attended],[279,268]);
+assert.equal(november.classes.find(r=>r.programCode===find('하모니카 중급').programCode)!.classes[3].date,null);
+assert.equal(november.adjustments.length,0);
+assert.equal(attendance.asOf,'2026-11-30');assert.equal(attendance.reviewedOn,'2026-12-08');
+console.log(JSON.stringify({november:total,all:summarizeAttendance(attendance.records),historicalUnchanged:true,rfSourceUnchanged:true,choirDeduplicated:true}));

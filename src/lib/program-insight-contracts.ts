@@ -1,6 +1,7 @@
 import rf from "@/data/rf-attendance.json";
-const year = rf.asOf.slice(0, 4),
-  months = [year + "-01", ...rf.months]
+import november from "@/data/attendance-november.json";
+const year = november.asOf.slice(0, 4),
+  months = [year + "-01", ...rf.months, november.period]
     .filter((v, i, a) => a.indexOf(v) === i)
     .sort();
 const last = months.at(-1)!;

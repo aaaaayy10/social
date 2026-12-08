@@ -2,6 +2,7 @@ import raw from "@/data/rf-attendance.json";
 import manual from "@/data/manual-attendance.json";
 import expectations from "@/data/attendance-expectations.json";
 import classDates from "@/data/attendance-class-dates.json";
+import november from "@/data/attendance-november.json";
 import { currentEnrollment } from "@/lib/program-metrics";
 import { isExcludedClass } from "@/lib/attendance-adjustments";
 
@@ -19,6 +20,8 @@ export type AttendanceRecord = { month: string; programCode: string; sourceId: s
 export type AttendanceSource = { id: string; month: string; type: "rf" | "manual"; format: string; scope: "full" | "partial"; visiblePrograms: number; expectedPrograms: number | null; readingStatus: string; metric: string; note: string; source?: string; sourceSha256?: string };
 export type AttendanceProgram = { code: string; name: string; type: "rf" | "manual" };
 export type AttendanceReview = { month: string; programCode: string; program: string; sourceType: string; attended: number; sessions: number; expected: number | null; reason: string; issues: { date: string | null; count: number; eligible: number | null; slot: number; page?: number; reason: string }[] };
+const allEvidence = [...expectations.records, ...november.evidence] as VerifiedExpectation[];
+const allClassDates = [...classDates.records, ...november.classes];
 // Original RF records stay intact; line dance 2 uses the manual source only.
 const rfRecords = raw.records.filter(row => row.programCode !== "A1811").map(row => {
   if (!row.datedCounts) return row;
@@ -30,25 +33,28 @@ const januaryRecords: AttendanceRecord[] = programs.map(program => ({ month: "20
 const januarySources: AttendanceSource[] = (["rf", "manual"] as const).map(type => ({ id: "january-vacation-" + type, month: "2026-01", type, format: "user-confirmation", scope: "full", visiblePrograms: programs.filter(program => program.type === type).length, expectedPrograms: programs.filter(program => program.type === type).length, readingStatus: "사용자 확인", metric: "방학 휴강", note: "1월 전체 방학 · 실적0" }));
 export const attendance = {
   ...raw,
+  asOf: november.asOf,
+  periodEnd: november.period,
   periodStart: "2026-01",
-  months: ["2026-01", ...raw.months],
+  months: ["2026-01", ...raw.months, november.period],
   programs,
-  sources: [...raw.sources.map(source => ({ ...source, visiblePrograms: rfRecords.filter(row => row.sourceId === source.id).length, expectedPrograms: 10 })), ...manual.sources, ...januarySources] as AttendanceSource[],
-  records: [...rfRecords, ...manual.records, ...januaryRecords] as AttendanceRecord[],
+  sources: [...raw.sources.map(source => ({ ...source, visiblePrograms: rfRecords.filter(row => row.sourceId === source.id).length, expectedPrograms: 10 })), ...manual.sources, ...januarySources, ...november.sources] as AttendanceSource[],
+  records: [...rfRecords, ...manual.records, ...januaryRecords, ...november.records] as AttendanceRecord[],
   paidSnapshot: { ...raw.paidSnapshot, programs: [...raw.paidSnapshot.programs.filter(row => row.programCode !== "A1811"), ...manual.programs.map(row => ({ programCode: row.code, paid: row.paid }))] },
   manualSource: { name: manual.source, pageCount: manual.pageCount, conflicts: manual.conflicts },
-  review: expectations.review as AttendanceReview[],
+  review: [...expectations.review, ...november.review] as AttendanceReview[],
   readingComplete: expectations.readingComplete,
-  reviewedOn: expectations.reviewedOn,
+  reviewedOn: november.reviewedOn,
+  updateNotes: november.notes,
   corrections: classDates.rfCorrections,
-  adjustments: expectations.adjustments,
+  adjustments: [...expectations.adjustments, ...november.adjustments],
 };
 export function calculateAttendance(record: AttendanceRecord) {
   const program = attendance.programs.find(row => row.code === record.programCode);
   const paid = program ? currentEnrollment(program.name)?.paid ?? null : null;
   const attended = record.dailyCounts === null ? record.manualTotal : record.dailyCounts.reduce((sum, count) => sum + count, 0);
   const sessions = record.dailyCounts === null ? record.manualSessions : record.dailyCounts.filter(count => count > 0).length;
-  const evidence = (expectations.records as VerifiedExpectation[]).find(row => row.month === record.month && row.programCode === record.programCode);
+  const evidence = allEvidence.find(row => row.month === record.month && row.programCode === record.programCode);
   const result = sessions === 0 && attended === 0
     ? { expected: 0, absent: 0, attendanceRate: null, absenceRate: null, verification: "closed" as const }
     : verifiedAttendance(attended, sessions, evidence);
@@ -68,7 +74,7 @@ export function summarizeAttendance(records: AttendanceRecord[]) {
 }
 export function validateAttendance() {
   const expectationKeys = new Set<string>();
-  for (const evidence of expectations.records as VerifiedExpectation[]) {
+  for (const evidence of allEvidence) {
     const key = evidence.month + "|" + evidence.programCode;
     if (expectationKeys.has(key) || !attendance.records.some(row => row.month === evidence.month && row.programCode === evidence.programCode)) throw new Error("출석 대상 자료의 중복 또는 집계 범위를 확인해 주세요.");
     expectationKeys.add(key);
@@ -79,7 +85,7 @@ export function validateAttendance() {
     if (seen.has(key)) throw new Error("중복 월·프로그램 집계가 있습니다.");
     seen.add(key);
     calculateAttendance(row);
-    const sourceClasses = classDates.records.find(record => record.month === row.month && record.programCode === row.programCode);
+    const sourceClasses = allClassDates.find(record => record.month === row.month && record.programCode === row.programCode);
     const classes = sourceClasses ? { ...sourceClasses, classes: sourceClasses.classes.filter(item => !isExcludedClass(row.programCode, item.date)) } : undefined;
     if (row.month !== "2026-01" && (!classes || classes.classes.length !== calculateAttendance(row).sessions || classes.classes.reduce((sum, item) => sum + item.count, 0) !== calculateAttendance(row).attended)) throw new Error("전체 원본 회차의 날짜·합계 대조가 누락되었습니다.");
     if (attendance.programs.find(program => program.code === row.programCode)?.type !== row.sourceType) throw new Error("RF·수기 분류가 일치하지 않습니다.");

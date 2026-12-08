@@ -33,7 +33,7 @@ export function ProgramOverviewDashboard() {
       <Link href="/dashboard/revenues" className="rounded-2xl focus-visible:outline-2 focus-visible:outline-ring"><StatCard label="관리 필요 · 미완료" value={management ? `${management.pending}건` : failed ? "조회 실패" : "조회 중"} description={management ? `전체 ${management.total}건 · 상세 확인 →` : "관리 필요에서 다시 확인 →"} tone="warning" /></Link>
     </StatsGrid>
     <div className="grid gap-5 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-      <AnalysisPanel title="월별 실제 참여 추이" description={`1~10월 합계 ${number(total.attended)}명·회 · RF와 수기 출석 합산`}>
+      <AnalysisPanel title="월별 실제 참여 추이" description={`1~11월 합계 ${number(total.attended)}명·회 · RF와 수기 출석 합산`}>
         <div className="h-64 min-w-0" role="img" aria-label="월별 RF와 수기 참여 연인원 막대 그래프"><ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 600, height: 256 }}><BarChart data={monthly} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}><CartesianGrid strokeDasharray="3 3" vertical={false} /><XAxis dataKey="month" tick={{ fontSize: 11 }} /><YAxis width={46} tick={{ fontSize: 11 }} /><Tooltip /><Legend /><Bar dataKey="RF" stackId="visits" fill={palette[0]} /><Bar dataKey="수기" stackId="visits" fill={palette[1]} radius={[4, 4, 0, 0]} /></BarChart></ResponsiveContainer></div>
         <details className="mt-3 text-xs"><summary className="cursor-pointer">월별 수치 확인</summary><table className="mt-2 w-full text-right"><caption className="sr-only">월별 참여 연인원, 단위 명·회</caption><thead><tr><th scope="col">월</th><th scope="col">RF</th><th scope="col">수기</th><th scope="col">합계</th></tr></thead><tbody>{monthly.map(row => <tr key={row.month}><th scope="row">{row.month}</th><td>{number(row.RF)}</td><td>{number(row.수기)}</td><td>{number(row.RF + row.수기)}</td></tr>)}</tbody></table></details>
         <p className="mt-3 text-xs leading-6 text-muted-foreground">1월 방학 · 8월 건강100세 운동교실만 운영. 참여 연인원은 반복 출석을 포함하며 실인원과 구분합니다.</p>
@@ -49,6 +49,6 @@ export function ProgramOverviewDashboard() {
         </AnalysisPanel>
       </div>
     </div>
-    <p className="text-xs leading-6 text-muted-foreground">자료별 기준: 등록·대기·수납·환불 현황은 {programMetrics.asOf} 현황표, 수납 실인원·금액은 {programMetrics.ledgerAsOf} 세부 명부입니다. 성별·연령과 실제 출석은 11월 4일 자료 범위를 유지합니다. 최신 현황표와 명부의 차이는 구분하며 현재 수납 인원으로 과거 출석 대상을 추정하지 않습니다.</p>
+    <p className="text-xs leading-6 text-muted-foreground">자료별 기준: 등록·대기·수납·환불 현황은 {programMetrics.asOf} 현황표, 수납 실인원·금액은 {programMetrics.ledgerAsOf} 세부 명부입니다. 성별·연령은 11월 4일 명부, 실제 출석은 11월 30일까지의 자료입니다. 최신 현황표와 명부의 차이는 구분하며 현재 수납 인원으로 과거 출석 대상을 추정하지 않습니다.</p>
   </section>;
 }

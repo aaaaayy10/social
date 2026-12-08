@@ -143,8 +143,8 @@ assert.equal(low.fieldId, high.fieldId);
 assert.ok(
   high.attendance.attendanceRate! - low.attendance.attendanceRate! >= 10,
 );
-assert.ok(participation.facts.join(" ").includes("58.1%"));
-assert.ok(participation.facts.join(" ").includes("77.5%"));
+assert.ok(participation.facts.join(" ").includes(low.attendance.attendanceRate!.toFixed(1)+'%'));
+assert.ok(participation.facts.join(" ").includes(high.attendance.attendanceRate!.toFixed(1)+'%'));
 assert.ok(participation.basis.includes("원인으로 입증된 것은 아님"));
 for (const t of base.participation.trends) {
   assert.equal(Number(t.to.slice(5)) - Number(t.from.slice(5)), 1);
@@ -170,8 +170,8 @@ assert.deepEqual(
 );
 assert.equal(buildProgramAnalysisInsights("second").period.from, "2026-09");
 assert.throws(() => buildProgramAnalysisInsights("invalid"));
-assert.equal(base.summary.attended, 43175);
-assert.equal(base.summary.expected, 58989);
+assert.equal(base.summary.attended, 49186);
+assert.equal(base.summary.expected, 67265);
 const report = buildProgramAnalysisInsightReport(all);
 assert.ok(report.includes("A4 landscape"));
 assert.ok(report.includes("37건"));
@@ -210,7 +210,7 @@ console.log(
     areas: all.areas.map((a) => a.category),
     titles: all.items.map((i) => i.title),
     genderPrograms: all.quality.genderPrograms,
-    actualVisits: 43175,
+    actualVisits: 49186,
     readOnly: true,
   }),
 );
@@ -236,8 +236,8 @@ assert.ok(health.basis.includes('대기자 명부 아님'));
 assert.ok(health.basis.includes('모든 강좌가 평균 75세 이상인 것은 아님'));
 const song=all.items[2],songSource=base.programs.find(p=>p.name==='힐링노래교실')!;
 assert.equal(songSource.adjusted,false);assert.equal(songSource.attendance.pendingCount,0);
-assert.equal(songSource.attendance.attended,1349);assert.equal(songSource.attendance.expected,2452);
-for(const value of ['70건','55.0%','45.0%','2위/45개','1,349','2,452'])assert.ok(song.facts.join(' ').includes(value));
+assert.equal(songSource.attendance.attended,1557);assert.equal(songSource.attendance.expected,2872);
+for(const value of ['70건','54.2%','45.8%','1,557','2,872'])assert.ok(song.facts.join(' ').includes(value));
 assert.ok(song.basis.includes('동일 집단 아님'));
 assert.ok(song.insight.includes('직접 EBG'));
 assert.ok(!buildProgramAnalysisInsights('2026-08').items.some(item=>item.id==='participation-song-ebg'));

@@ -1,0 +1,3316 @@
+{
+  "asOf": "2026-11-30",
+  "reviewedOn": "2026-12-08",
+  "period": "2026-11",
+  "sources": [
+    {
+      "id": "november-2026-scan",
+      "month": "2026-11",
+      "type": "manual",
+      "format": "scanned-operating-log",
+      "scope": "full",
+      "visiblePrograms": 8,
+      "expectedPrograms": 8,
+      "readingStatus": "원본 대조 완료",
+      "metric": "수업별 실제 참석 인원 합계",
+      "note": "원본 정정값 및 보강 반영 · RF 운영일지 중복 제외 · 합창단 동일 수업 중복 제외",
+      "source": "20261208111250652.pdf",
+      "sourceSha256": "12484401e1f84e1aad2364415f92a0bda073b3f721c515aeb048a3c4603196c6"
+    },
+    {
+      "id": "november-2026-paid",
+      "month": "2026-11",
+      "type": "manual",
+      "format": "scanned-operating-log",
+      "scope": "full",
+      "visiblePrograms": 25,
+      "expectedPrograms": 25,
+      "readingStatus": "원본 대조 완료",
+      "metric": "수업별 실제 참석 인원 합계",
+      "note": "원본 정정값 및 보강 반영 · RF 운영일지 중복 제외 · 합창단 동일 수업 중복 제외",
+      "source": "2026년 11월 노년사회화교육사업 강사료 운영일지 및 강사출근부.pdf",
+      "sourceSha256": "657f2d05e0aa899563802a2ccb3845ff277f48577d9d5a51bd054a513b17691b"
+    },
+    {
+      "id": "november-2026-volunteer",
+      "month": "2026-11",
+      "type": "manual",
+      "format": "scanned-operating-log",
+      "scope": "full",
+      "visiblePrograms": 1,
+      "expectedPrograms": 1,
+      "readingStatus": "원본 대조 완료",
+      "metric": "수업별 실제 참석 인원 합계",
+      "note": "원본 정정값 및 보강 반영 · RF 운영일지 중복 제외 · 합창단 동일 수업 중복 제외",
+      "source": "2026년 11월 노년사회화교육사업 재능기부 강사 운영일지 및 강사출근부.pdf",
+      "sourceSha256": "9017e2fc5cfc49f2704948a6d72b437db31595ac3f71dcef5c42af6270d61194"
+    },
+    {
+      "id": "november-2026-choir",
+      "month": "2026-11",
+      "type": "manual",
+      "format": "scanned-operating-log",
+      "scope": "full",
+      "visiblePrograms": 1,
+      "expectedPrograms": 1,
+      "readingStatus": "원본 대조 완료",
+      "metric": "수업별 실제 참석 인원 합계",
+      "note": "원본 정정값 및 보강 반영 · RF 운영일지 중복 제외 · 합창단 동일 수업 중복 제외",
+      "source": "2026년 11월 시니어합창단 프로그램 운영일지 및 강사출근부.pdf",
+      "sourceSha256": "81ee912439f62fb16b97d2c74c0b82a71cfad4d0fe1c1d38c7029ecb47cbb0e0"
+    },
+    {
+      "id": "november-2026-rf-screen",
+      "month": "2026-11",
+      "type": "rf",
+      "format": "user-screenshot",
+      "scope": "full",
+      "visiblePrograms": 10,
+      "expectedPrograms": 10,
+      "readingStatus": "날짜별 참석 셀 대조",
+      "metric": "RF 날짜별 실제 참석 인원 합계",
+      "note": "기존 11월 RF 측정에 사용한 캡처의 실제 참석 2,418명·회만 연계. 측정 목표 80%는 출석률 분모로 사용하지 않음.",
+      "source": "사용자 제공 2026년 9·10·11월 RF 날짜별 출석 화면"
+    }
+  ],
+  "records": [
+    {
+      "month": "2026-11",
+      "programCode": "A1811",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 419,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-7",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 115,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-15",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 158,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-16",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 270,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-11",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 145,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-12",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 169,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-13",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 282,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-17",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 67,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-37",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 95,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-41",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 75,
+      "manualSessions": 5,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-44",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 40,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-43",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 93,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-20",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 214,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-21",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 39,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-40",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 33,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-23",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 101,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-27",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 36,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-38",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 27,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-45",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 33,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-26",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 53,
+      "manualSessions": 5,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-39",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 49,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-28",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 118,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-35",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 60,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-34",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 65,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-33",
+      "sourceId": "november-2026-paid",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 65,
+      "manualSessions": 5,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-32",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 109,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-30",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 40,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-31",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 70,
+      "manualSessions": 9,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-18",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 33,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-19",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 77,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-22",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 34,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-1",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 150,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-29",
+      "sourceId": "november-2026-scan",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 112,
+      "manualSessions": 8,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-24",
+      "sourceId": "november-2026-volunteer",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 37,
+      "manualSessions": 4,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-36",
+      "sourceId": "november-2026-choir",
+      "sourceType": "manual",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 110,
+      "manualSessions": 3,
+      "readingStatus": "원본 대조 완료",
+      "note": "11월 운영일지 수업별 참석 인원 직접 합산 · 보강 및 정정값 포함"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1862",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        18
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-06",
+          "count": 18
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A0164",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        43,
+        42,
+        31,
+        37,
+        24,
+        43,
+        40,
+        39
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-03",
+          "count": 43
+        },
+        {
+          "date": "2026-11-05",
+          "count": 42
+        },
+        {
+          "date": "2026-11-06",
+          "count": 31
+        },
+        {
+          "date": "2026-11-10",
+          "count": 37
+        },
+        {
+          "date": "2026-11-13",
+          "count": 24
+        },
+        {
+          "date": "2026-11-17",
+          "count": 43
+        },
+        {
+          "date": "2026-11-24",
+          "count": 40
+        },
+        {
+          "date": "2026-11-26",
+          "count": 39
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1810",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        48,
+        48,
+        47,
+        45,
+        43,
+        40,
+        46
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-03",
+          "count": 48
+        },
+        {
+          "date": "2026-11-05",
+          "count": 48
+        },
+        {
+          "date": "2026-11-10",
+          "count": 47
+        },
+        {
+          "date": "2026-11-12",
+          "count": 45
+        },
+        {
+          "date": "2026-11-17",
+          "count": 43
+        },
+        {
+          "date": "2026-11-24",
+          "count": 40
+        },
+        {
+          "date": "2026-11-26",
+          "count": 46
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1817",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        44,
+        44,
+        1,
+        48,
+        1,
+        39
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-03",
+          "count": 44
+        },
+        {
+          "date": "2026-11-05",
+          "count": 44
+        },
+        {
+          "date": "2026-11-10",
+          "count": 1
+        },
+        {
+          "date": "2026-11-13",
+          "count": 48
+        },
+        {
+          "date": "2026-11-17",
+          "count": 1
+        },
+        {
+          "date": "2026-11-24",
+          "count": 39
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1831",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        46,
+        47,
+        51,
+        47,
+        48,
+        46,
+        44,
+        42
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-02",
+          "count": 46
+        },
+        {
+          "date": "2026-11-06",
+          "count": 47
+        },
+        {
+          "date": "2026-11-09",
+          "count": 51
+        },
+        {
+          "date": "2026-11-13",
+          "count": 47
+        },
+        {
+          "date": "2026-11-16",
+          "count": 48
+        },
+        {
+          "date": "2026-11-23",
+          "count": 46
+        },
+        {
+          "date": "2026-11-25",
+          "count": 44
+        },
+        {
+          "date": "2026-11-30",
+          "count": 42
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1804",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        38,
+        34,
+        34,
+        28,
+        30,
+        32,
+        34,
+        33,
+        30
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-02",
+          "count": 38
+        },
+        {
+          "date": "2026-11-04",
+          "count": 34
+        },
+        {
+          "date": "2026-11-09",
+          "count": 34
+        },
+        {
+          "date": "2026-11-11",
+          "count": 28
+        },
+        {
+          "date": "2026-11-16",
+          "count": 30
+        },
+        {
+          "date": "2026-11-18",
+          "count": 32
+        },
+        {
+          "date": "2026-11-23",
+          "count": 34
+        },
+        {
+          "date": "2026-11-25",
+          "count": 33
+        },
+        {
+          "date": "2026-11-30",
+          "count": 30
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1805",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        41,
+        40,
+        37,
+        32,
+        24,
+        34,
+        36,
+        35
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-03",
+          "count": 41
+        },
+        {
+          "date": "2026-11-05",
+          "count": 40
+        },
+        {
+          "date": "2026-11-10",
+          "count": 37
+        },
+        {
+          "date": "2026-11-12",
+          "count": 32
+        },
+        {
+          "date": "2026-11-16",
+          "count": 24
+        },
+        {
+          "date": "2026-11-17",
+          "count": 34
+        },
+        {
+          "date": "2026-11-24",
+          "count": 36
+        },
+        {
+          "date": "2026-11-26",
+          "count": 35
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1802",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        35,
+        32,
+        31,
+        25,
+        33,
+        32
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-05",
+          "count": 35
+        },
+        {
+          "date": "2026-11-06",
+          "count": 32
+        },
+        {
+          "date": "2026-11-12",
+          "count": 31
+        },
+        {
+          "date": "2026-11-13",
+          "count": 25
+        },
+        {
+          "date": "2026-11-26",
+          "count": 33
+        },
+        {
+          "date": "2026-11-27",
+          "count": 32
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1803",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        32,
+        36,
+        31,
+        31,
+        34,
+        34,
+        32,
+        38
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-02",
+          "count": 32
+        },
+        {
+          "date": "2026-11-09",
+          "count": 36
+        },
+        {
+          "date": "2026-11-11",
+          "count": 31
+        },
+        {
+          "date": "2026-11-16",
+          "count": 31
+        },
+        {
+          "date": "2026-11-18",
+          "count": 34
+        },
+        {
+          "date": "2026-11-23",
+          "count": 34
+        },
+        {
+          "date": "2026-11-25",
+          "count": 32
+        },
+        {
+          "date": "2026-11-30",
+          "count": 38
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1813",
+      "sourceId": "november-2026-rf-screen",
+      "sourceType": "rf",
+      "dailyCounts": [
+        39,
+        34,
+        40,
+        30,
+        34,
+        31
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-11-04",
+          "count": 39
+        },
+        {
+          "date": "2026-11-11",
+          "count": 34
+        },
+        {
+          "date": "2026-11-13",
+          "count": 40
+        },
+        {
+          "date": "2026-11-18",
+          "count": 30
+        },
+        {
+          "date": "2026-11-25",
+          "count": 34
+        },
+        {
+          "date": "2026-11-27",
+          "count": 31
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "원본 대조 완료",
+      "note": "RF 캡처 실제 참석 셀 합계 · 강사 운영일지 참석과 중복 합산하지 않음"
+    }
+  ],
+  "classes": [
+    {
+      "month": "2026-11",
+      "programCode": "A1811",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 48,
+          "slot": 1,
+          "page": 8
+        },
+        {
+          "date": "2026-11-04",
+          "count": 50,
+          "slot": 2,
+          "page": 8
+        },
+        {
+          "date": "2026-11-09",
+          "count": 49,
+          "slot": 3,
+          "page": 8
+        },
+        {
+          "date": "2026-11-11",
+          "count": 52,
+          "slot": 4,
+          "page": 8
+        },
+        {
+          "date": "2026-11-16",
+          "count": 38,
+          "slot": 5,
+          "page": 8
+        },
+        {
+          "date": "2026-11-18",
+          "count": 50,
+          "slot": 6,
+          "page": 8
+        },
+        {
+          "date": "2026-11-23",
+          "count": 44,
+          "slot": 7,
+          "page": 8
+        },
+        {
+          "date": "2026-11-25",
+          "count": 43,
+          "slot": 8,
+          "page": 8
+        },
+        {
+          "date": "2026-11-30",
+          "count": 45,
+          "slot": 9,
+          "page": 8
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-7",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 12,
+          "slot": 1,
+          "page": 9
+        },
+        {
+          "date": "2026-11-05",
+          "count": 15,
+          "slot": 2,
+          "page": 9
+        },
+        {
+          "date": "2026-11-10",
+          "count": 14,
+          "slot": 3,
+          "page": 9
+        },
+        {
+          "date": "2026-11-12",
+          "count": 16,
+          "slot": 4,
+          "page": 9
+        },
+        {
+          "date": "2026-11-17",
+          "count": 16,
+          "slot": 5,
+          "page": 9
+        },
+        {
+          "date": "2026-11-24",
+          "count": 14,
+          "slot": 6,
+          "page": 9
+        },
+        {
+          "date": "2026-11-25",
+          "count": 14,
+          "slot": 7,
+          "page": 9
+        },
+        {
+          "date": "2026-11-26",
+          "count": 14,
+          "slot": 8,
+          "page": 9
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-15",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 17,
+          "slot": 1,
+          "page": 10
+        },
+        {
+          "date": "2026-11-05",
+          "count": 17,
+          "slot": 2,
+          "page": 10
+        },
+        {
+          "date": "2026-11-09",
+          "count": 18,
+          "slot": 3,
+          "page": 10
+        },
+        {
+          "date": "2026-11-12",
+          "count": 17,
+          "slot": 4,
+          "page": 10
+        },
+        {
+          "date": "2026-11-16",
+          "count": 17,
+          "slot": 5,
+          "page": 10
+        },
+        {
+          "date": "2026-11-19",
+          "count": 18,
+          "slot": 6,
+          "page": 10
+        },
+        {
+          "date": "2026-11-23",
+          "count": 18,
+          "slot": 7,
+          "page": 10
+        },
+        {
+          "date": "2026-11-26",
+          "count": 19,
+          "slot": 8,
+          "page": 10
+        },
+        {
+          "date": "2026-11-30",
+          "count": 17,
+          "slot": 9,
+          "page": 10
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-16",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 31,
+          "slot": 1,
+          "page": 11
+        },
+        {
+          "date": "2026-11-05",
+          "count": 33,
+          "slot": 2,
+          "page": 11
+        },
+        {
+          "date": "2026-11-09",
+          "count": 29,
+          "slot": 3,
+          "page": 11
+        },
+        {
+          "date": "2026-11-12",
+          "count": 30,
+          "slot": 4,
+          "page": 11
+        },
+        {
+          "date": "2026-11-16",
+          "count": 22,
+          "slot": 5,
+          "page": 11
+        },
+        {
+          "date": "2026-11-19",
+          "count": 29,
+          "slot": 6,
+          "page": 11
+        },
+        {
+          "date": "2026-11-23",
+          "count": 33,
+          "slot": 7,
+          "page": 11
+        },
+        {
+          "date": "2026-11-26",
+          "count": 35,
+          "slot": 8,
+          "page": 11
+        },
+        {
+          "date": "2026-11-30",
+          "count": 28,
+          "slot": 9,
+          "page": 11
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-11",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 22,
+          "slot": 1,
+          "page": 12
+        },
+        {
+          "date": "2026-11-06",
+          "count": 19,
+          "slot": 2,
+          "page": 12
+        },
+        {
+          "date": "2026-11-10",
+          "count": 20,
+          "slot": 3,
+          "page": 12
+        },
+        {
+          "date": "2026-11-13",
+          "count": 13,
+          "slot": 4,
+          "page": 12
+        },
+        {
+          "date": "2026-11-17",
+          "count": 17,
+          "slot": 5,
+          "page": 12
+        },
+        {
+          "date": "2026-11-20",
+          "count": 18,
+          "slot": 6,
+          "page": 12
+        },
+        {
+          "date": "2026-11-24",
+          "count": 20,
+          "slot": 7,
+          "page": 12
+        },
+        {
+          "date": "2026-11-27",
+          "count": 16,
+          "slot": 8,
+          "page": 12
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-12",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 21,
+          "slot": 1,
+          "page": 13
+        },
+        {
+          "date": "2026-11-06",
+          "count": 17,
+          "slot": 2,
+          "page": 13
+        },
+        {
+          "date": "2026-11-10",
+          "count": 22,
+          "slot": 3,
+          "page": 13
+        },
+        {
+          "date": "2026-11-13",
+          "count": 23,
+          "slot": 4,
+          "page": 13
+        },
+        {
+          "date": "2026-11-17",
+          "count": 21,
+          "slot": 5,
+          "page": 13
+        },
+        {
+          "date": "2026-11-20",
+          "count": 21,
+          "slot": 6,
+          "page": 13
+        },
+        {
+          "date": "2026-11-24",
+          "count": 22,
+          "slot": 7,
+          "page": 13
+        },
+        {
+          "date": "2026-11-27",
+          "count": 22,
+          "slot": 8,
+          "page": 13
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-13",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 36,
+          "slot": 1,
+          "page": 14
+        },
+        {
+          "date": "2026-11-06",
+          "count": 32,
+          "slot": 2,
+          "page": 14
+        },
+        {
+          "date": "2026-11-11",
+          "count": 35,
+          "slot": 3,
+          "page": 14
+        },
+        {
+          "date": "2026-11-13",
+          "count": 38,
+          "slot": 4,
+          "page": 14
+        },
+        {
+          "date": "2026-11-17",
+          "count": 36,
+          "slot": 5,
+          "page": 14
+        },
+        {
+          "date": "2026-11-20",
+          "count": 33,
+          "slot": 6,
+          "page": 14
+        },
+        {
+          "date": "2026-11-24",
+          "count": 36,
+          "slot": 7,
+          "page": 14
+        },
+        {
+          "date": "2026-11-27",
+          "count": 36,
+          "slot": 8,
+          "page": 14
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-17",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 13,
+          "slot": 1,
+          "page": 15
+        },
+        {
+          "date": "2026-11-12",
+          "count": 21,
+          "slot": 2,
+          "page": 15
+        },
+        {
+          "date": "2026-11-19",
+          "count": 15,
+          "slot": 3,
+          "page": 15
+        },
+        {
+          "date": "2026-11-26",
+          "count": 18,
+          "slot": 4,
+          "page": 15
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-37",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 24,
+          "slot": 1,
+          "page": 16
+        },
+        {
+          "date": "2026-11-12",
+          "count": 25,
+          "slot": 2,
+          "page": 16
+        },
+        {
+          "date": "2026-11-19",
+          "count": 24,
+          "slot": 3,
+          "page": 16
+        },
+        {
+          "date": null,
+          "count": 22,
+          "slot": 4,
+          "page": 16
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-41",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 17,
+          "slot": 1,
+          "page": 17
+        },
+        {
+          "date": "2026-11-09",
+          "count": 16,
+          "slot": 2,
+          "page": 17
+        },
+        {
+          "date": "2026-11-16",
+          "count": 15,
+          "slot": 3,
+          "page": 17
+        },
+        {
+          "date": "2026-11-23",
+          "count": 14,
+          "slot": 4,
+          "page": 17
+        },
+        {
+          "date": "2026-11-30",
+          "count": 13,
+          "slot": 5,
+          "page": 17
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-44",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-04",
+          "count": 11,
+          "slot": 1,
+          "page": 18
+        },
+        {
+          "date": "2026-11-11",
+          "count": 10,
+          "slot": 2,
+          "page": 18
+        },
+        {
+          "date": "2026-11-18",
+          "count": 9,
+          "slot": 3,
+          "page": 18
+        },
+        {
+          "date": "2026-11-25",
+          "count": 10,
+          "slot": 4,
+          "page": 18
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-43",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 24,
+          "slot": 1,
+          "page": 19
+        },
+        {
+          "date": "2026-11-12",
+          "count": 28,
+          "slot": 2,
+          "page": 19
+        },
+        {
+          "date": "2026-11-19",
+          "count": 18,
+          "slot": 3,
+          "page": 19
+        },
+        {
+          "date": "2026-11-26",
+          "count": 23,
+          "slot": 4,
+          "page": 19
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-20",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 30,
+          "slot": 1,
+          "page": 20
+        },
+        {
+          "date": "2026-11-05",
+          "count": 30,
+          "slot": 2,
+          "page": 20
+        },
+        {
+          "date": "2026-11-10",
+          "count": 28,
+          "slot": 3,
+          "page": 20
+        },
+        {
+          "date": "2026-11-12",
+          "count": 28,
+          "slot": 4,
+          "page": 20
+        },
+        {
+          "date": "2026-11-17",
+          "count": 27,
+          "slot": 5,
+          "page": 20
+        },
+        {
+          "date": "2026-11-18",
+          "count": 17,
+          "slot": 6,
+          "page": 20
+        },
+        {
+          "date": "2026-11-24",
+          "count": 25,
+          "slot": 7,
+          "page": 20
+        },
+        {
+          "date": "2026-11-26",
+          "count": 29,
+          "slot": 8,
+          "page": 20
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-21",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 10,
+          "slot": 1,
+          "page": 22
+        },
+        {
+          "date": "2026-11-12",
+          "count": 10,
+          "slot": 2,
+          "page": 22
+        },
+        {
+          "date": "2026-11-19",
+          "count": 11,
+          "slot": 3,
+          "page": 22
+        },
+        {
+          "date": "2026-11-26",
+          "count": 8,
+          "slot": 4,
+          "page": 22
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-40",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 9,
+          "slot": 1,
+          "page": 23
+        },
+        {
+          "date": "2026-11-12",
+          "count": 10,
+          "slot": 2,
+          "page": 23
+        },
+        {
+          "date": "2026-11-19",
+          "count": 6,
+          "slot": 3,
+          "page": 23
+        },
+        {
+          "date": "2026-11-26",
+          "count": 8,
+          "slot": 4,
+          "page": 23
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-23",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 10,
+          "slot": 1,
+          "page": 24
+        },
+        {
+          "date": "2026-11-05",
+          "count": 11,
+          "slot": 2,
+          "page": 24
+        },
+        {
+          "date": "2026-11-09",
+          "count": 12,
+          "slot": 3,
+          "page": 24
+        },
+        {
+          "date": "2026-11-12",
+          "count": 12,
+          "slot": 4,
+          "page": 24
+        },
+        {
+          "date": "2026-11-16",
+          "count": 10,
+          "slot": 5,
+          "page": 24
+        },
+        {
+          "date": "2026-11-19",
+          "count": 12,
+          "slot": 6,
+          "page": 24
+        },
+        {
+          "date": "2026-11-23",
+          "count": 11,
+          "slot": 7,
+          "page": 24
+        },
+        {
+          "date": "2026-11-26",
+          "count": 12,
+          "slot": 8,
+          "page": 24
+        },
+        {
+          "date": "2026-11-30",
+          "count": 11,
+          "slot": 9,
+          "page": 24
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-27",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 9,
+          "slot": 1,
+          "page": 25
+        },
+        {
+          "date": "2026-11-10",
+          "count": 9,
+          "slot": 2,
+          "page": 25
+        },
+        {
+          "date": "2026-11-17",
+          "count": 9,
+          "slot": 3,
+          "page": 25
+        },
+        {
+          "date": "2026-11-24",
+          "count": 9,
+          "slot": 4,
+          "page": 25
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-38",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 7,
+          "slot": 1,
+          "page": 26
+        },
+        {
+          "date": "2026-11-10",
+          "count": 7,
+          "slot": 2,
+          "page": 26
+        },
+        {
+          "date": "2026-11-17",
+          "count": 7,
+          "slot": 3,
+          "page": 26
+        },
+        {
+          "date": "2026-11-24",
+          "count": 6,
+          "slot": 4,
+          "page": 26
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-45",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-06",
+          "count": 6,
+          "slot": 1,
+          "page": 27
+        },
+        {
+          "date": "2026-11-11",
+          "count": 10,
+          "slot": 2,
+          "page": 27
+        },
+        {
+          "date": "2026-11-18",
+          "count": 11,
+          "slot": 3,
+          "page": 27
+        },
+        {
+          "date": "2026-11-27",
+          "count": 6,
+          "slot": 4,
+          "page": 27
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-26",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 10,
+          "slot": 1,
+          "page": 28
+        },
+        {
+          "date": "2026-11-09",
+          "count": 10,
+          "slot": 2,
+          "page": 28
+        },
+        {
+          "date": "2026-11-16",
+          "count": 11,
+          "slot": 3,
+          "page": 28
+        },
+        {
+          "date": "2026-11-23",
+          "count": 11,
+          "slot": 4,
+          "page": 28
+        },
+        {
+          "date": "2026-11-30",
+          "count": 11,
+          "slot": 5,
+          "page": 28
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-39",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-04",
+          "count": 11,
+          "slot": 1,
+          "page": 29
+        },
+        {
+          "date": "2026-11-11",
+          "count": 12,
+          "slot": 2,
+          "page": 29
+        },
+        {
+          "date": "2026-11-18",
+          "count": 13,
+          "slot": 3,
+          "page": 29
+        },
+        {
+          "date": "2026-11-25",
+          "count": 13,
+          "slot": 4,
+          "page": 29
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-28",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 12,
+          "slot": 1,
+          "page": 30
+        },
+        {
+          "date": "2026-11-06",
+          "count": 13,
+          "slot": 2,
+          "page": 30
+        },
+        {
+          "date": "2026-11-09",
+          "count": 13,
+          "slot": 3,
+          "page": 30
+        },
+        {
+          "date": "2026-11-13",
+          "count": 13,
+          "slot": 4,
+          "page": 30
+        },
+        {
+          "date": "2026-11-16",
+          "count": 15,
+          "slot": 5,
+          "page": 30
+        },
+        {
+          "date": "2026-11-20",
+          "count": 14,
+          "slot": 6,
+          "page": 30
+        },
+        {
+          "date": "2026-11-25",
+          "count": 11,
+          "slot": 7,
+          "page": 30
+        },
+        {
+          "date": "2026-11-27",
+          "count": 13,
+          "slot": 8,
+          "page": 30
+        },
+        {
+          "date": "2026-11-30",
+          "count": 14,
+          "slot": 9,
+          "page": 30
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-35",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 14,
+          "slot": 1,
+          "page": 31
+        },
+        {
+          "date": "2026-11-10",
+          "count": 15,
+          "slot": 2,
+          "page": 31
+        },
+        {
+          "date": "2026-11-17",
+          "count": 17,
+          "slot": 3,
+          "page": 31
+        },
+        {
+          "date": "2026-11-24",
+          "count": 14,
+          "slot": 4,
+          "page": 31
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-34",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 17,
+          "slot": 1,
+          "page": 32
+        },
+        {
+          "date": "2026-11-12",
+          "count": 18,
+          "slot": 2,
+          "page": 32
+        },
+        {
+          "date": "2026-11-19",
+          "count": 13,
+          "slot": 3,
+          "page": 32
+        },
+        {
+          "date": "2026-11-26",
+          "count": 17,
+          "slot": 4,
+          "page": 32
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-33",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 11,
+          "slot": 1,
+          "page": 33
+        },
+        {
+          "date": "2026-11-09",
+          "count": 14,
+          "slot": 2,
+          "page": 33
+        },
+        {
+          "date": "2026-11-16",
+          "count": 13,
+          "slot": 3,
+          "page": 33
+        },
+        {
+          "date": "2026-11-23",
+          "count": 14,
+          "slot": 4,
+          "page": 33
+        },
+        {
+          "date": "2026-11-30",
+          "count": 13,
+          "slot": 5,
+          "page": 33
+        }
+      ],
+      "sourceId": "november-2026-paid"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-32",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 14,
+          "slot": 1,
+          "page": 2
+        },
+        {
+          "date": "2026-11-04",
+          "count": 15,
+          "slot": 2,
+          "page": 2
+        },
+        {
+          "date": "2026-11-09",
+          "count": 12,
+          "slot": 3,
+          "page": 2
+        },
+        {
+          "date": "2026-11-11",
+          "count": 11,
+          "slot": 4,
+          "page": 2
+        },
+        {
+          "date": "2026-11-16",
+          "count": 11,
+          "slot": 5,
+          "page": 2
+        },
+        {
+          "date": "2026-11-18",
+          "count": 10,
+          "slot": 6,
+          "page": 2
+        },
+        {
+          "date": "2026-11-23",
+          "count": 12,
+          "slot": 7,
+          "page": 2
+        },
+        {
+          "date": "2026-11-25",
+          "count": 12,
+          "slot": 8,
+          "page": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 12,
+          "slot": 9,
+          "page": 2
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-30",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 11,
+          "slot": 1,
+          "page": 3
+        },
+        {
+          "date": "2026-11-12",
+          "count": 10,
+          "slot": 2,
+          "page": 3
+        },
+        {
+          "date": "2026-11-19",
+          "count": 10,
+          "slot": 3,
+          "page": 3
+        },
+        {
+          "date": "2026-11-26",
+          "count": 9,
+          "slot": 4,
+          "page": 3
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-31",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 8,
+          "slot": 1,
+          "page": 4
+        },
+        {
+          "date": "2026-11-04",
+          "count": 6,
+          "slot": 2,
+          "page": 4
+        },
+        {
+          "date": "2026-11-05",
+          "count": 9,
+          "slot": 3,
+          "page": 4
+        },
+        {
+          "date": "2026-11-11",
+          "count": 8,
+          "slot": 4,
+          "page": 4
+        },
+        {
+          "date": "2026-11-16",
+          "count": 9,
+          "slot": 5,
+          "page": 4
+        },
+        {
+          "date": "2026-11-18",
+          "count": 9,
+          "slot": 6,
+          "page": 4
+        },
+        {
+          "date": "2026-11-23",
+          "count": 7,
+          "slot": 7,
+          "page": 4
+        },
+        {
+          "date": "2026-11-25",
+          "count": 8,
+          "slot": 8,
+          "page": 4
+        },
+        {
+          "date": "2026-11-30",
+          "count": 6,
+          "slot": 9,
+          "page": 4
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-18",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-06",
+          "count": 8,
+          "slot": 1,
+          "page": 5
+        },
+        {
+          "date": "2026-11-13",
+          "count": 8,
+          "slot": 2,
+          "page": 5
+        },
+        {
+          "date": "2026-11-20",
+          "count": 9,
+          "slot": 3,
+          "page": 5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 8,
+          "slot": 4,
+          "page": 5
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-19",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-04",
+          "count": 19,
+          "slot": 1,
+          "page": 6
+        },
+        {
+          "date": "2026-11-11",
+          "count": 24,
+          "slot": 2,
+          "page": 6
+        },
+        {
+          "date": "2026-11-18",
+          "count": 13,
+          "slot": 3,
+          "page": 6
+        },
+        {
+          "date": "2026-11-25",
+          "count": 21,
+          "slot": 4,
+          "page": 6
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-22",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-04",
+          "count": 9,
+          "slot": 1,
+          "page": 7
+        },
+        {
+          "date": "2026-11-11",
+          "count": 9,
+          "slot": 2,
+          "page": 7
+        },
+        {
+          "date": "2026-11-18",
+          "count": 7,
+          "slot": 3,
+          "page": 7
+        },
+        {
+          "date": "2026-11-25",
+          "count": 9,
+          "slot": 4,
+          "page": 7
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-1",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 20,
+          "slot": 1,
+          "page": 8
+        },
+        {
+          "date": "2026-11-05",
+          "count": 22,
+          "slot": 2,
+          "page": 8
+        },
+        {
+          "date": "2026-11-09",
+          "count": 18,
+          "slot": 3,
+          "page": 8
+        },
+        {
+          "date": "2026-11-12",
+          "count": 17,
+          "slot": 4,
+          "page": 8
+        },
+        {
+          "date": "2026-11-16",
+          "count": 19,
+          "slot": 5,
+          "page": 8
+        },
+        {
+          "date": "2026-11-23",
+          "count": 17,
+          "slot": 6,
+          "page": 8
+        },
+        {
+          "date": "2026-11-25",
+          "count": 18,
+          "slot": 7,
+          "page": 8
+        },
+        {
+          "date": "2026-11-30",
+          "count": 19,
+          "slot": 8,
+          "page": 8
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-29",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 15,
+          "slot": 1,
+          "page": 9
+        },
+        {
+          "date": "2026-11-06",
+          "count": 14,
+          "slot": 2,
+          "page": 9
+        },
+        {
+          "date": "2026-11-10",
+          "count": 15,
+          "slot": 3,
+          "page": 9
+        },
+        {
+          "date": "2026-11-13",
+          "count": 14,
+          "slot": 4,
+          "page": 9
+        },
+        {
+          "date": "2026-11-17",
+          "count": 14,
+          "slot": 5,
+          "page": 9
+        },
+        {
+          "date": "2026-11-20",
+          "count": 14,
+          "slot": 6,
+          "page": 9
+        },
+        {
+          "date": "2026-11-24",
+          "count": 12,
+          "slot": 7,
+          "page": 9
+        },
+        {
+          "date": "2026-11-27",
+          "count": 14,
+          "slot": 8,
+          "page": 9
+        }
+      ],
+      "sourceId": "november-2026-scan"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-24",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 9,
+          "slot": 1,
+          "page": 1
+        },
+        {
+          "date": "2026-11-09",
+          "count": 10,
+          "slot": 2,
+          "page": 1
+        },
+        {
+          "date": "2026-11-16",
+          "count": 11,
+          "slot": 3,
+          "page": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 7,
+          "slot": 4,
+          "page": 1
+        }
+      ],
+      "sourceId": "november-2026-volunteer"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-36",
+      "sourceType": "manual",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 31,
+          "slot": 1,
+          "page": 1
+        },
+        {
+          "date": "2026-11-17",
+          "count": 39,
+          "slot": 2,
+          "page": 1
+        },
+        {
+          "date": "2026-11-24",
+          "count": 40,
+          "slot": 3,
+          "page": 1
+        }
+      ],
+      "sourceId": "november-2026-choir"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1862",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-06",
+          "count": 18,
+          "slot": 1
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A0164",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 43,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-05",
+          "count": 42,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-06",
+          "count": 31,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-10",
+          "count": 37,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-13",
+          "count": 24,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-17",
+          "count": 43,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-24",
+          "count": 40,
+          "slot": 7
+        },
+        {
+          "date": "2026-11-26",
+          "count": 39,
+          "slot": 8
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1810",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 48,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-05",
+          "count": 48,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-10",
+          "count": 47,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-12",
+          "count": 45,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-17",
+          "count": 43,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-24",
+          "count": 40,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-26",
+          "count": 46,
+          "slot": 7
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1817",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 44,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-05",
+          "count": 44,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-10",
+          "count": 1,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-13",
+          "count": 48,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-17",
+          "count": 1,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-24",
+          "count": 39,
+          "slot": 6
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1831",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 46,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-06",
+          "count": 47,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-09",
+          "count": 51,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-13",
+          "count": 47,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-16",
+          "count": 48,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-23",
+          "count": 46,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-25",
+          "count": 44,
+          "slot": 7
+        },
+        {
+          "date": "2026-11-30",
+          "count": 42,
+          "slot": 8
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1804",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 38,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-04",
+          "count": 34,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-09",
+          "count": 34,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-11",
+          "count": 28,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-16",
+          "count": 30,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-18",
+          "count": 32,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-23",
+          "count": 34,
+          "slot": 7
+        },
+        {
+          "date": "2026-11-25",
+          "count": 33,
+          "slot": 8
+        },
+        {
+          "date": "2026-11-30",
+          "count": 30,
+          "slot": 9
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1805",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-03",
+          "count": 41,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-05",
+          "count": 40,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-10",
+          "count": 37,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-12",
+          "count": 32,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-16",
+          "count": 24,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-17",
+          "count": 34,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-24",
+          "count": 36,
+          "slot": 7
+        },
+        {
+          "date": "2026-11-26",
+          "count": 35,
+          "slot": 8
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1802",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-05",
+          "count": 35,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-06",
+          "count": 32,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-12",
+          "count": 31,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-13",
+          "count": 25,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-26",
+          "count": 33,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 32,
+          "slot": 6
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1803",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-02",
+          "count": 32,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-09",
+          "count": 36,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-11",
+          "count": 31,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-16",
+          "count": 31,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-18",
+          "count": 34,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-23",
+          "count": 34,
+          "slot": 6
+        },
+        {
+          "date": "2026-11-25",
+          "count": 32,
+          "slot": 7
+        },
+        {
+          "date": "2026-11-30",
+          "count": 38,
+          "slot": 8
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1813",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-11-04",
+          "count": 39,
+          "slot": 1
+        },
+        {
+          "date": "2026-11-11",
+          "count": 34,
+          "slot": 2
+        },
+        {
+          "date": "2026-11-13",
+          "count": 40,
+          "slot": 3
+        },
+        {
+          "date": "2026-11-18",
+          "count": 30,
+          "slot": 4
+        },
+        {
+          "date": "2026-11-25",
+          "count": 34,
+          "slot": 5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 31,
+          "slot": 6
+        }
+      ],
+      "sourceId": "november-2026-rf-screen"
+    }
+  ],
+  "evidence": [
+    {
+      "month": "2026-11",
+      "programCode": "A1811",
+      "expected": 486,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-7",
+      "expected": 152,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-15",
+      "expected": 252,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-16",
+      "expected": 333,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-11",
+      "expected": 192,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-12",
+      "expected": 201,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-13",
+      "expected": 304,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-17",
+      "expected": 95,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-37",
+      "expected": 104,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-41",
+      "expected": 102,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-44",
+      "expected": 59,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-43",
+      "expected": 116,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-20",
+      "expected": 280,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-21",
+      "expected": 48,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-40",
+      "expected": 40,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-23",
+      "expected": 108,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-27",
+      "expected": 40,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-38",
+      "expected": 28,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-45",
+      "expected": 52,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-26",
+      "expected": 60,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-39",
+      "expected": 60,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-28",
+      "expected": 145,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-35",
+      "expected": 72,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-34",
+      "expected": 77,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-33",
+      "expected": 92,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-32",
+      "expected": 166,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-30",
+      "expected": 52,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-31",
+      "expected": 117,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-18",
+      "expected": 52,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-19",
+      "expected": 100,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-22",
+      "expected": 44,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-1",
+      "expected": 256,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-29",
+      "expected": 166,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-24",
+      "expected": 53,
+      "sessions": 4,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "manual-course-36",
+      "expected": 120,
+      "sessions": 3,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1862",
+      "expected": 80,
+      "sessions": 1,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A0164",
+      "expected": 472,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1810",
+      "expected": 418,
+      "sessions": 7,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1817",
+      "expected": 351,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1831",
+      "expected": 466,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1804",
+      "expected": 413,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1805",
+      "expected": 393,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1802",
+      "expected": 250,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1803",
+      "expected": 389,
+      "sessions": 8,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "month": "2026-11",
+      "programCode": "A1813",
+      "expected": 420,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "2026-11-30 수납·환불 원장과 수업일 대조. 날짜 불명 회차는 가능한 모든 운영기간 날짜의 대상이 같을 때만 확정. 참석 초과는 기존 사용자 지정 보정.",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "review": [],
+  "adjustments": [],
+  "notes": [
+    "11월 수기 35개 프로그램 운영일지와 기존 RF 10개 프로그램 캡처를 분리 집계합니다. 1~10월 기존 실적은 변경하지 않습니다.",
+    "풀잎합창단 지휘자·반주자 일지의 11월 3·17·24일 참석 31·39·40명은 동일 수업으로 한 번만 포함합니다.",
+    "하모니카 중급 마지막 회차는 원본에 10월 26일로 기재되어 날짜를 임의로 11월로 바꾸지 않았습니다. 11월 일지의 참석 실적은 포함하고 대상은 기간 내 동일 여부로 검증합니다.",
+    "RF 생활체조의 1명 참석 등 운영일지와 범위가 다른 기록은 RF 원본을 유지하며 수기 인원으로 대체하지 않습니다. 개인별 결석자 명부가 아니므로 관리 필요의 연속 결석자 목록은 갱신하지 않습니다.",
+    "11월 강사료·교통비는 이미 반영된 지급 자료를 유지합니다. 운영일지를 지급 증빙으로 다시 더하지 않습니다."
+  ]
+}
