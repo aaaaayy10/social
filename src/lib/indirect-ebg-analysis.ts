@@ -435,7 +435,7 @@ export function buildIndirectEbgAnalysis(periodId: string) {
     },
     {
       title: "실제 참여",
-      source: "RF XLS + 수기 운영일지 + 보완 사진 + 12월 운영일지",
+      source: "프로그램별 월별 출석자료 및 보완자료",
       period: period.label,
       programs: new Set(selected.map(row => row.programCode)).size,
       basis:

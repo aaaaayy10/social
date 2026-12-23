@@ -107,7 +107,7 @@ export function buildProgramAnalysisInsights(periodId: string) {
         `실제 출석 ${n(song.attendance.attended!)} / 당시 수업별 대상 합계 ${n(song.attendance.expected!)}명·회, 수업 ${song.attendance.sessions}회.`,
       ],
       insight: "힐링노래교실의 결석 사유·수업 시간과 구성·RF 기록 누락을 직접 EBG로 확인해 참여 저조 원인을 분석하고 운영 개선 방향을 도출하는 방안 검토",
-      source: enrollment.source + " / RF 일일 이용인원 XLS·수기 프로그램 운영일지",
+      source: enrollment.source + " / 프로그램별 출석자료",
       period: `등록 ${a.asOf} · 출석 ${a.period.label}`,
       basis: "본 강좌는 검증 범위·대상 보정 없는 비율 · 순위는 보정 포함 전체 조회표의 참고 비교 · 현재 등록자와 과거 출석 대상은 동일 집단 아님 · 개인 결석·낮은 만족도·RF 누락 원인을 확정하지 않음",
     });
@@ -315,7 +315,7 @@ export function buildProgramAnalysisInsights(periodId: string) {
       programs: [low.name, high.name],
       facts,
       insight: `${low.name}과 ${high.name}의 참여 비율 차이를 고려한 짧은 체험 입문과정과 단계별 성취를 경험하는 소단위 학습과정 기획 검토`,
-      source: "RF 일일 이용인원 XLS·수기 프로그램 운영일지",
+      source: "프로그램별 출석자료",
       period: a.period.label,
       basis:
         "같은 활동의 수준별 강좌·동일 기간 · 대상 보정·미검증 구간 제외 · 대상자 구성·운영 횟수·RF 누락 가능성에 유의 · 난이도나 과정 효과가 원인으로 입증된 것은 아님",
@@ -331,7 +331,7 @@ export function buildProgramAnalysisInsights(periodId: string) {
         `${trend.to} 실제 참석 ${n(trend.attended)}명·회 / 대상 ${n(trend.expected)}명·회, 결석률 ${pct(100 - trend.rate)}.`,
       ],
       insight: `${trend.name}의 월별 참여 변화에 대응하는 단기 완결형 체험과정과 선택형 수업 구성 검토`,
-      source: "RF 일일 이용인원 XLS·수기 프로그램 운영일지",
+      source: "프로그램별 출석자료",
       period: trend.from + "~" + trend.to,
       basis:
         "같은 강좌의 인접 월 · 각각 2회 이상 · 대상 보정 월 제외 · 운영 횟수·대상자 변동·RF 누락 가능성에 유의, 개인 지속률 아님",
@@ -349,7 +349,7 @@ export function buildProgramAnalysisInsights(periodId: string) {
           `같은 기간 결석률 ${pct(low.attendance.absenceRate!)}·수업 ${low.attendance.sessions}회.`,
         ],
         insight: `${low.name}의 참여 비율을 고려한 짧은 체험수업과 학습 단위별 재구성 검토`,
-        source: "RF 일일 이용인원 XLS·수기 프로그램 운영일지",
+        source: "프로그램별 출석자료",
         period: a.period.label,
         basis:
           "기간 내 대상 확인·보정 없는 프로그램만 비교 · 집계 비율, 개인 지속 참여율 아님",
@@ -491,7 +491,7 @@ export function buildProgramAnalysisInsights(periodId: string) {
     },
     notes: [
       "2026-12-23 사용자 확인에 따라 기존 성별·연령 분포와 평균 나이를 유지했습니다. 실제 명부 관측기간은 별도로 표시하며 생년월일을 새 기준일로 재계산한 값이 아닙니다.",
-      "12월 RF 원본과 수기 운영일지를 연결하고 사용자 확인된 수납·환불 변동을 반영해 개인별 기간 명부를 대조했습니다. 난타 초급 12월 미확정 비율과 대상 보정 구간은 인사이트 근거에서 제외합니다. 이전 1~11월 검증 완료 범위도 선택할 수 있습니다.",
+      "확인된 프로그램별 참석 인원과 사용자 확인된 수납·환불 변동을 반영해 개인별 기간 명부를 대조했습니다. 난타 초급 12월 미확정 비율과 대상 보정 구간은 인사이트 근거에서 제외합니다. 이전 1~11월 검증 완료 범위도 선택할 수 있습니다.",
       "신청·대기는 현재 시점, 연령·성별은 누적 명부, 중복 수강은 현재 유효 수납, 출석은 선택기간으로 구분합니다.",
       "신청률은 등록 건수/정원으로 계산하며 별도의 등록률을 중복 지표로 만들지 않습니다. 대기 미기재는 0으로 확정하지 않습니다.",
       "강좌 간 등록·이용 건수는 중복 포함이며, 중복 수강 실인원과 조합은 이용자번호로 중복 제거한 집계입니다.",

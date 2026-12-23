@@ -1,3 +1,4 @@
+import operating from "@/data/attendance-operating-overrides.json";
 import raw from "@/data/rf-attendance.json";
 import manual from "@/data/manual-attendance.json";
 import expectations from "@/data/attendance-expectations.json";
@@ -17,16 +18,19 @@ export function verifiedAttendance(attended: number | null, sessions: number | n
 }
 
 
-export type AttendanceRecord = { month: string; programCode: string; sourceId: string; sourceType: "rf" | "manual"; dailyCounts: number[] | null; datedCounts: { date: string; count: number }[] | null; manualTotal: number | null; manualSessions: number | null; readingStatus: string; note: string };
+export type AttendanceRecord = { month: string; programCode: string; sourceId: string; sourceType: "rf" | "manual"; dailyCounts: number[] | null; datedCounts: { date: string; count: number }[] | null; manualTotal: number | null; manualSessions: number | null; readingStatus: string; note: string; collectionMethod?: string };
 export type AttendanceSource = { id: string; month: string; type: "rf" | "manual"; format: string; scope: "full" | "partial"; visiblePrograms: number; expectedPrograms: number | null; readingStatus: string; metric: string; note: string; source?: string; sourceSha256?: string };
 export type AttendanceProgram = { code: string; name: string; type: "rf" | "manual" };
 export type AttendanceReview = { month: string; programCode: string; program: string; sourceType: string; attended: number; sessions: number; expected: number | null; reason: string; issues: { date: string | null; count: number; eligible: number | null; slot: number; page?: number; reason: string }[] };
-const allEvidence = [...expectations.records, ...november.evidence, ...december.evidence] as VerifiedExpectation[];
-const allClassDates = [...classDates.records, ...november.classes, ...december.classes];
+const originalEvidence = [...expectations.records, ...november.evidence, ...december.evidence] as VerifiedExpectation[];
+const operatingKeys = new Set(operating.records.map(row => row.month + "|" + row.programCode));
+const keptOriginal = (row: {month: string; programCode: string}) => !operatingKeys.has(row.month + "|" + row.programCode);
+const allEvidence = [...originalEvidence.filter(keptOriginal), ...operating.evidence] as VerifiedExpectation[];
+const allClassDates = [...classDates.records, ...november.classes, ...december.classes].filter(keptOriginal).concat(operating.classes);
 export const decemberAttendance = december;
-export const attendanceCoverageNote = "12월 RF·수기 45개 프로그램 확인 · 건강100세 11월 종강으로 12월 미운영 · 난타 초급 12월 비율만 분모 미확정 · 하모니카 초급 날짜 확인 18명·회 제외";
+export const attendanceCoverageNote = "전체 45개 프로그램 확인 · 건강100세 11월 종강으로 12월 미운영 · 난타 초급 12월 비율만 분모 미확정 · 하모니카 초급 날짜 확인 18명·회 제외";
 export function isRfCollected(record: AttendanceRecord) {
-  return record.sourceType === "rf" && !december.sources.some(source => source.id === record.sourceId && source.format === "scanned-operating-log");
+  return record.sourceType === "rf" && record.collectionMethod !== "operating-log" && !december.sources.some(source => source.id === record.sourceId && source.format === "scanned-operating-log");
 }
 // Original RF records stay intact; line dance 2 uses the manual source only.
 const rfRecords = raw.records.filter(row => row.programCode !== "A1811").map(row => {
@@ -37,6 +41,11 @@ const rfRecords = raw.records.filter(row => row.programCode !== "A1811").map(row
 const programs = [...raw.programs.filter(row => row.code !== "A1811"), ...manual.programs] as AttendanceProgram[];
 const januaryRecords: AttendanceRecord[] = programs.map(program => ({ month: "2026-01", programCode: program.code, sourceId: "january-vacation-" + program.type, sourceType: program.type, dailyCounts: program.type === "rf" ? [] : null, datedCounts: null, manualTotal: program.type === "manual" ? 0 : null, manualSessions: program.type === "manual" ? 0 : null, readingStatus: "사용자 확인", note: "1월 방학 · 일본어 초급은 3월 개강" }));
 const januarySources: AttendanceSource[] = (["rf", "manual"] as const).map(type => ({ id: "january-vacation-" + type, month: "2026-01", type, format: "user-confirmation", scope: "full", visiblePrograms: programs.filter(program => program.type === type).length, expectedPrograms: programs.filter(program => program.type === type).length, readingStatus: "사용자 확인", metric: "방학 휴강", note: "1월 전체 방학 · 실적0" }));
+const originalRecords = [...rfRecords, ...manual.records, ...januaryRecords, ...november.records, ...december.records] as AttendanceRecord[];
+const originalSources = [...raw.sources, ...manual.sources, ...januarySources, ...november.sources, ...december.sources] as AttendanceSource[];
+const originalAdjustments = [...expectations.adjustments, ...november.adjustments, ...december.adjustments];
+export const rfSystemAttendance = { records: originalRecords, sources: originalSources, adjustments: originalAdjustments };
+const adoptedRecords = [...originalRecords.filter(keptOriginal), ...operating.records] as AttendanceRecord[];
 export const attendance = {
   ...raw,
   asOf: december.asOf,
@@ -44,23 +53,29 @@ export const attendance = {
   periodStart: "2026-01",
   months: ["2026-01", ...raw.months, november.period, december.period],
   programs,
-  sources: [...raw.sources.map(source => ({ ...source, visiblePrograms: rfRecords.filter(row => row.sourceId === source.id).length, expectedPrograms: 10 })), ...manual.sources, ...januarySources, ...november.sources, ...december.sources] as AttendanceSource[],
-  records: [...rfRecords, ...manual.records, ...januaryRecords, ...november.records, ...december.records] as AttendanceRecord[],
+  sources: [...originalSources, ...operating.sources].map(source => ({...source, visiblePrograms: adoptedRecords.filter(row => row.sourceId === source.id).length})).filter(source => source.visiblePrograms > 0) as AttendanceSource[],
+  records: adoptedRecords,
   paidSnapshot: { ...raw.paidSnapshot, programs: [...raw.paidSnapshot.programs.filter(row => row.programCode !== "A1811"), ...manual.programs.map(row => ({ programCode: row.code, paid: row.paid }))] },
   manualSource: { name: manual.source, pageCount: manual.pageCount, conflicts: manual.conflicts },
-  review: [...expectations.review, ...november.review, ...december.review] as AttendanceReview[],
+  review: [...expectations.review, ...november.review, ...december.review].filter(keptOriginal).concat(operating.review) as AttendanceReview[],
   readingComplete: expectations.readingComplete,
   reviewedOn: december.reviewedOn,
-  updateNotes: [...december.notes, ...november.notes],
+  updateNotes: operating.notes,
   corrections: classDates.rfCorrections,
-  adjustments: [...expectations.adjustments, ...november.adjustments, ...december.adjustments],
+  adjustments: [...originalAdjustments.filter(keptOriginal), ...operating.adjustments],
 };
 export function calculateAttendance(record: AttendanceRecord) {
+  return calculateWithEvidence(record, allEvidence);
+}
+export function calculateRfSystemAttendance(record: AttendanceRecord) {
+  return calculateWithEvidence(record, originalEvidence);
+}
+function calculateWithEvidence(record: AttendanceRecord, evidenceRows: VerifiedExpectation[]) {
   const program = attendance.programs.find(row => row.code === record.programCode);
   const paid = program ? currentEnrollment(program.name)?.paid ?? null : null;
   const attended = record.dailyCounts === null ? record.manualTotal : record.dailyCounts.reduce((sum, count) => sum + count, 0);
   const sessions = record.dailyCounts === null ? record.manualSessions : record.dailyCounts.filter(count => count > 0).length;
-  const evidence = allEvidence.find(row => row.month === record.month && row.programCode === record.programCode);
+  const evidence = evidenceRows.find(row => row.month === record.month && row.programCode === record.programCode);
   const result = sessions === 0 && attended === 0
     ? { expected: 0, absent: 0, attendanceRate: null, absenceRate: null, verification: "closed" as const }
     : verifiedAttendance(attended, sessions, evidence);

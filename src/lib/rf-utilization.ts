@@ -1,4 +1,4 @@
-import { attendance, calculateAttendance, isRfCollected } from "@/lib/attendance-analysis";
+import { attendance, rfSystemAttendance, calculateRfSystemAttendance, isRfCollected } from "@/lib/attendance-analysis";
 import reference from "@/data/rf-utilization-reference.json";
 
 export const rfUtilizationReference = reference;
@@ -15,11 +15,11 @@ export type RfUtilizationRow = {
 
 // Reuse the original RF dates, source exclusions and verified historical coverage.
 // Do not use the current paid snapshot or infer a historic population from it.
-export const rfUtilizationRows: RfUtilizationRow[] = attendance.records
+export const rfUtilizationRows: RfUtilizationRow[] = rfSystemAttendance.records
   .filter(row => isRfCollected(row) && row.month >= reference.periodStart && row.month <= reference.periodEnd)
   .map(row => {
-    const result = calculateAttendance(row);
-    const adjustments = attendance.adjustments.filter(adjustment =>
+    const result = calculateRfSystemAttendance(row);
+    const adjustments = rfSystemAttendance.adjustments.filter(adjustment =>
       adjustment.month === row.month && adjustment.programCode === row.programCode &&
       row.datedCounts?.some(day => day.date === adjustment.date));
     const correction = adjustments.reduce((sum, adjustment) => sum + adjustment.adoptedTarget - adjustment.ledgerEligible, 0);
@@ -27,7 +27,7 @@ export const rfUtilizationRows: RfUtilizationRow[] = attendance.records
       month: row.month, programCode: row.programCode, name: result.programName,
       attended: result.attended, sessions: result.sessions,
       eligible: result.expected === null ? null : result.expected - correction,
-      source: attendance.sources.find(source => source.id === row.sourceId)?.source ?? row.sourceId,
+      source: rfSystemAttendance.sources.find(source => source.id === row.sourceId)?.source ?? row.sourceId,
     };
   });
 

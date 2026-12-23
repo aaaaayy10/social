@@ -9,14 +9,14 @@ import { ArrowUpRight, RefreshCw } from "lucide-react";
 import demographics from "@/data/program-demographics.json";
 import financial from "@/data/program-details.json";
 import enrollment from "@/data/course-enrollment.json";
-import { attendance, attendanceCoverageNote, isRfCollected, summarizeAttendance } from "@/lib/attendance-analysis";
+import { attendance, attendanceCoverageNote, summarizeAttendance } from "@/lib/attendance-analysis";
 import { programMetrics } from "@/lib/program-metrics";
 import { PageShell } from "@/components/page-shell";
 import { money, number, percent } from "@/components/program-analysis-ui";
 import { Button } from "@/components/ui/button";
 
 const colors = ["#3d7499", "#64a695", "#e0b968"];
-const monthly = attendance.months.map(month => ({ month: Number(month.slice(5)) + "월", RF: summarizeAttendance(attendance.records.filter(row => row.month === month && isRfCollected(row))).attended ?? 0, 수기: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "manual")).attended ?? 0 }));
+const monthly = attendance.months.map(month => ({ month: Number(month.slice(5)) + "월", RF: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "rf")).attended ?? 0, 수기: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "manual")).attended ?? 0 }));
 const cash = programMetrics.ledger.months.map(row => ({ month: Number(row.month.slice(5)) + "월", 수납: row.deposit / 10000, 환불: row.refund / 10000 }));
 const ages = demographics.ageGroups.map((name, i) => ({ name, 인원: demographics.total.ageCounts[i] }));
 const gender = [{ name: "여성", value: demographics.total.genders.female }, { name: "남성", value: demographics.total.genders.male }];

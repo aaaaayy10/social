@@ -3,13 +3,13 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis, PieChart, Pie, Cell } from "recharts";
-import { attendance, attendanceCoverageNote, isRfCollected, summarizeAttendance } from "@/lib/attendance-analysis";
+import { attendance, attendanceCoverageNote, summarizeAttendance } from "@/lib/attendance-analysis";
 import { programMetrics, metricDefinitions } from "@/lib/program-metrics";
 import { AnalysisPanel, number } from "@/components/program-analysis-ui";
 import { StatCard, StatsGrid } from "@/components/page-shell";
 
 type Summary = { total: number; pending: number; counts: Record<string, number> };
-const monthly = attendance.months.map(month => ({ month: Number(month.slice(5)) + "월", RF: summarizeAttendance(attendance.records.filter(row => row.month === month && isRfCollected(row))).attended ?? 0, 수기: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "manual")).attended ?? 0 }));
+const monthly = attendance.months.map(month => ({ month: Number(month.slice(5)) + "월", RF: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "rf")).attended ?? 0, 수기: summarizeAttendance(attendance.records.filter(row => row.month === month && row.sourceType === "manual")).attended ?? 0 }));
 const mix = [{ name: "RF", value: attendance.programs.filter(row => row.type === "rf").length }, { name: "수기", value: attendance.programs.filter(row => row.type === "manual").length }];
 const palette = ["#4f77ab", "#65a69a"];
 export function ProgramOverviewDashboard() {
