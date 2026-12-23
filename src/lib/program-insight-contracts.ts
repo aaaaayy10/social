@@ -1,7 +1,8 @@
 import rf from "@/data/rf-attendance.json";
 import november from "@/data/attendance-november.json";
+import december from "@/data/attendance-december.json";
 const year = november.asOf.slice(0, 4),
-  months = [year + "-01", ...rf.months, november.period]
+  months = [year + "-01", ...rf.months, november.period, december.period]
     .filter((v, i, a) => a.indexOf(v) === i)
     .sort();
 const last = months.at(-1)!;
@@ -11,6 +12,12 @@ export const insightPeriods = [
     label: `${year}년 ${Number(months[0].slice(5))}~${Number(last.slice(5))}월`,
     from: months[0],
     to: last,
+  },
+  {
+    id: "through-november",
+    label: "2026년 1~11월 · 출석률 검증 완료 범위",
+    from: year + "-01",
+    to: year + "-11",
   },
   {
     id: "first",

@@ -3,6 +3,7 @@ import manual from "@/data/manual-attendance.json";
 import expectations from "@/data/attendance-expectations.json";
 import classDates from "@/data/attendance-class-dates.json";
 import november from "@/data/attendance-november.json";
+import december from "@/data/attendance-december.json";
 import { currentEnrollment } from "@/lib/program-metrics";
 import { isExcludedClass } from "@/lib/attendance-adjustments";
 
@@ -21,7 +22,12 @@ export type AttendanceSource = { id: string; month: string; type: "rf" | "manual
 export type AttendanceProgram = { code: string; name: string; type: "rf" | "manual" };
 export type AttendanceReview = { month: string; programCode: string; program: string; sourceType: string; attended: number; sessions: number; expected: number | null; reason: string; issues: { date: string | null; count: number; eligible: number | null; slot: number; page?: number; reason: string }[] };
 const allEvidence = [...expectations.records, ...november.evidence] as VerifiedExpectation[];
-const allClassDates = [...classDates.records, ...november.classes];
+const allClassDates = [...classDates.records, ...november.classes, ...december.classes];
+export const decemberAttendance = december;
+export const attendanceCoverageNote = "12월 43/45개 프로그램 운영일지 반영 · 생활체조·건강100세 자료 미제공 · 하모니카 초급 날짜 확인 18명·회 제외 · 비율은 1~11월 검증 범위";
+export function isRfCollected(record: AttendanceRecord) {
+  return record.sourceType === "rf" && !december.records.some(row => row.sourceId === record.sourceId);
+}
 // Original RF records stay intact; line dance 2 uses the manual source only.
 const rfRecords = raw.records.filter(row => row.programCode !== "A1811").map(row => {
   if (!row.datedCounts) return row;
@@ -33,19 +39,19 @@ const januaryRecords: AttendanceRecord[] = programs.map(program => ({ month: "20
 const januarySources: AttendanceSource[] = (["rf", "manual"] as const).map(type => ({ id: "january-vacation-" + type, month: "2026-01", type, format: "user-confirmation", scope: "full", visiblePrograms: programs.filter(program => program.type === type).length, expectedPrograms: programs.filter(program => program.type === type).length, readingStatus: "사용자 확인", metric: "방학 휴강", note: "1월 전체 방학 · 실적0" }));
 export const attendance = {
   ...raw,
-  asOf: november.asOf,
-  periodEnd: november.period,
+  asOf: december.asOf,
+  periodEnd: december.period,
   periodStart: "2026-01",
-  months: ["2026-01", ...raw.months, november.period],
+  months: ["2026-01", ...raw.months, november.period, december.period],
   programs,
-  sources: [...raw.sources.map(source => ({ ...source, visiblePrograms: rfRecords.filter(row => row.sourceId === source.id).length, expectedPrograms: 10 })), ...manual.sources, ...januarySources, ...november.sources] as AttendanceSource[],
-  records: [...rfRecords, ...manual.records, ...januaryRecords, ...november.records] as AttendanceRecord[],
+  sources: [...raw.sources.map(source => ({ ...source, visiblePrograms: rfRecords.filter(row => row.sourceId === source.id).length, expectedPrograms: 10 })), ...manual.sources, ...januarySources, ...november.sources, ...december.sources] as AttendanceSource[],
+  records: [...rfRecords, ...manual.records, ...januaryRecords, ...november.records, ...december.records] as AttendanceRecord[],
   paidSnapshot: { ...raw.paidSnapshot, programs: [...raw.paidSnapshot.programs.filter(row => row.programCode !== "A1811"), ...manual.programs.map(row => ({ programCode: row.code, paid: row.paid }))] },
   manualSource: { name: manual.source, pageCount: manual.pageCount, conflicts: manual.conflicts },
-  review: [...expectations.review, ...november.review] as AttendanceReview[],
+  review: [...expectations.review, ...november.review, ...december.review] as AttendanceReview[],
   readingComplete: expectations.readingComplete,
-  reviewedOn: november.reviewedOn,
-  updateNotes: november.notes,
+  reviewedOn: december.reviewedOn,
+  updateNotes: [...december.notes, ...november.notes],
   corrections: classDates.rfCorrections,
   adjustments: [...expectations.adjustments, ...november.adjustments],
 };
@@ -61,7 +67,7 @@ export function calculateAttendance(record: AttendanceRecord) {
   return { ...record, programName: program?.name ?? record.programCode, paid, attended, sessions, ...result };
 }
 export function summarizeAttendance(records: AttendanceRecord[]) {
-  if (!records.length) return { attended: null, sessions: null, expected: null, absent: null, attendanceRate: null, absenceRate: null };
+  if (!records.length) return { attended: null, sessions: null, expected: null, absent: null, attendanceRate: null, absenceRate: null, verifiedMonths: [] as string[] };
   const rows = records.map(calculateAttendance);
   const attended = rows.every(row => row.attended !== null) ? rows.reduce((sum, row) => sum + (row.attended ?? 0), 0) : null;
   const sessions = rows.every(row => row.sessions !== null) ? rows.reduce((sum, row) => sum + (row.sessions ?? 0), 0) : null;
@@ -70,7 +76,7 @@ export function summarizeAttendance(records: AttendanceRecord[]) {
   const expected = verified.length > 0 || pending === 0 ? verified.reduce((sum, row) => sum + (row.expected ?? 0), 0) : null;
   const verifiedAttended = verified.reduce((sum, row) => sum + (row.attended ?? 0), 0);
   const absent = expected === null ? null : expected - verifiedAttended;
-  return { attended, sessions, expected, absent, attendanceRate: expected ? verifiedAttended / expected * 100 : null, absenceRate: expected ? (expected - verifiedAttended) / expected * 100 : null, verifiedCount: verified.length, pendingCount: pending, verifiedAttended };
+  return { attended, sessions, expected, absent, attendanceRate: expected ? verifiedAttended / expected * 100 : null, absenceRate: expected ? (expected - verifiedAttended) / expected * 100 : null, verifiedCount: verified.length, pendingCount: pending, verifiedAttended, verifiedMonths: [...new Set(verified.map(row => row.month))].sort() };
 }
 export function validateAttendance() {
   const expectationKeys = new Set<string>();

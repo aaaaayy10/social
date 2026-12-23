@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { instructorFees, instructorFeeRows, normalizeFeeSearch, instructorFinancialAsOf, instructorFinancialSource } from "@/lib/instructor-fees";
+import { instructorFees, instructorFeeRows, selectInstructorFeeRows, instructorPeriodTotals, type InstructorFeePeriod, normalizeFeeSearch, instructorFinancialAsOf, instructorFinancialSource } from "@/lib/instructor-fees";
 import { AnalysisPanel, downloadCsv, money, percent, tableCell } from "@/components/program-analysis-ui";
 import { VisualBars, VisualDonut } from "@/components/analysis-v25-charts";
 import { StatCard, StatsGrid } from "@/components/page-shell";
@@ -11,8 +11,8 @@ import { Button } from "@/components/ui/button";
 type Metric = "total" | "depositDifference" | "balanceDifference";
 const displayMoney = (value: number | null) => value === null ? "자료 없음" : money(value);
 const signedMoney = (value: number | null) => value !== null && value > 0 ? `+${money(value)}` : displayMoney(value);
-function orderedRows(search: string, metric: Metric, ascending: boolean) {
-  return instructorFeeRows.filter(row => normalizeFeeSearch(row.name).includes(normalizeFeeSearch(search))).sort((a, b) => {
+function orderedRows(rows: typeof instructorFeeRows, search: string, metric: Metric, ascending: boolean) {
+  return rows.filter(row => normalizeFeeSearch(row.name).includes(normalizeFeeSearch(search))).sort((a, b) => {
     const left = a[metric], right = b[metric];
     if (left === null) return right === null ? a.name.localeCompare(b.name, "ko") : 1;
     if (right === null) return -1;
@@ -21,36 +21,39 @@ function orderedRows(search: string, metric: Metric, ascending: boolean) {
 }
 
 export function InstructorFeeAnalysis() {
-  const expensePeriod = instructorFees.period.replace(/^\d{4}년\s*/, "");
+  const [period, setPeriod] = useState<InstructorFeePeriod>("all");
+  const expensePeriod = instructorFees.periodDefinitions[period];
+  const periodRows = selectInstructorFeeRows(period);
   const [expenseSearch, setExpenseSearch] = useState("");
   const [expenseAscending, setExpenseAscending] = useState(false);
   const [comparisonSearch, setComparisonSearch] = useState("");
   const [comparisonSort, setComparisonSort] = useState("depositDifference-desc");
   const metric: Metric = comparisonSort.startsWith("balance") ? "balanceDifference" : "depositDifference";
-  const expenses = orderedRows(expenseSearch, "total", expenseAscending);
-  const comparisons = orderedRows(comparisonSearch, metric, comparisonSort.endsWith("asc"));
-  const fee = instructorFeeRows.reduce((sum, row) => sum + row.fee, 0);
-  const transport = instructorFeeRows.reduce((sum, row) => sum + row.transport, instructorFees.unallocatedTransport);
+  const expenses = orderedRows(periodRows, expenseSearch, "total", expenseAscending);
+  const comparisons = orderedRows(periodRows, comparisonSearch, metric, comparisonSort.endsWith("asc"));
+  const fee = periodRows.reduce((sum, row) => sum + row.fee, 0);
+  const transport = periodRows.reduce((sum, row) => sum + row.transport, instructorFees.unallocatedTransport);
   const total = fee + transport;
-  const matched = instructorFeeRows.filter(row => row.deposit !== null && row.balance !== null);
+  const matched = periodRows.filter(row => row.deposit !== null && row.balance !== null);
   const matchedExpense = matched.reduce((sum, row) => sum + row.total, 0);
   const matchedDeposit = matched.reduce((sum, row) => sum + row.deposit!, 0);
   const matchedBalance = matched.reduce((sum, row) => sum + row.balance!, 0);
-  const exportComparison = () => downloadCsv("강사료-수납환불-비교.csv", [
+  const exportComparison = () => downloadCsv(`강사료-수납환불-비교-${period}.csv`, [
     ["프로그램", `${expensePeriod} 강사료`, "배분된 교통비", "지출 합계(강사료+교통비)", `수납금액(${instructorFinancialAsOf}누계)`, `환불액(${instructorFinancialAsOf}누계)`, `차인잔액(${instructorFinancialAsOf}누계)`, "수납금액-강사료·교통비", "차인잔액-강사료·교통비"],
     ...comparisons.map(row => [row.name, row.fee, row.transport, row.total, row.deposit, row.refund, row.balance, row.depositDifference, row.balanceDifference]),
   ]);
   return <section aria-label="강사료 지출 및 수납 비교" className="space-y-5">
-    <div><h2 className="text-xl font-semibold">강사료 지출 현황</h2><p className="mt-2 text-xs leading-6 text-muted-foreground">{instructorFees.period} 합산 · 강사료에 재능기부 교통비 포함 · 수납·환불은 {instructorFinancialAsOf} 세부 명부 누계로 집계 범위가 다릅니다.</p></div>
+    <div><h2 className="text-xl font-semibold">강사료 지출 현황</h2><p className="mt-2 text-xs leading-6 text-muted-foreground">{instructorFees.period} 합산 · 강사료에 재능기부 교통비 포함 · 수납·환불은 {instructorFinancialAsOf} 사용자 확인 포함 연간 누계로 집계 범위가 다릅니다.</p></div>
+    <section aria-label="상반기 하반기 강사료 지출 총액" className="space-y-4"><StatsGrid className="grid-cols-1 md:grid-cols-3">{instructorPeriodTotals.map(row => <StatCard key={row.period} label={row.label} value={money(row.total)} description={`강사료 ${money(row.fee)} + 교통비 ${money(row.transport)}`} />)}</StatsGrid><label className="flex flex-wrap items-center gap-3 text-sm font-semibold">강사료 집계 기간<select aria-label="강사료 집계 기간" value={period} onChange={event => setPeriod(event.target.value as InstructorFeePeriod)} className="h-10 max-w-full rounded-lg border bg-card px-3"><option value="all">전체 · 2~12월</option><option value="upper">상반기 · 2~7월</option><option value="lower">하반기 · 9~12월</option></select></label><p className="text-xs leading-6 text-muted-foreground">{instructorFees.periodBasis} 아래 KPI·차트·지출표·비교표·CSV는 선택 기간의 지출을 적용합니다. 수납·환불은 연간 누계이므로 반기 지출과의 차액을 반기 손익으로 해석하지 않습니다.</p></section>
     <StatsGrid className="grid-cols-1 sm:grid-cols-2 xl:grid-cols-4">
       <StatCard label={`${expensePeriod} 지출 합계`} value={money(total)} description="강사료 + 교통비 · 전체 배분 완료" tone="brand" />
       <StatCard label="강사료" value={money(fee)} description="풀잎합창단 지휘·반주 합산 · 교통비 제외" />
-      <StatCard label="재능기부 교통비" value={money(transport)} description="11월 지급 교통비 포함 · 배분 완료" />
-      <StatCard label="강사료·교통비 지출 프로그램" value={`${instructorFeeRows.filter(row => row.total > 0).length}개`} description={`제외 대상 반영 후 전체 ${instructorFeeRows.length}개 연결`} />
+      <StatCard label="재능기부 교통비" value={money(transport)} description="12월 지급 교통비 포함 · 선택 기간 합계" />
+      <StatCard label="강사료·교통비 지출 프로그램" value={`${periodRows.filter(row => row.total > 0).length}개`} description={`제외 대상 반영 후 전체 ${instructorFeeRows.length}개 연결`} />
     </StatsGrid>
     <div className="grid gap-5 xl:grid-cols-2">
       <AnalysisPanel title="지출 구성" description={`${expensePeriod} 전체 지급 자료 · 비중은 전체 지출 대비`}><VisualDonut label="강사료와 교통비 구성" unit="원" denominator={total} centerLabel="전체 지출" values={[{label:"강사료",value:fee},{label:"교통비",value:transport}]} /></AnalysisPanel>
-      <AnalysisPanel title="지출 상위 프로그램" description="강사료+배분된 교통비 · 상위 8개 · 전체 지출 대비 비중"><VisualBars label="강사료 지출 상위 프로그램" unit="원" values={orderedRows("", "total", false).slice(0,8).map(row=>({label:row.name,value:row.total,share:total ? row.total/total*100 : null}))} /></AnalysisPanel>
+      <AnalysisPanel title="지출 상위 프로그램" description="강사료+배분된 교통비 · 상위 8개 · 전체 지출 대비 비중"><VisualBars label="강사료 지출 상위 프로그램" unit="원" values={orderedRows(periodRows, "", "total", false).slice(0,8).map(row=>({label:row.name,value:row.total,share:total ? row.total/total*100 : null}))} /></AnalysisPanel>
     </div>
     <p className="rounded-xl border bg-card p-4 text-xs leading-6">{instructorFees.unallocatedReason} 자료에 없는 강사료는 사용자 확인 기준 무료 강의 0원이며, 교통비가 있는 무료 강의는 교통비만 지출로 표시합니다. 수납·환불의 빈칸은 0원이 아닌 ‘자료 없음’으로 유지합니다.</p>
     <AnalysisPanel title={`프로그램별 ${expensePeriod} 강사료 지출 합계`} description="검색·정렬은 이 표에 적용 · 합계는 강사료+배분된 교통비 · 월별 표 없이 기간 합산">
@@ -59,7 +62,7 @@ export function InstructorFeeAnalysis() {
       <div className="mt-3 overflow-x-auto"><table className="w-full text-xs"><caption className="sr-only">프로그램별 강사료 지출 합계</caption><thead><tr><th scope="col" className="p-3 text-left">프로그램</th>{["강사료", "교통비(배분 완료)", `${expensePeriod} 지출 합계`].map(label=><th key={label} scope="col" className={tableCell}>{label}</th>)}</tr></thead><tbody>{expenses.map(row=><tr key={row.name} className="border-t"><th scope="row" className="whitespace-nowrap p-3 text-left font-normal">{row.name}</th><td className={tableCell}>{money(row.fee)}</td><td className={tableCell}>{money(row.transport)}</td><td className={tableCell}>{money(row.total)}</td></tr>)}{!expenses.length&&<tr><td colSpan={4} className="p-6 text-center">검색 조건에 맞는 프로그램이 없습니다.</td></tr>}</tbody></table></div>
       <p className="mt-3 text-xs">{expensePeriod} 교통비를 프로그램별로 모두 배분했습니다. 위 검색은 프로그램별 목록에만 적용하며 상단 대시보드는 전체 43개 대상 기준입니다.</p>
     </AnalysisPanel>
-    <AnalysisPanel title="강사료 지출·수납·환불 비교" description={`지출은 ${expensePeriod}, 수납·환불은 ${instructorFinancialAsOf} 세부 명부 누계 · 동일 기간 손익이 아니며 기타 사업비를 포함하지 않습니다.`}>
+    <AnalysisPanel title="강사료 지출·수납·환불 비교" description={`지출은 ${expensePeriod}, 수납·환불은 ${instructorFinancialAsOf} 연간 누계 · 동일 기간 손익이 아니며 기타 사업비를 포함하지 않습니다.`}>
       <div className="mb-4 grid gap-3 sm:grid-cols-2"><p className="rounded-xl bg-secondary/50 p-4 text-xs leading-6">수납금액 − {expensePeriod} 강사료<br /><strong className="text-lg">{signedMoney(matchedDeposit-matchedExpense)}</strong></p><p className="rounded-xl bg-secondary/50 p-4 text-xs leading-6">차인잔액 − {expensePeriod} 강사료<br /><strong className="text-lg">{signedMoney(matchedBalance-matchedExpense)}</strong></p></div>
       <p className="mb-4 text-xs leading-6 text-muted-foreground">비교 요약의 {expensePeriod} 강사료에는 교통비가 포함되며, 수납금액·차인잔액이 모두 있는 {matched.length}개 프로그램을 합산합니다. 플러스(+)는 수납금액 또는 차인잔액이 지출보다 큰 경우, 마이너스(−)는 강사료·교통비 지출이 더 큰 경우입니다. 상단 대시보드·요약은 전체 대상 기준이며 각 검색·정렬은 해당 표와 비교 CSV에만 적용됩니다.</p>
       <div className="flex flex-wrap gap-3"><Input aria-label="강사료 수납 비교 프로그램 검색" placeholder="프로그램명 검색" value={comparisonSearch} onChange={event=>setComparisonSearch(event.target.value)} className="min-w-0 flex-1" /><select aria-label="강사료 수납 비교 정렬" value={comparisonSort} onChange={event=>setComparisonSort(event.target.value)} className="h-10 max-w-full rounded-lg border bg-card px-3 text-sm"><option value="depositDifference-desc">수납금액 − 강사료·교통비 높은 순</option><option value="depositDifference-asc">수납금액 − 강사료·교통비 낮은 순</option><option value="balanceDifference-desc">차인잔액 − 강사료·교통비 높은 순</option><option value="balanceDifference-asc">차인잔액 − 강사료·교통비 낮은 순</option></select><Button variant="outline" onClick={exportComparison}>강사료 비교 CSV</Button></div>

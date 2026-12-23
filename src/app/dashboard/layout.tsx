@@ -9,6 +9,7 @@ import { NavHistoryRecorder } from "@/components/nav-history";
 import { MaskingProvider } from "@/components/masking-provider";
 import { MaskModeIndicator } from "@/components/mask-mode-indicator";
 import { cn } from "@/lib/utils";
+import { ReportingUpdateBanner } from "@/components/reporting-update-banner";
 
 export default function DashboardLayout({
   children,
@@ -44,6 +45,7 @@ export default function DashboardLayout({
                   isFullWidth ? "h-full" : isWideContent ? "" : "mx-auto max-w-7xl"
                 )}
               >
+                {["/dashboard/program-dashboard", "/dashboard/customers", "/dashboard/projects", "/dashboard/rfp-proposals", "/dashboard/instructor-fees", "/dashboard/quotations", "/dashboard/rf-utilization", "/dashboard/deposits", "/dashboard/revenues"].includes(pathname ?? "") && <ReportingUpdateBanner />}
                 {children}
               </div>
             </main>

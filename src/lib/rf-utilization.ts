@@ -1,4 +1,4 @@
-import { attendance, calculateAttendance } from "@/lib/attendance-analysis";
+import { attendance, calculateAttendance, isRfCollected } from "@/lib/attendance-analysis";
 import reference from "@/data/rf-utilization-reference.json";
 
 export const rfUtilizationReference = reference;
@@ -16,7 +16,7 @@ export type RfUtilizationRow = {
 // Reuse the original RF dates, source exclusions and verified historical coverage.
 // Do not use the current paid snapshot or infer a historic population from it.
 export const rfUtilizationRows: RfUtilizationRow[] = attendance.records
-  .filter(row => row.sourceType === "rf" && row.month >= reference.periodStart && row.month <= reference.periodEnd)
+  .filter(row => isRfCollected(row) && row.month >= reference.periodStart && row.month <= reference.periodEnd)
   .map(row => {
     const result = calculateAttendance(row);
     const adjustments = attendance.adjustments.filter(adjustment =>

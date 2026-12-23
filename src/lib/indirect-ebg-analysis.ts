@@ -435,11 +435,11 @@ export function buildIndirectEbgAnalysis(periodId: string) {
     },
     {
       title: "실제 참여",
-      source: "RF XLS + 수기 운영일지 + 보완 사진",
+      source: "RF XLS + 수기 운영일지 + 보완 사진 + 12월 운영일지",
       period: period.label,
-      programs: programs.length,
+      programs: new Set(selected.map(row => row.programCode)).size,
       basis:
-        "실제 참석 합계 · 회차별 대상 max(명부,참석) 사용자 보정 · 미확인 비율 제외 · 개인 지속률 아님",
+        "실제 참석 합계 · 회차별 대상 max(명부,참석) 사용자 보정 · 미확인 비율 제외 · 개인 지속률 아님 · 12월 43/45개 운영일지, 2개 자료 미제공 · 12월 출석률 미산출 · RF 수집 건수와 구분",
     },
     {
       title: "분야 분류",

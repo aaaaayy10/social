@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-23",
   "source": "11. 30.수강신청프로그램현황.pdf",
   "uniqueRegistrants": null,
   "programs": [
@@ -448,7 +448,7 @@
     "comparisonOnly": true
   },
   "sourceSha256": "8d8e8221bb07c61a1ab2ebdbace35c9753f171707d7cb234d53888aa2a7e8279",
-  "paidAsOf": "2026-11-30",
+  "paidAsOf": "2026-12-23",
   "paidBasis": "latest-program-snapshot",
   "previousSnapshot": {
     "asOf": "2026-11-06",
@@ -861,5 +861,7 @@
       }
     ]
   },
-  "updateNote": "11월 30일 프로그램 현황표와 수납·환불 세부 명부 갱신. 성별·연령 및 실제 출석자료는 기존 기준일 유지. 관리 항목 식별자와 처리 기록 유지."
+  "updateNote": "11월 30일 프로그램 현황표와 수납·환불 세부 명부 갱신. 성별·연령 및 실제 출석자료는 기존 기준일 유지. 관리 항목 식별자와 처리 기록 유지.",
+  "sourceAsOf": "2026-11-30",
+  "confirmationNote": "오늘 보고 기준으로 기존 등록·정원·대기·현황표 수납 값을 유지. 연간 누적 수납 기록 3,186건과 현재 등록 건수는 서로 다른 지표임."
 }

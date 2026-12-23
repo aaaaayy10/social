@@ -1,6 +1,7 @@
 import enrollment from "@/data/course-enrollment.json";
 import demographics from "@/data/program-demographics.json";
 import ledger from "@/data/payment-ledger-summary.json";
+import reporting from "@/data/dashboard-reporting.json";
 
 export const metricDefinitions = {
   registrations: "현재 등록 건수",
@@ -11,6 +12,9 @@ export const metricDefinitions = {
 } as const;
 const fields = ["capacity", "applications", "paid", "waiting", "refunds"] as const;
 export const programMetrics = {
+  reportingAsOf: reporting.asOf,
+  financialAsOf: ledger.financialAsOf,
+  annual: reporting.annual,
   asOf: enrollment.asOf,
   paidAsOf: enrollment.paidAsOf,
   ledgerAsOf: ledger.asOf,

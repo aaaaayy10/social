@@ -16,7 +16,7 @@
     "periods": "일반 프로그램 2.2~7.17 / 9.7~12.18. 일본어 초급 3월 개강. 건강100세는 원본 개별 기간 및 8월 운영 확인 반영",
     "deduplication": "이용자번호+프로그램+일자 중복 제외"
   },
-  "paymentRecords": 3185,
+  "paymentRecords": 3186,
   "refundRecords": 475,
   "cumulativeUnique": 1067,
   "currentPaidUnique": 761,
@@ -114,6 +114,14 @@
           "refundCount": 0,
           "refund": 0,
           "balance": 30000
+        },
+        {
+          "month": "2026-12",
+          "depositCount": 1,
+          "deposit": 10000,
+          "refundCount": 0,
+          "refund": 0,
+          "balance": 10000
         }
       ]
     },
@@ -4397,6 +4405,13 @@
       "deposit": 241000,
       "refundCount": 24,
       "refund": 257700
+    },
+    {
+      "month": "2026-12",
+      "depositCount": 1,
+      "deposit": 10000,
+      "refundCount": 0,
+      "refund": 0
     }
   ],
   "paymentRange": [
@@ -4408,5 +4423,18 @@
     "2026-11-30"
   ],
   "attendanceEvidenceAsOf": "2026-11-04",
-  "coverageNote": "이번 PDF에는 개강·종강 열이 없어 기존 기록은 이전에 검증한 강좌 기간을 연결하고, 새 하반기 중도 등록은 사용자 확인 운영기간 9.7~12.18 및 입금일부터 포함하는 규칙을 적용했습니다. 출석 검증 자료는 11.4 기준 유지."
+  "coverageNote": "이번 PDF에는 개강·종강 열이 없어 기존 기록은 이전에 검증한 강좌 기간을 연결하고, 새 하반기 중도 등록은 사용자 확인 운영기간 9.7~12.18 및 입금일부터 포함하는 규칙을 적용했습니다. 출석 검증 자료는 11.4 기준 유지. 12월 난타 초급 수납 1건·10,000원은 사용자 확인으로 거래·금액 합계에만 추가. 개인 식별자와 입금일 미제공으로 수납 실인원·조합·출석 대상은 11월 30일 명부 범위를 유지.",
+  "financialAsOf": "2026-12-23",
+  "transactionAsOf": "2026-12-23",
+  "userAdjustments": [
+    {
+      "asOf": "2026-12-23",
+      "month": "2026-12",
+      "program": "난타 초급",
+      "depositCount": 1,
+      "deposit": 10000,
+      "refund": 0,
+      "note": "이용자와 실제 입금일은 미제공. 월별 거래·금액에만 반영하며 고유 실인원·수강 조합·출석 대상은 추정하지 않음."
+    }
+  ]
 }

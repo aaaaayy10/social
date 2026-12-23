@@ -45,7 +45,8 @@ assert.equal(classes.records.find(row=>row.month==='2026-09'&&row.programCode===
 console.log(JSON.stringify({records:all.length,summary,rf:19491,manual:23684,paid:1306,ledgerPaid:1304,currentPaidUnique:761,cumulative:1067}));
 
 // New individual ledgers update current people; historical attendance evidence and saved case IDs remain unchanged.
-assert.equal(programMetrics.asOf,'2026-11-30');
+assert.equal(programMetrics.asOf,'2026-12-23');
+assert.equal(enrollment.sourceAsOf,'2026-11-30');
 assert.equal(programMetrics.ledgerAsOf,'2026-11-30');
 assert.equal(programMetrics.ledger.currentPaid,1304);
 assert.equal(programMetrics.totals.capacity,1531);

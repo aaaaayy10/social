@@ -7,9 +7,12 @@ import { buildProgramAnalysisInsightReport } from "../src/lib/program-analysis-i
 import { buildIndirectEbgAnalysis } from "../src/lib/indirect-ebg-analysis";
 import { attendance } from "../src/lib/attendance-analysis";
 import demographics from "../src/data/program-demographics.json";
-const all = buildProgramAnalysisInsights("all"),
+// Preserve the established insight results on their verified historical scope.
+// December's actual visits are covered by verify-december-attendance.ts; its
+// unverified ratios must never become new insight evidence.
+const all = buildProgramAnalysisInsights("through-november"),
   january = buildProgramAnalysisInsights("2026-01"),
-  base = buildIndirectEbgAnalysis("all");
+  base = buildIndirectEbgAnalysis("through-november");
 assert.equal(all.mode, "rules");
 assert.equal(all.programCount, 45);
 assert.equal(all.quality.genderPrograms, 45);
@@ -215,7 +218,7 @@ console.log(
   }),
 );
 
-assert.equal(all.asOf,'2026-11-30');
+assert.equal(all.asOf,'2026-12-23');
 assert.equal(base.characteristics.combinationValid,true);
 assert.equal(base.characteristics.combinations.asOf,'2026-11-30');
 assert.ok(all.items.find(item=>item.category==='신청·대기')!.source==='11. 30.수강신청프로그램현황.pdf');

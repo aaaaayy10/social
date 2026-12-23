@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { attendance, summarizeAttendance } from "../src/lib/attendance-analysis";
+import { attendance, isRfCollected, summarizeAttendance } from "../src/lib/attendance-analysis";
 import { rfPrograms, rfUtilizationRows, rfUtilizationReference, selectRfUtilization, summarizeRfUtilization } from "../src/lib/rf-utilization";
 
 assert.equal(rfPrograms.length, 10);
@@ -16,7 +16,7 @@ for (const [period, attended, eligible, sessions] of [["upper", 13745, 19938, 32
 for (const program of rfPrograms) {
   const result = summarizeRfUtilization(selectRfUtilization("all", program.code));
   assert.equal(result.status, "집계 완료");
-  assert.equal(result.attended, summarizeAttendance(attendance.records.filter(row => row.sourceType === "rf" && row.programCode === program.code)).attended);
+  assert.equal(result.attended, summarizeAttendance(attendance.records.filter(row => isRfCollected(row) && row.programCode === program.code && row.month >= rfUtilizationReference.periodStart && row.month <= rfUtilizationReference.periodEnd)).attended);
 }
 const aug = selectRfUtilization("2026-08");
 assert.equal(aug.filter(row => row.sessions! > 0).length, 1);
@@ -35,7 +35,7 @@ assert.equal(ref.target, 1016.8);
 assert.equal(Math.round(ref.attended / ref.target * 100), 101);
 assert.equal(rfUtilizationReference.sources.length, 7);
 assert.ok(rfUtilizationReference.sources.every(source => /^[a-f0-9]{64}$/.test(source.sha256)));
-const total = summarizeAttendance(attendance.records);
+const total = summarizeAttendance(attendance.records.filter(row => row.month <= rfUtilizationReference.periodEnd));
 assert.equal(total.attended, 43175);
 assert.equal(total.expected, 58989);
 assert.equal(total.sessions, 1869);
