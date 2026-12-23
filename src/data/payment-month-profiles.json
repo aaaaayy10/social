@@ -1,0 +1,5890 @@
+{
+  "asOf": "2026-12-23",
+  "sourceAsOf": "2026-11-30",
+  "sources": [
+    {
+      "name": "수납 세부 내역(11. 30. 기준).pdf",
+      "sha256": "a3442241f1cee80aaad36240c4b57ca4d4843c05292c6eda244d0c48b90c3954"
+    },
+    {
+      "name": "사용자 확인: 12월 난타 초급 수납 1건 10,000원, 추가 수납·환불 없음"
+    }
+  ],
+  "scope": "수납 원본 전체 46개 프로그램 · 반복 거래 포함 · 환불 이력 포함",
+  "peopleRule": "월 안에서 이용자번호 중복 제외. 12월은 확인된 거래가 1건이므로 월별 실인원 1명. 연간 실인원은 개인 식별정보 미제공으로 증가시키지 않음.",
+  "amountRule": "유료 기록은 금액이 양수인 기록. 금액 미기재는 무료 또는 0원으로 간주하지 않음.",
+  "months": [
+    {
+      "month": "2026-01",
+      "people": 673,
+      "records": 1080,
+      "paidCount": 859,
+      "zeroCount": 0,
+      "amountMissingCount": 221,
+      "deposit": 45880000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-02",
+      "people": 304,
+      "records": 397,
+      "paidCount": 221,
+      "zeroCount": 0,
+      "amountMissingCount": 176,
+      "deposit": 12169000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-03",
+      "people": 108,
+      "records": 116,
+      "paidCount": 71,
+      "zeroCount": 0,
+      "amountMissingCount": 45,
+      "deposit": 2887000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-04",
+      "people": 37,
+      "records": 41,
+      "paidCount": 21,
+      "zeroCount": 0,
+      "amountMissingCount": 20,
+      "deposit": 654000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-05",
+      "people": 52,
+      "records": 54,
+      "paidCount": 20,
+      "zeroCount": 0,
+      "amountMissingCount": 34,
+      "deposit": 551000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-06",
+      "people": 17,
+      "records": 19,
+      "paidCount": 18,
+      "zeroCount": 0,
+      "amountMissingCount": 1,
+      "deposit": 311000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-07",
+      "people": 80,
+      "records": 80,
+      "paidCount": 0,
+      "zeroCount": 0,
+      "amountMissingCount": 80,
+      "deposit": 0,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-08",
+      "people": 290,
+      "records": 449,
+      "paidCount": 294,
+      "zeroCount": 0,
+      "amountMissingCount": 155,
+      "deposit": 10160000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-09",
+      "people": 540,
+      "records": 876,
+      "paidCount": 775,
+      "zeroCount": 0,
+      "amountMissingCount": 101,
+      "deposit": 28648000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-10",
+      "people": 48,
+      "records": 51,
+      "paidCount": 29,
+      "zeroCount": 0,
+      "amountMissingCount": 22,
+      "deposit": 662000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-11",
+      "people": 21,
+      "records": 22,
+      "paidCount": 16,
+      "zeroCount": 0,
+      "amountMissingCount": 6,
+      "deposit": 241000,
+      "peopleBasis": "member-id-deduplicated"
+    },
+    {
+      "month": "2026-12",
+      "people": 1,
+      "records": 1,
+      "paidCount": 1,
+      "zeroCount": 0,
+      "amountMissingCount": 0,
+      "deposit": 10000,
+      "peopleBasis": "single-confirmed-record"
+    }
+  ],
+  "programs": [
+    {
+      "name": "난타 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 19,
+          "records": 19,
+          "paidCount": 17,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 170000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 5,
+          "records": 5,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 4,
+          "records": 4,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 15,
+          "records": 15,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 15,
+          "records": 15,
+          "paidCount": 14,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 140000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "single-confirmed-record"
+        }
+      ]
+    },
+    {
+      "name": "건강체조",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 41,
+          "records": 41,
+          "paidCount": 26,
+          "zeroCount": 0,
+          "amountMissingCount": 15,
+          "deposit": 1560000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 39,
+          "records": 39,
+          "paidCount": 32,
+          "zeroCount": 0,
+          "amountMissingCount": 7,
+          "deposit": 1793000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 9,
+          "records": 9,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 377000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 4,
+          "records": 4,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 66000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 57000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 37000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 16,
+          "records": 16,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 7,
+          "deposit": 360000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 43,
+          "records": 43,
+          "paidCount": 34,
+          "zeroCount": 0,
+          "amountMissingCount": 9,
+          "deposit": 1342000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 49000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "필라테스 1",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 45,
+          "records": 45,
+          "paidCount": 38,
+          "zeroCount": 0,
+          "amountMissingCount": 7,
+          "deposit": 2280000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 56000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 100000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 17,
+          "records": 17,
+          "paidCount": 14,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 560000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 29,
+          "records": 29,
+          "paidCount": 28,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "필라테스 2",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 47,
+          "records": 47,
+          "paidCount": 44,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 2640000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 10,
+          "records": 10,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 461000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 150000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 17000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 19,
+          "records": 19,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 520000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 34,
+          "records": 34,
+          "paidCount": 34,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 1334000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 49000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 13000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "요가 1",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 41,
+          "records": 41,
+          "paidCount": 32,
+          "zeroCount": 0,
+          "amountMissingCount": 9,
+          "deposit": 1920000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 13,
+          "records": 13,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 701000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 43000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 36000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 27000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 15,
+          "records": 15,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 7,
+          "deposit": 320000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 36,
+          "records": 36,
+          "paidCount": 33,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 1309000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "요가 2",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 40,
+          "records": 40,
+          "paidCount": 35,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 2100000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 9,
+          "records": 9,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 349000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 5,
+          "records": 5,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 27000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 37000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 19,
+          "records": 19,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 11,
+          "deposit": 320000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 31,
+          "records": 31,
+          "paidCount": 30,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1189000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 53000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "댄스스포츠",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 24,
+          "records": 24,
+          "paidCount": 18,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 1080000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 109000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 54000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 8,
+          "records": 8,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 280000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 14,
+          "records": 14,
+          "paidCount": 14,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 549000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "라인댄스 1",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 42,
+          "records": 42,
+          "paidCount": 38,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 2280000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 24,
+          "records": 24,
+          "paidCount": 22,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 1259000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 6,
+          "records": 6,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 296000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 33000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 27000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 16,
+          "records": 16,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 520000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 54,
+          "records": 54,
+          "paidCount": 52,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 2036000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 4,
+          "records": 4,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 108000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "라인댄스 2",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 39,
+          "records": 39,
+          "paidCount": 36,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 2160000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 12,
+          "records": 12,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 592000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 96000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 17000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 10,
+          "records": 10,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 360000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 47,
+          "records": 47,
+          "paidCount": 46,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1840000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "힐링노래교실",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 63,
+          "records": 63,
+          "paidCount": 43,
+          "zeroCount": 0,
+          "amountMissingCount": 20,
+          "deposit": 2580000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 29,
+          "records": 29,
+          "paidCount": 18,
+          "zeroCount": 0,
+          "amountMissingCount": 11,
+          "deposit": 1009000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 12,
+          "records": 12,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 384000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 8,
+          "records": 8,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 112000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 6,
+          "records": 6,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 167000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 38,
+          "records": 38,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 25,
+          "deposit": 780000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 42,
+          "records": 42,
+          "paidCount": 37,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 2185000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 45000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "오카리나 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 23,
+          "records": 23,
+          "paidCount": 21,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 1260000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 56000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 10,
+          "records": 10,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 360000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 15,
+          "records": 15,
+          "paidCount": 15,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 600000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "오카리나 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 16,
+          "records": 16,
+          "paidCount": 15,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 150000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 9,
+          "records": 9,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 16,
+          "records": 16,
+          "paidCount": 16,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 160000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "오카리나 고급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 41,
+          "records": 41,
+          "paidCount": 40,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 2400000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 14,
+          "records": 14,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 520000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 25,
+          "records": 25,
+          "paidCount": 25,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 1000000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "생활체조",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 50,
+          "records": 50,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 50,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 43,
+          "records": 43,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 43,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 22,
+          "records": 22,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 22,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 3,
+          "records": 3,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 10,
+          "records": 10,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 10,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 11,
+          "records": 11,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 11,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 62,
+          "records": 62,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 62,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 14,
+          "records": 14,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 14,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 3,
+          "records": 3,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "기타 초중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 18,
+          "records": 18,
+          "paidCount": 11,
+          "zeroCount": 0,
+          "amountMissingCount": 7,
+          "deposit": 990000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 6,
+          "records": 6,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 530000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 55000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 13,
+          "records": 13,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 280000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 15,
+          "records": 15,
+          "paidCount": 14,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 560000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 23000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "기타 고급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 33,
+          "records": 33,
+          "paidCount": 32,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 2880000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 165000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 45000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 13,
+          "records": 13,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 520000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 24,
+          "records": 24,
+          "paidCount": 24,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 960000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "하모니카 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 21,
+          "records": 21,
+          "paidCount": 17,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 1020000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 7,
+          "records": 7,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 352000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 7,
+          "records": 7,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 240000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 19,
+          "records": 19,
+          "paidCount": 18,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 720000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 16000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "신빠람 사물 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 15,
+          "records": 15,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 90000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 7,
+          "records": 7,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "신빠람 사물 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 23,
+          "records": 23,
+          "paidCount": 18,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 180000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 12,
+          "records": 12,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 13,
+          "records": 13,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "난타 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 28,
+          "records": 28,
+          "paidCount": 26,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 1560000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 8,
+          "records": 8,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 402000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 9,
+          "records": 9,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 280000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 28,
+          "records": 28,
+          "paidCount": 27,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1069000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 23000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "캘리그라피 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 10,
+          "records": 10,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 360000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 4,
+          "records": 4,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 222000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 5,
+          "records": 5,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 10,
+          "records": 10,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 316000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "동양화",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 11,
+          "records": 11,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 100000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 4,
+          "records": 4,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 9,
+          "records": 9,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 90000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "서예",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 15,
+          "records": 15,
+          "paidCount": 11,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 660000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 27000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 6,
+          "records": 6,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 8,
+          "records": 8,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 316000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "금빛스케치",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 12,
+          "records": 12,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 600000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 116000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 46000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 27000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 6,
+          "records": 6,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 10,
+          "records": 10,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 393000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "에어로빅",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 41,
+          "records": 41,
+          "paidCount": 33,
+          "zeroCount": 0,
+          "amountMissingCount": 8,
+          "deposit": 1980000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 38,
+          "records": 38,
+          "paidCount": 36,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 2070000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 89000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 16,
+          "records": 16,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 400000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 47,
+          "records": 47,
+          "paidCount": 47,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 1861000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 26000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 13000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "연필인물화 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 14,
+          "records": 14,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 720000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 7,
+          "records": 7,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 6,
+          "records": 6,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 240000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 26000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "민화 1",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 12,
+          "records": 12,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 720000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 46000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 193000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "실용영어",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 15,
+          "records": 15,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 600000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 9,
+          "records": 9,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 346000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 9,
+          "records": 9,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 16,
+          "records": 16,
+          "paidCount": 15,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 600000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "일본어 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 17,
+          "records": 17,
+          "paidCount": 15,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 150000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 6,
+          "records": 6,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 12,
+          "records": 12,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 90000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 8,
+          "records": 8,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "한자 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 18,
+          "records": 18,
+          "paidCount": 16,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 160000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 7,
+          "records": 7,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 70000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 4,
+          "records": 4,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "한문(논어)",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 15,
+          "records": 15,
+          "paidCount": 15,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 150000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 8,
+          "records": 8,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "컴퓨터 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 16,
+          "records": 16,
+          "paidCount": 14,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 140000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 5,
+          "records": 5,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 4,
+          "records": 4,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 11,
+          "records": 11,
+          "paidCount": 7,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 70000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 9,
+          "records": 9,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "스마트폰 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 16,
+          "records": 16,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 780000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 180000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 4,
+          "records": 4,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 146000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 33000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 7,
+          "records": 7,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 14,
+          "records": 14,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 469000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "스마트폰 초급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 13,
+          "records": 13,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 5,
+          "deposit": 480000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 8,
+          "records": 8,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 289000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 3,
+          "records": 3,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 43000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 36000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 23000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 8,
+          "records": 8,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 6,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 12,
+          "records": 12,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 476000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 13000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "컴퓨터 활용",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 16,
+          "records": 16,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 780000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 7,
+          "records": 7,
+          "paidCount": 4,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 160000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 12,
+          "records": 12,
+          "paidCount": 12,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 480000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "풀잎합창단",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 31,
+          "records": 31,
+          "paidCount": 28,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 1680000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 6,
+          "records": 6,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 356000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 96000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 33000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 6,
+          "records": 6,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 35,
+          "records": 35,
+          "paidCount": 34,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1352000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "하모니카 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 27,
+          "records": 27,
+          "paidCount": 26,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 1560000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 12,
+          "records": 12,
+          "paidCount": 11,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 440000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 17,
+          "records": 17,
+          "paidCount": 17,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 676000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "찾아가는 시니어 디지털 스쿨",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 20,
+          "records": 20,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 20,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "민화 2",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 300000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 180000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 43000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "연필인물화 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 13,
+          "records": 13,
+          "paidCount": 11,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 660000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 2,
+          "records": 2,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 113000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 3,
+          "records": 3,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 13,
+          "records": 13,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 513000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "캘리그라피 중급",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 14,
+          "records": 14,
+          "paidCount": 11,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 660000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 4,
+          "records": 4,
+          "paidCount": 3,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 6,
+          "records": 6,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "힐링수채화",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 11,
+          "records": 11,
+          "paidCount": 10,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 100000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 5,
+          "records": 5,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 9,
+          "records": 9,
+          "paidCount": 8,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 80000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 10000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "우쿨렐레",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 19,
+          "records": 19,
+          "paidCount": 16,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 960000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 60000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 50000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 8,
+          "records": 8,
+          "paidCount": 5,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 200000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 13,
+          "records": 13,
+          "paidCount": 13,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 520000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 20000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "건강100세 운동교실",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 81,
+          "records": 81,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 81,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 4,
+          "records": 4,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 3,
+          "records": 3,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 80,
+          "records": 80,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 80,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 2,
+          "records": 2,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "가락장구",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 26,
+          "records": 26,
+          "paidCount": 22,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 1320000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 3,
+          "records": 3,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 109000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 3,
+          "records": 3,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 33000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 9,
+          "records": 9,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 3,
+          "deposit": 240000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 21,
+          "records": 21,
+          "paidCount": 20,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 800000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 30000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    },
+    {
+      "name": "숟가락 난타",
+      "months": [
+        {
+          "month": "2026-01",
+          "people": 24,
+          "records": 24,
+          "paidCount": 16,
+          "zeroCount": 0,
+          "amountMissingCount": 8,
+          "deposit": 960000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-02",
+          "people": 6,
+          "records": 6,
+          "paidCount": 2,
+          "zeroCount": 0,
+          "amountMissingCount": 4,
+          "deposit": 120000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-03",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 46000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-04",
+          "people": 2,
+          "records": 2,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 1,
+          "deposit": 40000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-05",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-06",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-07",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-08",
+          "people": 8,
+          "records": 8,
+          "paidCount": 6,
+          "zeroCount": 0,
+          "amountMissingCount": 2,
+          "deposit": 240000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-09",
+          "people": 9,
+          "records": 9,
+          "paidCount": 9,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 360000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-10",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-11",
+          "people": 1,
+          "records": 1,
+          "paidCount": 1,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 16000,
+          "peopleBasis": "member-id-deduplicated"
+        },
+        {
+          "month": "2026-12",
+          "people": 0,
+          "records": 0,
+          "paidCount": 0,
+          "zeroCount": 0,
+          "amountMissingCount": 0,
+          "deposit": 0,
+          "peopleBasis": "member-id-deduplicated"
+        }
+      ]
+    }
+  ]
+}
