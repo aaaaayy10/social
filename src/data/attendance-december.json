@@ -32,20 +32,6 @@
       "sourceSha256": "7ad5621b9006ced58ae8f0a8f0327b2107fdd80be1ea8340929b89711f2454d7"
     },
     {
-      "id": "december-2026-paid-rf-program",
-      "month": "2026-12",
-      "type": "rf",
-      "format": "scanned-operating-log",
-      "scope": "partial",
-      "visiblePrograms": 8,
-      "expectedPrograms": 8,
-      "readingStatus": "출석인원 칸 직접 대조",
-      "metric": "운영일지 실제 참석 인원 합계",
-      "note": "RF 운영 프로그램의 운영일지 보완 실적 · RF 시스템 수집 건수 아님",
-      "source": "2026년 12월 노년사회화교육사업 강사료 운영일지 및 강사출근부.pdf",
-      "sourceSha256": "7ad5621b9006ced58ae8f0a8f0327b2107fdd80be1ea8340929b89711f2454d7"
-    },
-    {
       "id": "december-2026-volunteer",
       "month": "2026-12",
       "type": "manual",
@@ -72,6 +58,32 @@
       "note": "수기 운영일지 참석 인원 합계",
       "source": "2026년 12월 시니어합창단 프로그램 운영일지 및 강사출근부.pdf",
       "sourceSha256": "72dca02ec4ba9d6863cdb9e5881c684eaaa6b0ef36dddb5da2fa84438f0b4c58"
+    },
+    {
+      "id": "december-2026-rf-screen",
+      "month": "2026-12",
+      "type": "rf",
+      "format": "user-screenshot",
+      "scope": "full",
+      "visiblePrograms": 9,
+      "expectedPrograms": 9,
+      "readingStatus": "날짜별 참석 셀 대조",
+      "metric": "RF 날짜별 실제 참석 인원 합계",
+      "note": "사용자 확인: 23~31일 기록 없음 · 라인댄스 2 수기 유지",
+      "source": "2026-12-23 사용자 제공 12월 RF 출석 화면"
+    },
+    {
+      "id": "december-2026-rf-closed",
+      "month": "2026-12",
+      "type": "rf",
+      "format": "user-confirmation",
+      "scope": "full",
+      "visiblePrograms": 1,
+      "expectedPrograms": 1,
+      "readingStatus": "사용자 확인",
+      "metric": "종강 후 미운영",
+      "note": "건강백세(건강100세) 운동교실 11월 종강 · 12월 0회",
+      "source": "사용자 종강 확인"
     }
   ],
   "records": [
@@ -86,7 +98,7 @@
       "manualTotal": 57,
       "manualSessions": 5,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -99,7 +111,7 @@
       "manualTotal": 86,
       "manualSessions": 6,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -112,7 +124,7 @@
       "manualTotal": 37,
       "manualSessions": 5,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -125,7 +137,7 @@
       "manualTotal": 22,
       "manualSessions": 3,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -138,7 +150,7 @@
       "manualTotal": 17,
       "manualSessions": 3,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -151,7 +163,7 @@
       "manualTotal": 57,
       "manualSessions": 3,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 추가 수납자 정보 미제공으로 비율 미확정"
     },
     {
       "month": "2026-12",
@@ -164,7 +176,7 @@
       "manualTotal": 22,
       "manualSessions": 3,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -177,7 +189,7 @@
       "manualTotal": 39,
       "manualSessions": 2,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -190,7 +202,7 @@
       "manualTotal": 18,
       "manualSessions": 2,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
@@ -203,14 +215,339 @@
       "manualTotal": 93,
       "manualSessions": 3,
       "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 지휘·반주 일지 2쪽의 같은 수업은 한 번만 집계 · 실제 기록일 12월 22일 포함"
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 지휘·반주 일지 2쪽의 같은 수업은 한 번만 집계 · 실제 기록일 12월 22일 포함"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1811",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 202,
+      "manualSessions": 5,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-7",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 89,
+      "manualSessions": 6,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-15",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 81,
+      "manualSessions": 5,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-16",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 122,
+      "manualSessions": 5,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-11",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 105,
+      "manualSessions": 6,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 일지의 실제 수업 기록일 12월 21·22일 포함"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-12",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 140,
+      "manualSessions": 6,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 일지의 실제 수업 기록일 12월 21·22일 포함"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-13",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 211,
+      "manualSessions": 6,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 일지의 실제 수업 기록일 12월 21·22일 포함"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-17",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 31,
+      "manualSessions": 2,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 세 번째 수업 18명은 날짜 판독 확인 전 합계에서 제외"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-37",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 76,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-41",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 30,
+      "manualSessions": 2,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 출석 인원 없이 취소선으로 지운 세 번째 행은 제외"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-44",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 30,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 첫 회차는 날짜 정정 판독이 불명확하나 참석 인원 10명은 확인됨 · 날짜 미확정으로 보존"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-43",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 74,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-20",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 166,
+      "manualSessions": 6,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-21",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 27,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-40",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 23,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-23",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 55,
+      "manualSessions": 5,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-27",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 26,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-38",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 19,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-45",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 28,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조 · 첫 회차 기록은 12월 3일이며 일지 요일과 불일치 · 날짜를 임의로 2일로 바꾸지 않음"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-26",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 21,
+      "manualSessions": 2,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-39",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 34,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-28",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 65,
+      "manualSessions": 5,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-35",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 44,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-34",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 44,
+      "manualSessions": 3,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-33",
+      "sourceId": "december-2026-paid",
+      "sourceType": "manual",
+      "collectionMethod": "operating-log",
+      "dailyCounts": null,
+      "datedCounts": null,
+      "manualTotal": 21,
+      "manualSessions": 2,
+      "readingStatus": "운영일지 참석 인원 대조",
+      "note": "12월 운영일지 실제 참석 합계 · 사용자 변동 확인 후 개인별 기간 명부와 실제 수업일 대조"
     },
     {
       "month": "2026-12",
       "programCode": "A0164",
-      "sourceId": "december-2026-paid-rf-program",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
         36,
         36,
@@ -247,121 +584,161 @@
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 12월 17일 정정된 참석 인원 28명 반영"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
-      "programCode": "A1802",
-      "sourceId": "december-2026-paid-rf-program",
+      "programCode": "A1810",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
-        32,
-        34,
-        27,
-        28,
-        27,
-        26,
-        21,
-        30,
-        30
+        36,
+        39,
+        29,
+        38,
+        33,
+        35,
+        33
       ],
       "datedCounts": [
         {
+          "date": "2026-12-01",
+          "count": 36
+        },
+        {
           "date": "2026-12-03",
-          "count": 32
+          "count": 39
         },
         {
           "date": "2026-12-04",
-          "count": 34
-        },
-        {
-          "date": "2026-12-07",
-          "count": 27
-        },
-        {
-          "date": "2026-12-10",
-          "count": 28
-        },
-        {
-          "date": "2026-12-11",
-          "count": 27
-        },
-        {
-          "date": "2026-12-14",
-          "count": 26
-        },
-        {
-          "date": "2026-12-16",
-          "count": 21
-        },
-        {
-          "date": "2026-12-17",
-          "count": 30
-        },
-        {
-          "date": "2026-12-18",
-          "count": 30
-        }
-      ],
-      "manualTotal": null,
-      "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 보강 수업 포함"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1803",
-      "sourceId": "december-2026-paid-rf-program",
-      "sourceType": "rf",
-      "collectionMethod": "operating-log",
-      "dailyCounts": [
-        33,
-        26,
-        32,
-        29,
-        28
-      ],
-      "datedCounts": [
-        {
-          "date": "2026-12-02",
-          "count": 33
-        },
-        {
-          "date": "2026-12-07",
-          "count": 26
-        },
-        {
-          "date": "2026-12-09",
-          "count": 32
-        },
-        {
-          "date": "2026-12-14",
           "count": 29
         },
         {
-          "date": "2026-12-16",
-          "count": 28
+          "date": "2026-12-08",
+          "count": 38
+        },
+        {
+          "date": "2026-12-10",
+          "count": 33
+        },
+        {
+          "date": "2026-12-15",
+          "count": 35
+        },
+        {
+          "date": "2026-12-17",
+          "count": 33
         }
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1817",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "collectionMethod": "rf-system",
+      "dailyCounts": [
+        42,
+        43,
+        36,
+        38,
+        34,
+        29,
+        24
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-12-01",
+          "count": 42
+        },
+        {
+          "date": "2026-12-03",
+          "count": 43
+        },
+        {
+          "date": "2026-12-08",
+          "count": 36
+        },
+        {
+          "date": "2026-12-10",
+          "count": 38
+        },
+        {
+          "date": "2026-12-15",
+          "count": 34
+        },
+        {
+          "date": "2026-12-17",
+          "count": 29
+        },
+        {
+          "date": "2026-12-22",
+          "count": 24
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1831",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "collectionMethod": "rf-system",
+      "dailyCounts": [
+        48,
+        44,
+        43,
+        48,
+        40
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-12-04",
+          "count": 48
+        },
+        {
+          "date": "2026-12-07",
+          "count": 44
+        },
+        {
+          "date": "2026-12-11",
+          "count": 43
+        },
+        {
+          "date": "2026-12-14",
+          "count": 48
+        },
+        {
+          "date": "2026-12-18",
+          "count": 40
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
       "programCode": "A1804",
-      "sourceId": "december-2026-paid-rf-program",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
         29,
         25,
         29,
         22,
-        28
+        21
       ],
       "datedCounts": [
         {
@@ -382,20 +759,20 @@
         },
         {
           "date": "2026-12-16",
-          "count": 28
+          "count": 21
         }
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
       "programCode": "A1805",
-      "sourceId": "december-2026-paid-rf-program",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
         42,
         37,
@@ -432,274 +809,115 @@
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
-      "programCode": "A1831",
-      "sourceId": "december-2026-paid-rf-program",
+      "programCode": "A1802",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
-        48,
-        44,
-        43,
-        40,
-        40
+        32,
+        34,
+        27,
+        28,
+        27,
+        26,
+        21,
+        30,
+        20
       ],
       "datedCounts": [
         {
+          "date": "2026-12-03",
+          "count": 32
+        },
+        {
           "date": "2026-12-04",
-          "count": 48
+          "count": 34
         },
         {
           "date": "2026-12-07",
-          "count": 44
-        },
-        {
-          "date": "2026-12-11",
-          "count": 43
-        },
-        {
-          "date": "2026-12-14",
-          "count": 40
-        },
-        {
-          "date": "2026-12-18",
-          "count": 40
-        }
-      ],
-      "manualTotal": null,
-      "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1810",
-      "sourceId": "december-2026-paid-rf-program",
-      "sourceType": "rf",
-      "collectionMethod": "operating-log",
-      "dailyCounts": [
-        36,
-        39,
-        29,
-        30,
-        33,
-        35,
-        33
-      ],
-      "datedCounts": [
-        {
-          "date": "2026-12-01",
-          "count": 36
-        },
-        {
-          "date": "2026-12-03",
-          "count": 39
-        },
-        {
-          "date": "2026-12-04",
-          "count": 29
-        },
-        {
-          "date": "2026-12-08",
-          "count": 30
+          "count": 27
         },
         {
           "date": "2026-12-10",
-          "count": 33
+          "count": 28
         },
         {
-          "date": "2026-12-15",
-          "count": 35
+          "date": "2026-12-11",
+          "count": 27
+        },
+        {
+          "date": "2026-12-14",
+          "count": 26
+        },
+        {
+          "date": "2026-12-16",
+          "count": 21
         },
         {
           "date": "2026-12-17",
-          "count": 33
+          "count": 30
+        },
+        {
+          "date": "2026-12-18",
+          "count": 20
         }
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 12월 4일 보강 포함"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
-      "programCode": "A1811",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 202,
-      "manualSessions": 5,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-7",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 89,
-      "manualSessions": 6,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-15",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 81,
-      "manualSessions": 5,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-16",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 122,
-      "manualSessions": 5,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-11",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 105,
-      "manualSessions": 6,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 일지의 실제 수업 기록일 12월 21·22일 포함"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-12",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 140,
-      "manualSessions": 6,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 일지의 실제 수업 기록일 12월 21·22일 포함"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-13",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 211,
-      "manualSessions": 6,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 일지의 실제 수업 기록일 12월 21·22일 포함"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-17",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 31,
-      "manualSessions": 2,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 세 번째 수업 18명은 날짜 판독 확인 전 합계에서 제외"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-37",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 76,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-41",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 30,
-      "manualSessions": 2,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 출석 인원 없이 취소선으로 지운 세 번째 행은 제외"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-44",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 30,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 첫 회차는 날짜 정정 판독이 불명확하나 참석 인원 10명은 확인됨 · 날짜 미확정으로 보존"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-43",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 74,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-20",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 166,
-      "manualSessions": 6,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "programCode": "A1803",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "collectionMethod": "rf-system",
+      "dailyCounts": [
+        33,
+        26,
+        32,
+        29,
+        28
+      ],
+      "datedCounts": [
+        {
+          "date": "2026-12-02",
+          "count": 33
+        },
+        {
+          "date": "2026-12-07",
+          "count": 26
+        },
+        {
+          "date": "2026-12-09",
+          "count": 32
+        },
+        {
+          "date": "2026-12-14",
+          "count": 29
+        },
+        {
+          "date": "2026-12-16",
+          "count": 28
+        }
+      ],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
       "programCode": "A1813",
-      "sourceId": "december-2026-paid-rf-program",
+      "sourceId": "december-2026-rf-screen",
       "sourceType": "rf",
-      "collectionMethod": "operating-log",
+      "collectionMethod": "rf-system",
       "dailyCounts": [
         29,
         29,
@@ -731,164 +949,21 @@
       ],
       "manualTotal": null,
       "manualSessions": null,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "readingStatus": "RF 날짜별 셀 대조",
+      "note": "RF 날짜별 실제 참석 합계 · 같은 프로그램 운영일지와 중복 합산하지 않음"
     },
     {
       "month": "2026-12",
-      "programCode": "manual-course-21",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 27,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-40",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 23,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-23",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 55,
-      "manualSessions": 5,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-27",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 26,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-38",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 19,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-45",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 28,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 첫 회차 기록은 12월 3일이며 일지 요일과 불일치 · 날짜를 임의로 2일로 바꾸지 않음"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-26",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 21,
-      "manualSessions": 2,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-39",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 34,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-28",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 65,
-      "manualSessions": 5,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-35",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 44,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-34",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 44,
-      "manualSessions": 3,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-33",
-      "sourceId": "december-2026-paid",
-      "sourceType": "manual",
-      "collectionMethod": "operating-log",
-      "dailyCounts": null,
-      "datedCounts": null,
-      "manualTotal": 21,
-      "manualSessions": 2,
-      "readingStatus": "운영일지 참석 인원 대조",
-      "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      "programCode": "A1862",
+      "sourceId": "december-2026-rf-closed",
+      "sourceType": "rf",
+      "collectionMethod": "user-confirmation",
+      "dailyCounts": [],
+      "datedCounts": [],
+      "manualTotal": null,
+      "manualSessions": null,
+      "readingStatus": "사용자 미운영 확인",
+      "note": "11월 종강 · 12월 미운영 확인"
     }
   ],
   "classes": [
@@ -1159,306 +1234,6 @@
           "count": 40,
           "page": 1,
           "slot": 3
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A0164",
-      "classes": [
-        {
-          "date": "2026-12-01",
-          "count": 36,
-          "page": 1,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-03",
-          "count": 36,
-          "page": 1,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-08",
-          "count": 34,
-          "page": 1,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-10",
-          "count": 29,
-          "page": 1,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-15",
-          "count": 25,
-          "page": 1,
-          "slot": 5
-        },
-        {
-          "date": "2026-12-17",
-          "count": 28,
-          "page": 1,
-          "slot": 6
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1802",
-      "classes": [
-        {
-          "date": "2026-12-03",
-          "count": 32,
-          "page": 2,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-04",
-          "count": 34,
-          "page": 2,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-07",
-          "count": 27,
-          "page": 2,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-10",
-          "count": 28,
-          "page": 2,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-11",
-          "count": 27,
-          "page": 2,
-          "slot": 5
-        },
-        {
-          "date": "2026-12-14",
-          "count": 26,
-          "page": 2,
-          "slot": 6
-        },
-        {
-          "date": "2026-12-16",
-          "count": 21,
-          "page": 2,
-          "slot": 7
-        },
-        {
-          "date": "2026-12-17",
-          "count": 30,
-          "page": 2,
-          "slot": 8
-        },
-        {
-          "date": "2026-12-18",
-          "count": 30,
-          "page": 2,
-          "slot": 9
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1803",
-      "classes": [
-        {
-          "date": "2026-12-02",
-          "count": 33,
-          "page": 3,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 26,
-          "page": 3,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-09",
-          "count": 32,
-          "page": 3,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-14",
-          "count": 29,
-          "page": 3,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-16",
-          "count": 28,
-          "page": 3,
-          "slot": 5
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1804",
-      "classes": [
-        {
-          "date": "2026-12-02",
-          "count": 29,
-          "page": 4,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 25,
-          "page": 4,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-09",
-          "count": 29,
-          "page": 4,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-14",
-          "count": 22,
-          "page": 4,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-16",
-          "count": 28,
-          "page": 4,
-          "slot": 5
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1805",
-      "classes": [
-        {
-          "date": "2026-12-01",
-          "count": 42,
-          "page": 5,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-03",
-          "count": 37,
-          "page": 5,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-08",
-          "count": 36,
-          "page": 5,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-10",
-          "count": 34,
-          "page": 5,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-15",
-          "count": 26,
-          "page": 5,
-          "slot": 5
-        },
-        {
-          "date": "2026-12-17",
-          "count": 32,
-          "page": 5,
-          "slot": 6
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1831",
-      "classes": [
-        {
-          "date": "2026-12-04",
-          "count": 48,
-          "page": 6,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 44,
-          "page": 6,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-11",
-          "count": 43,
-          "page": 6,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-14",
-          "count": 40,
-          "page": 6,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-18",
-          "count": 40,
-          "page": 6,
-          "slot": 5
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1810",
-      "classes": [
-        {
-          "date": "2026-12-01",
-          "count": 36,
-          "page": 7,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-03",
-          "count": 39,
-          "page": 7,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-04",
-          "count": 29,
-          "page": 7,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-08",
-          "count": 30,
-          "page": 7,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-10",
-          "count": 33,
-          "page": 7,
-          "slot": 5
-        },
-        {
-          "date": "2026-12-15",
-          "count": 35,
-          "page": 7,
-          "slot": 6
-        },
-        {
-          "date": "2026-12-17",
-          "count": 33,
-          "page": 7,
-          "slot": 7
         }
       ]
     },
@@ -1890,42 +1665,6 @@
     },
     {
       "month": "2026-12",
-      "programCode": "A1813",
-      "classes": [
-        {
-          "date": "2026-12-02",
-          "count": 29,
-          "page": 21,
-          "slot": 1
-        },
-        {
-          "date": "2026-12-04",
-          "count": 29,
-          "page": 21,
-          "slot": 2
-        },
-        {
-          "date": "2026-12-09",
-          "count": 24,
-          "page": 21,
-          "slot": 3
-        },
-        {
-          "date": "2026-12-16",
-          "count": 18,
-          "page": 21,
-          "slot": 4
-        },
-        {
-          "date": "2026-12-18",
-          "count": 19,
-          "page": 21,
-          "slot": 5
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
       "programCode": "manual-course-21",
       "classes": [
         {
@@ -2223,109 +1962,363 @@
           "slot": 2
         }
       ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A0164",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-01",
+          "count": 36,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-03",
+          "count": 36,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 34,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 29,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-15",
+          "count": 25,
+          "slot": 5
+        },
+        {
+          "date": "2026-12-17",
+          "count": 28,
+          "slot": 6
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1810",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-01",
+          "count": 36,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-03",
+          "count": 39,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-04",
+          "count": 29,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-08",
+          "count": 38,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-10",
+          "count": 33,
+          "slot": 5
+        },
+        {
+          "date": "2026-12-15",
+          "count": 35,
+          "slot": 6
+        },
+        {
+          "date": "2026-12-17",
+          "count": 33,
+          "slot": 7
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1817",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-01",
+          "count": 42,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-03",
+          "count": 43,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 36,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 38,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-15",
+          "count": 34,
+          "slot": 5
+        },
+        {
+          "date": "2026-12-17",
+          "count": 29,
+          "slot": 6
+        },
+        {
+          "date": "2026-12-22",
+          "count": 24,
+          "slot": 7
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1831",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-04",
+          "count": 48,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 44,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-11",
+          "count": 43,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 48,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-18",
+          "count": 40,
+          "slot": 5
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1804",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-02",
+          "count": 29,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 25,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-09",
+          "count": 29,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 22,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-16",
+          "count": 21,
+          "slot": 5
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1805",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-01",
+          "count": 42,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-03",
+          "count": 37,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 36,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 34,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-15",
+          "count": 26,
+          "slot": 5
+        },
+        {
+          "date": "2026-12-17",
+          "count": 32,
+          "slot": 6
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1802",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-03",
+          "count": 32,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-04",
+          "count": 34,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-07",
+          "count": 27,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 28,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-11",
+          "count": 27,
+          "slot": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 26,
+          "slot": 6
+        },
+        {
+          "date": "2026-12-16",
+          "count": 21,
+          "slot": 7
+        },
+        {
+          "date": "2026-12-17",
+          "count": 30,
+          "slot": 8
+        },
+        {
+          "date": "2026-12-18",
+          "count": 20,
+          "slot": 9
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1803",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-02",
+          "count": 33,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 26,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-09",
+          "count": 32,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 29,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-16",
+          "count": 28,
+          "slot": 5
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1813",
+      "sourceId": "december-2026-rf-screen",
+      "sourceType": "rf",
+      "classes": [
+        {
+          "date": "2026-12-02",
+          "count": 29,
+          "slot": 1
+        },
+        {
+          "date": "2026-12-04",
+          "count": 29,
+          "slot": 2
+        },
+        {
+          "date": "2026-12-09",
+          "count": 24,
+          "slot": 3
+        },
+        {
+          "date": "2026-12-16",
+          "count": 18,
+          "slot": 4
+        },
+        {
+          "date": "2026-12-18",
+          "count": 19,
+          "slot": 5
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1862",
+      "sourceId": "december-2026-rf-closed",
+      "sourceType": "rf",
+      "classes": []
     }
   ],
   "review": [
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-32",
-      "program": "컴퓨터 초급",
-      "sourceType": "manual",
-      "attended": 57,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 57,
-          "eligible": null,
-          "slot": 0,
-          "page": 1,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-29",
-      "program": "일본어 초급",
-      "sourceType": "manual",
-      "attended": 86,
-      "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 86,
-          "eligible": null,
-          "slot": 0,
-          "page": 2,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-31",
-      "program": "한문(논어)",
-      "sourceType": "manual",
-      "attended": 37,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 37,
-          "eligible": null,
-          "slot": 0,
-          "page": 3,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-30",
-      "program": "한자 초급",
-      "sourceType": "manual",
-      "attended": 22,
-      "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 22,
-          "eligible": null,
-          "slot": 0,
-          "page": 4,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "manual-course-22",
-      "program": "동양화",
-      "sourceType": "manual",
-      "attended": 17,
-      "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 17,
-          "eligible": null,
-          "slot": 0,
-          "page": 5,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
     {
       "month": "2026-12",
       "programCode": "manual-course-1",
@@ -2334,773 +2327,505 @@
       "attended": 57,
       "sessions": 3,
       "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
+      "reason": "12월 추가 수납 1건의 이용자·실제 입금일 미제공으로 날짜별 중복 제거 대상 확정 불가",
       "issues": [
         {
           "date": null,
           "count": 57,
           "eligible": null,
           "slot": 0,
-          "page": 6,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
+          "reason": "12월 추가 수납 1건의 이용자·실제 입금일 미제공으로 날짜별 중복 제거 대상 확정 불가"
         }
       ]
+    }
+  ],
+  "evidence": [
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-32",
+      "expected": 90,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-29",
+      "expected": 126,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-31",
+      "expected": 65,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-30",
+      "expected": 39,
+      "sessions": 3,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "manual-course-22",
+      "expected": 33,
+      "sessions": 3,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-18",
-      "program": "신빠람 사물 초급",
-      "sourceType": "manual",
-      "attended": 22,
+      "expected": 39,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 22,
-          "eligible": null,
-          "slot": 0,
-          "page": 7,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-19",
-      "program": "신빠람 사물 중급",
-      "sourceType": "manual",
-      "attended": 39,
+      "expected": 50,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 39,
-          "eligible": null,
-          "slot": 0,
-          "page": 8,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-24",
-      "program": "힐링수채화",
-      "sourceType": "manual",
-      "attended": 18,
+      "expected": 28,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 18,
-          "eligible": null,
-          "slot": 0,
-          "page": 1,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-36",
-      "program": "풀잎합창단",
-      "sourceType": "manual",
-      "attended": 93,
+      "expected": 120,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 93,
-          "eligible": null,
-          "slot": 0,
-          "page": 1,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A0164",
-      "program": "건강체조",
-      "sourceType": "rf",
-      "attended": 188,
-      "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 188,
-          "eligible": null,
-          "slot": 0,
-          "page": 1,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1802",
-      "program": "필라테스 1",
-      "sourceType": "rf",
-      "attended": 255,
-      "sessions": 9,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 255,
-          "eligible": null,
-          "slot": 0,
-          "page": 2,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1803",
-      "program": "필라테스 2",
-      "sourceType": "rf",
-      "attended": 148,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 148,
-          "eligible": null,
-          "slot": 0,
-          "page": 3,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1804",
-      "program": "요가 1",
-      "sourceType": "rf",
-      "attended": 133,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 133,
-          "eligible": null,
-          "slot": 0,
-          "page": 4,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1805",
-      "program": "요가 2",
-      "sourceType": "rf",
-      "attended": 207,
-      "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 207,
-          "eligible": null,
-          "slot": 0,
-          "page": 5,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1831",
-      "program": "에어로빅",
-      "sourceType": "rf",
-      "attended": 215,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 215,
-          "eligible": null,
-          "slot": 0,
-          "page": 6,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1810",
-      "program": "라인댄스 1",
-      "sourceType": "rf",
-      "attended": 235,
-      "sessions": 7,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 235,
-          "eligible": null,
-          "slot": 0,
-          "page": 7,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 1,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "A1811",
-      "program": "라인댄스 2",
-      "sourceType": "manual",
-      "attended": 202,
+      "expected": 270,
       "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 202,
-          "eligible": null,
-          "slot": 0,
-          "page": 8,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-7",
-      "program": "댄스스포츠",
-      "sourceType": "manual",
-      "attended": 89,
+      "expected": 114,
       "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 89,
-          "eligible": null,
-          "slot": 0,
-          "page": 9,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-15",
-      "program": "기타 초중급",
-      "sourceType": "manual",
-      "attended": 81,
+      "expected": 140,
       "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 81,
-          "eligible": null,
-          "slot": 0,
-          "page": 10,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-16",
-      "program": "기타 고급",
-      "sourceType": "manual",
-      "attended": 122,
+      "expected": 185,
       "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 122,
-          "eligible": null,
-          "slot": 0,
-          "page": 11,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-11",
-      "program": "오카리나 초급",
-      "sourceType": "manual",
-      "attended": 105,
+      "expected": 124,
       "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 105,
-          "eligible": null,
-          "slot": 0,
-          "page": 12,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 2,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-12",
-      "program": "오카리나 중급",
-      "sourceType": "manual",
-      "attended": 140,
+      "expected": 150,
       "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 140,
-          "eligible": null,
-          "slot": 0,
-          "page": 13,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 2,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-13",
-      "program": "오카리나 고급",
-      "sourceType": "manual",
-      "attended": 211,
+      "expected": 217,
       "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 211,
-          "eligible": null,
-          "slot": 0,
-          "page": 14,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 2,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-17",
-      "program": "하모니카 초급",
-      "sourceType": "manual",
-      "attended": 31,
+      "expected": 46,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 31,
-          "eligible": null,
-          "slot": 0,
-          "page": 15,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-37",
-      "program": "하모니카 중급",
-      "sourceType": "manual",
-      "attended": 76,
+      "expected": 78,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 76,
-          "eligible": null,
-          "slot": 0,
-          "page": 16,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-41",
-      "program": "우쿨렐레",
-      "sourceType": "manual",
-      "attended": 30,
+      "expected": 40,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 30,
-          "eligible": null,
-          "slot": 0,
-          "page": 17,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-44",
-      "program": "숟가락 난타",
-      "sourceType": "manual",
-      "attended": 30,
+      "expected": 45,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 30,
-          "eligible": null,
-          "slot": 0,
-          "page": 18,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-43",
-      "program": "가락장구",
-      "sourceType": "manual",
-      "attended": 74,
+      "expected": 87,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 74,
-          "eligible": null,
-          "slot": 0,
-          "page": 19,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-20",
-      "program": "난타 중급",
-      "sourceType": "manual",
-      "attended": 166,
+      "expected": 210,
       "sessions": 6,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 166,
-          "eligible": null,
-          "slot": 0,
-          "page": 20,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    },
-    {
-      "month": "2026-12",
-      "programCode": "A1813",
-      "program": "힐링노래교실",
-      "sourceType": "rf",
-      "attended": 119,
-      "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 119,
-          "eligible": null,
-          "slot": 0,
-          "page": 21,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-21",
-      "program": "캘리그라피 초급",
-      "sourceType": "manual",
-      "attended": 27,
+      "expected": 36,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 27,
-          "eligible": null,
-          "slot": 0,
-          "page": 22,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-40",
-      "program": "캘리그라피 중급",
-      "sourceType": "manual",
-      "attended": 23,
+      "expected": 30,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 23,
-          "eligible": null,
-          "slot": 0,
-          "page": 23,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-23",
-      "program": "서예",
-      "sourceType": "manual",
-      "attended": 55,
+      "expected": 60,
       "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 55,
-          "eligible": null,
-          "slot": 0,
-          "page": 24,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-27",
-      "program": "민화 1",
-      "sourceType": "manual",
-      "attended": 26,
+      "expected": 30,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 26,
-          "eligible": null,
-          "slot": 0,
-          "page": 25,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-38",
-      "program": "민화 2",
-      "sourceType": "manual",
-      "attended": 19,
+      "expected": 21,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 19,
-          "eligible": null,
-          "slot": 0,
-          "page": 26,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-45",
-      "program": "금빛스케치",
-      "sourceType": "manual",
-      "attended": 28,
+      "expected": 39,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 28,
-          "eligible": null,
-          "slot": 0,
-          "page": 27,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-26",
-      "program": "연필인물화 초급",
-      "sourceType": "manual",
-      "attended": 21,
+      "expected": 24,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 21,
-          "eligible": null,
-          "slot": 0,
-          "page": 28,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-39",
-      "program": "연필인물화 중급",
-      "sourceType": "manual",
-      "attended": 34,
+      "expected": 45,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 34,
-          "eligible": null,
-          "slot": 0,
-          "page": 29,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-28",
-      "program": "실용영어",
-      "sourceType": "manual",
-      "attended": 65,
+      "expected": 80,
       "sessions": 5,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 65,
-          "eligible": null,
-          "slot": 0,
-          "page": 30,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-35",
-      "program": "컴퓨터 활용",
-      "sourceType": "manual",
-      "attended": 44,
+      "expected": 54,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 44,
-          "eligible": null,
-          "slot": 0,
-          "page": 31,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-34",
-      "program": "스마트폰 초급",
-      "sourceType": "manual",
-      "attended": 44,
+      "expected": 60,
       "sessions": 3,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 44,
-          "eligible": null,
-          "slot": 0,
-          "page": 32,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
       "month": "2026-12",
       "programCode": "manual-course-33",
-      "program": "스마트폰 중급",
-      "sourceType": "manual",
-      "attended": 21,
+      "expected": 36,
       "sessions": 2,
-      "expected": null,
-      "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음",
-      "issues": [
-        {
-          "date": null,
-          "count": 21,
-          "eligible": null,
-          "slot": 0,
-          "page": 33,
-          "reason": "12월 입금·환불 변동 명부 미제공 · 운영일지 출석은 확인되나 출석 대상 인원을 확정할 수 없음"
-        }
-      ]
-    }
-  ],
-  "evidence": [],
-  "adjustments": [],
-  "missingPrograms": [
-    {
-      "code": "A1862",
-      "name": "건강100세 운동교실",
-      "reason": "12월 출석자료 미제공 · 미운영/0명으로 판단하지 않음"
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     },
     {
-      "code": "A1817",
-      "name": "생활체조",
-      "reason": "12월 출석자료 미제공 · 미운영/0명으로 판단하지 않음"
+      "month": "2026-12",
+      "programCode": "A0164",
+      "expected": 354,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1810",
+      "expected": 413,
+      "sessions": 7,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1817",
+      "expected": 372,
+      "sessions": 7,
+      "adjustedSessions": 1,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1831",
+      "expected": 285,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1804",
+      "expected": 225,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1805",
+      "expected": 294,
+      "sessions": 6,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1802",
+      "expected": 369,
+      "sessions": 9,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1803",
+      "expected": 250,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "month": "2026-12",
+      "programCode": "A1813",
+      "expected": 350,
+      "sessions": 5,
+      "adjustedSessions": 0,
+      "source": "11월 30일 개인별 명부 + 사용자 확인(12월 변동 난타 초급 1건 외 없음) + 실제 수업일. 출석 초과는 기존 max(명부 대상,실제 참석) 보정. 날짜 미상은 원본 교육기간 12.1~18의 모든 날짜 대상이 같을 때만 확정.",
+      "verifiedOn": "2026-12-23"
     }
   ],
+  "adjustments": [
+    {
+      "date": "2026-12-22",
+      "count": 40,
+      "page": 1,
+      "slot": 3,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 40,
+      "month": "2026-12",
+      "programCode": "manual-course-36",
+      "program": "풀잎합창단"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 13,
+      "page": 12,
+      "slot": 5,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 13,
+      "month": "2026-12",
+      "programCode": "manual-course-11",
+      "program": "오카리나 초급"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 15,
+      "page": 12,
+      "slot": 6,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 15,
+      "month": "2026-12",
+      "programCode": "manual-course-11",
+      "program": "오카리나 초급"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 22,
+      "page": 13,
+      "slot": 5,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 22,
+      "month": "2026-12",
+      "programCode": "manual-course-12",
+      "program": "오카리나 중급"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 24,
+      "page": 13,
+      "slot": 6,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 24,
+      "month": "2026-12",
+      "programCode": "manual-course-12",
+      "program": "오카리나 중급"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 34,
+      "page": 14,
+      "slot": 5,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 34,
+      "month": "2026-12",
+      "programCode": "manual-course-13",
+      "program": "오카리나 고급"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 31,
+      "page": 14,
+      "slot": 6,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 31,
+      "month": "2026-12",
+      "programCode": "manual-course-13",
+      "program": "오카리나 고급"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 24,
+      "slot": 7,
+      "eligible": 0,
+      "ledgerEligible": 0,
+      "adoptedTarget": 24,
+      "month": "2026-12",
+      "programCode": "A1817",
+      "program": "생활체조"
+    }
+  ],
+  "missingPrograms": [],
   "pendingEntries": [
     {
       "programCode": "manual-course-17",
@@ -3114,12 +2839,810 @@
     }
   ],
   "notes": [
-    "12월 제공 자료는 43개 프로그램 운영일지입니다. 생활체조·건강100세 운동교실 2개 프로그램은 자료 미제공이며 0명/방학으로 처리하지 않습니다.",
-    "RF 운영 프로그램 8개도 이번 달은 운영일지 참석 인원을 반영했습니다. RF 단말기로 수집한 출석 건수 및 RF 가동률 실적으로 간주하지 않습니다.",
-    "12월 입금·환불 변동 자료가 없어 12월 출석 대상·결석 연인원과 출석률·결석률을 확정하지 않습니다. 누적 비율은 기존 1~11월 검증 범위만 표시합니다.",
+    "12월 RF 날짜별 실제 참석 1,745명·회(9개 프로그램·55회)를 반영하고 기존 동일 RF 프로그램 운영일지는 대체했습니다. 중복 가산하지 않습니다.",
+    "건강백세(건강100세) 운동교실은 사용자 확인으로 11월 종강, 12월 미운영 0회입니다. 라인댄스 2는 기존 수기 집계를 유지합니다.",
+    "사용자 확인: 23~31일 RF 기록 없음. 12월 수납·환불 변동은 난타 초급 추가 수납 1건뿐입니다. 다른 강좌는 기존 개인별 기간 명부를 실제 수업일과 대조했습니다.",
+    "난타 초급 추가 수납자의 회원정보·정확한 입금일이 없어 본 강좌 12월 비율만 미확정입니다. 전체 비율은 검증된 프로그램·월의 같은 범위 출석/대상 합계입니다.",
+    "출석이 개인별 명부 대상보다 많으면 기존 사용자 지정에 따라 참석 인원을 대상으로 보정합니다. 종강 후 운영일지 보강 수업도 실제 참석을 반영하고 보정 이력을 별도로 표시합니다.",
     "합창단 지휘자·반주자 일지의 같은 3회 수업은 한 번만 집계했습니다. 우쿨렐레 취소 행은 제외하고 실제 보강 수업은 포함했습니다.",
     "하모니카 초급 15쪽 세 번째 행 18명은 날짜 정정 판독 확인 전 보류했습니다. 숟가락 난타 첫 수업 10명은 인원만 반영하고 날짜는 미확정으로 보존합니다.",
-    "오카리나 3개 반과 합창단은 표지 기간(12월 18일)과 달라도 일지에 실제 기록된 21·22일 수업을 포함합니다.",
-    "이번 자료는 출석 운영일지이므로 수납·환불·이용자 실인원·강사료 지급액 및 개인별 연속 결석 관리 기록은 변경하지 않습니다."
-  ]
+    "오카리나 3개 반과 합창단은 표지 기간(12월 18일)과 달라도 일지에 실제 기록된 21·22일 수업을 포함합니다."
+  ],
+  "supersededOperatingLog": {
+    "reason": "12월 RF 원본 확인 후 같은 프로그램 운영일지는 비교 근거로 보존하고 실제 합계에서는 대체",
+    "records": [
+      {
+        "month": "2026-12",
+        "programCode": "A0164",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          36,
+          36,
+          34,
+          29,
+          25,
+          28
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-01",
+            "count": 36
+          },
+          {
+            "date": "2026-12-03",
+            "count": 36
+          },
+          {
+            "date": "2026-12-08",
+            "count": 34
+          },
+          {
+            "date": "2026-12-10",
+            "count": 29
+          },
+          {
+            "date": "2026-12-15",
+            "count": 25
+          },
+          {
+            "date": "2026-12-17",
+            "count": 28
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 12월 17일 정정된 참석 인원 28명 반영"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1802",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          32,
+          34,
+          27,
+          28,
+          27,
+          26,
+          21,
+          30,
+          30
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-03",
+            "count": 32
+          },
+          {
+            "date": "2026-12-04",
+            "count": 34
+          },
+          {
+            "date": "2026-12-07",
+            "count": 27
+          },
+          {
+            "date": "2026-12-10",
+            "count": 28
+          },
+          {
+            "date": "2026-12-11",
+            "count": 27
+          },
+          {
+            "date": "2026-12-14",
+            "count": 26
+          },
+          {
+            "date": "2026-12-16",
+            "count": 21
+          },
+          {
+            "date": "2026-12-17",
+            "count": 30
+          },
+          {
+            "date": "2026-12-18",
+            "count": 30
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 보강 수업 포함"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1803",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          33,
+          26,
+          32,
+          29,
+          28
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-02",
+            "count": 33
+          },
+          {
+            "date": "2026-12-07",
+            "count": 26
+          },
+          {
+            "date": "2026-12-09",
+            "count": 32
+          },
+          {
+            "date": "2026-12-14",
+            "count": 29
+          },
+          {
+            "date": "2026-12-16",
+            "count": 28
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1804",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          29,
+          25,
+          29,
+          22,
+          28
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-02",
+            "count": 29
+          },
+          {
+            "date": "2026-12-07",
+            "count": 25
+          },
+          {
+            "date": "2026-12-09",
+            "count": 29
+          },
+          {
+            "date": "2026-12-14",
+            "count": 22
+          },
+          {
+            "date": "2026-12-16",
+            "count": 28
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1805",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          42,
+          37,
+          36,
+          34,
+          26,
+          32
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-01",
+            "count": 42
+          },
+          {
+            "date": "2026-12-03",
+            "count": 37
+          },
+          {
+            "date": "2026-12-08",
+            "count": 36
+          },
+          {
+            "date": "2026-12-10",
+            "count": 34
+          },
+          {
+            "date": "2026-12-15",
+            "count": 26
+          },
+          {
+            "date": "2026-12-17",
+            "count": 32
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1831",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          48,
+          44,
+          43,
+          40,
+          40
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-04",
+            "count": 48
+          },
+          {
+            "date": "2026-12-07",
+            "count": 44
+          },
+          {
+            "date": "2026-12-11",
+            "count": 43
+          },
+          {
+            "date": "2026-12-14",
+            "count": 40
+          },
+          {
+            "date": "2026-12-18",
+            "count": 40
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1810",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          36,
+          39,
+          29,
+          30,
+          33,
+          35,
+          33
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-01",
+            "count": 36
+          },
+          {
+            "date": "2026-12-03",
+            "count": 39
+          },
+          {
+            "date": "2026-12-04",
+            "count": 29
+          },
+          {
+            "date": "2026-12-08",
+            "count": 30
+          },
+          {
+            "date": "2026-12-10",
+            "count": 33
+          },
+          {
+            "date": "2026-12-15",
+            "count": 35
+          },
+          {
+            "date": "2026-12-17",
+            "count": 33
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출 · 12월 4일 보강 포함"
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1813",
+        "sourceId": "december-2026-paid-rf-program",
+        "sourceType": "rf",
+        "collectionMethod": "operating-log",
+        "dailyCounts": [
+          29,
+          29,
+          24,
+          18,
+          19
+        ],
+        "datedCounts": [
+          {
+            "date": "2026-12-02",
+            "count": 29
+          },
+          {
+            "date": "2026-12-04",
+            "count": 29
+          },
+          {
+            "date": "2026-12-09",
+            "count": 24
+          },
+          {
+            "date": "2026-12-16",
+            "count": 18
+          },
+          {
+            "date": "2026-12-18",
+            "count": 19
+          }
+        ],
+        "manualTotal": null,
+        "manualSessions": null,
+        "readingStatus": "운영일지 참석 인원 대조",
+        "note": "12월 운영일지 실제 참석 합계 · 12월 수납·환불 자료 미제공으로 비율 미산출"
+      }
+    ],
+    "classes": [
+      {
+        "month": "2026-12",
+        "programCode": "A0164",
+        "classes": [
+          {
+            "date": "2026-12-01",
+            "count": 36,
+            "page": 1,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-03",
+            "count": 36,
+            "page": 1,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-08",
+            "count": 34,
+            "page": 1,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-10",
+            "count": 29,
+            "page": 1,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-15",
+            "count": 25,
+            "page": 1,
+            "slot": 5
+          },
+          {
+            "date": "2026-12-17",
+            "count": 28,
+            "page": 1,
+            "slot": 6
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1802",
+        "classes": [
+          {
+            "date": "2026-12-03",
+            "count": 32,
+            "page": 2,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-04",
+            "count": 34,
+            "page": 2,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-07",
+            "count": 27,
+            "page": 2,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-10",
+            "count": 28,
+            "page": 2,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-11",
+            "count": 27,
+            "page": 2,
+            "slot": 5
+          },
+          {
+            "date": "2026-12-14",
+            "count": 26,
+            "page": 2,
+            "slot": 6
+          },
+          {
+            "date": "2026-12-16",
+            "count": 21,
+            "page": 2,
+            "slot": 7
+          },
+          {
+            "date": "2026-12-17",
+            "count": 30,
+            "page": 2,
+            "slot": 8
+          },
+          {
+            "date": "2026-12-18",
+            "count": 30,
+            "page": 2,
+            "slot": 9
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1803",
+        "classes": [
+          {
+            "date": "2026-12-02",
+            "count": 33,
+            "page": 3,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-07",
+            "count": 26,
+            "page": 3,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-09",
+            "count": 32,
+            "page": 3,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-14",
+            "count": 29,
+            "page": 3,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-16",
+            "count": 28,
+            "page": 3,
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1804",
+        "classes": [
+          {
+            "date": "2026-12-02",
+            "count": 29,
+            "page": 4,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-07",
+            "count": 25,
+            "page": 4,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-09",
+            "count": 29,
+            "page": 4,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-14",
+            "count": 22,
+            "page": 4,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-16",
+            "count": 28,
+            "page": 4,
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1805",
+        "classes": [
+          {
+            "date": "2026-12-01",
+            "count": 42,
+            "page": 5,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-03",
+            "count": 37,
+            "page": 5,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-08",
+            "count": 36,
+            "page": 5,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-10",
+            "count": 34,
+            "page": 5,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-15",
+            "count": 26,
+            "page": 5,
+            "slot": 5
+          },
+          {
+            "date": "2026-12-17",
+            "count": 32,
+            "page": 5,
+            "slot": 6
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1831",
+        "classes": [
+          {
+            "date": "2026-12-04",
+            "count": 48,
+            "page": 6,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-07",
+            "count": 44,
+            "page": 6,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-11",
+            "count": 43,
+            "page": 6,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-14",
+            "count": 40,
+            "page": 6,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-18",
+            "count": 40,
+            "page": 6,
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1810",
+        "classes": [
+          {
+            "date": "2026-12-01",
+            "count": 36,
+            "page": 7,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-03",
+            "count": 39,
+            "page": 7,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-04",
+            "count": 29,
+            "page": 7,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-08",
+            "count": 30,
+            "page": 7,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-10",
+            "count": 33,
+            "page": 7,
+            "slot": 5
+          },
+          {
+            "date": "2026-12-15",
+            "count": 35,
+            "page": 7,
+            "slot": 6
+          },
+          {
+            "date": "2026-12-17",
+            "count": 33,
+            "page": 7,
+            "slot": 7
+          }
+        ]
+      },
+      {
+        "month": "2026-12",
+        "programCode": "A1813",
+        "classes": [
+          {
+            "date": "2026-12-02",
+            "count": 29,
+            "page": 21,
+            "slot": 1
+          },
+          {
+            "date": "2026-12-04",
+            "count": 29,
+            "page": 21,
+            "slot": 2
+          },
+          {
+            "date": "2026-12-09",
+            "count": 24,
+            "page": 21,
+            "slot": 3
+          },
+          {
+            "date": "2026-12-16",
+            "count": 18,
+            "page": 21,
+            "slot": 4
+          },
+          {
+            "date": "2026-12-18",
+            "count": 19,
+            "page": 21,
+            "slot": 5
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "december-2026-paid-rf-program",
+        "month": "2026-12",
+        "type": "rf",
+        "format": "scanned-operating-log",
+        "scope": "partial",
+        "visiblePrograms": 8,
+        "expectedPrograms": 8,
+        "readingStatus": "출석인원 칸 직접 대조",
+        "metric": "운영일지 실제 참석 인원 합계",
+        "note": "RF 운영 프로그램의 운영일지 보완 실적 · RF 시스템 수집 건수 아님",
+        "source": "2026년 12월 노년사회화교육사업 강사료 운영일지 및 강사출근부.pdf",
+        "sourceSha256": "7ad5621b9006ced58ae8f0a8f0327b2107fdd80be1ea8340929b89711f2454d7"
+      }
+    ]
+  },
+  "confirmedClosedPrograms": [
+    {
+      "code": "A1862",
+      "name": "건강100세 운동교실",
+      "reason": "사용자 확인: 11월 종강, 12월 미운영"
+    }
+  ],
+  "ledgerContinuityConfirmation": {
+    "confirmedOn": "2026-12-23",
+    "source": "사용자 확인: 12월 수납·환불 변동은 난타 초급 1건 수납뿐이며 다른 강좌 추가 수납·환불 없음",
+    "originalLedgerAsOf": "2026-11-30",
+    "unidentifiedProgram": "난타 초급",
+    "basis": "기존 개인별 수납·환불 기간 계약을 실제 수업일에 적용. 현재 수납 스냅샷 × 수업 횟수 방식 아님."
+  },
+  "rfUpdate": {
+    "source": "2026-12-23 사용자 제공 12월 RF 출석 화면",
+    "confirmedOn": "2026-12-23",
+    "programs": 10,
+    "operatingPrograms": 9,
+    "attended": 1745,
+    "sessions": 55,
+    "changes": [
+      {
+        "programCode": "A0164",
+        "program": "건강체조",
+        "previousOperatingLog": 188,
+        "adoptedRf": 188
+      },
+      {
+        "programCode": "A1810",
+        "program": "라인댄스 1",
+        "previousOperatingLog": 235,
+        "adoptedRf": 243
+      },
+      {
+        "programCode": "A1817",
+        "program": "생활체조",
+        "previousOperatingLog": null,
+        "adoptedRf": 246
+      },
+      {
+        "programCode": "A1831",
+        "program": "에어로빅",
+        "previousOperatingLog": 215,
+        "adoptedRf": 223
+      },
+      {
+        "programCode": "A1804",
+        "program": "요가 1",
+        "previousOperatingLog": 133,
+        "adoptedRf": 126
+      },
+      {
+        "programCode": "A1805",
+        "program": "요가 2",
+        "previousOperatingLog": 207,
+        "adoptedRf": 207
+      },
+      {
+        "programCode": "A1802",
+        "program": "필라테스 1",
+        "previousOperatingLog": 255,
+        "adoptedRf": 245
+      },
+      {
+        "programCode": "A1803",
+        "program": "필라테스 2",
+        "previousOperatingLog": 148,
+        "adoptedRf": 148
+      },
+      {
+        "programCode": "A1813",
+        "program": "힐링노래교실",
+        "previousOperatingLog": 119,
+        "adoptedRf": 119
+      }
+    ]
+  }
 }

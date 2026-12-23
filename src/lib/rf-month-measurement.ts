@@ -22,11 +22,12 @@ export function selectRfMonthMeasurement(month: string, programCode = "all"): Rf
     const historical = baseline.history.find(row => row.month === month)?.programs.find(row => row.name.replace(/\s/g, "") === program.name.replace(/\s/g, ""));
     if (historical) return historical;
     const monthly = inputs.records.find(row => row.code === program.code && row.month === month);
+    const snapshot = month === inputs.december.month ? inputs.december.snapshot : inputs.snapshot;
     const later = inputs.records.filter(row => row.code === program.code && row.month > "2026-08" && row.month <= month);
     const requiredMonths = rfMeasurementMonths.filter(value => value > "2026-08" && value <= month);
     const hasCarry = month > "2026-08" && monthly !== undefined && later.length === requiredMonths.length;
     return {
-      name: program.name, paid: monthly ? inputs.snapshot.programs.find(row => row.code === program.code)?.paid ?? null : null,
+      name: program.name, paid: monthly ? snapshot.programs.find(row => row.code === program.code)?.paid ?? null : null,
       monthlyAttended: monthly ? monthly.dailyCounts.reduce((sum, count) => sum + count, 0) : null,
       monthlySessions: monthly ? monthly.dailyCounts.filter(count => count > 0).length : null,
       cumulativeAttended: hasCarry ? original.cumulativeAttended + later.reduce((sum, row) => sum + row.dailyCounts.reduce((total, count) => total + count, 0), 0) : null,

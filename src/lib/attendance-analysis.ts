@@ -21,12 +21,12 @@ export type AttendanceRecord = { month: string; programCode: string; sourceId: s
 export type AttendanceSource = { id: string; month: string; type: "rf" | "manual"; format: string; scope: "full" | "partial"; visiblePrograms: number; expectedPrograms: number | null; readingStatus: string; metric: string; note: string; source?: string; sourceSha256?: string };
 export type AttendanceProgram = { code: string; name: string; type: "rf" | "manual" };
 export type AttendanceReview = { month: string; programCode: string; program: string; sourceType: string; attended: number; sessions: number; expected: number | null; reason: string; issues: { date: string | null; count: number; eligible: number | null; slot: number; page?: number; reason: string }[] };
-const allEvidence = [...expectations.records, ...november.evidence] as VerifiedExpectation[];
+const allEvidence = [...expectations.records, ...november.evidence, ...december.evidence] as VerifiedExpectation[];
 const allClassDates = [...classDates.records, ...november.classes, ...december.classes];
 export const decemberAttendance = december;
-export const attendanceCoverageNote = "12월 43/45개 프로그램 운영일지 반영 · 생활체조·건강100세 자료 미제공 · 하모니카 초급 날짜 확인 18명·회 제외 · 비율은 1~11월 검증 범위";
+export const attendanceCoverageNote = "12월 RF·수기 45개 프로그램 확인 · 건강100세 11월 종강으로 12월 미운영 · 난타 초급 12월 비율만 분모 미확정 · 하모니카 초급 날짜 확인 18명·회 제외";
 export function isRfCollected(record: AttendanceRecord) {
-  return record.sourceType === "rf" && !december.records.some(row => row.sourceId === record.sourceId);
+  return record.sourceType === "rf" && !december.sources.some(source => source.id === record.sourceId && source.format === "scanned-operating-log");
 }
 // Original RF records stay intact; line dance 2 uses the manual source only.
 const rfRecords = raw.records.filter(row => row.programCode !== "A1811").map(row => {
@@ -53,7 +53,7 @@ export const attendance = {
   reviewedOn: december.reviewedOn,
   updateNotes: [...december.notes, ...november.notes],
   corrections: classDates.rfCorrections,
-  adjustments: [...expectations.adjustments, ...november.adjustments],
+  adjustments: [...expectations.adjustments, ...november.adjustments, ...december.adjustments],
 };
 export function calculateAttendance(record: AttendanceRecord) {
   const program = attendance.programs.find(row => row.code === record.programCode);

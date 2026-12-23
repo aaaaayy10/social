@@ -23,7 +23,8 @@ assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-09"), tr
 assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-10"), true).attended, 19149);
 assert.equal(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-11"), true).attended, 21567);
 assert.equal(rfMonthlyMeasurementInputs.snapshot.asOf, "2026-11-30");
-assert.equal(rfMonthlyMeasurementInputs.records.length, 30);
+assert.equal(rfMonthlyMeasurementInputs.records.filter(row=>row.month<='2026-11').length, 30);
+assert.equal(rfMonthlyMeasurementInputs.records.length, 40);
 const keys = new Set<string>();
 for (const record of rfMonthlyMeasurementInputs.records) {
   const key = record.month + record.code;
@@ -50,3 +51,13 @@ assert.equal(selectRfMonthMeasurement("2026-11", "A1805")[0].monthlyAttended, 27
 assert.equal(selectRfMonthMeasurement("2026-11", "A1803")[0].monthlyAttended, 268);
 assert.equal(Math.round(summarizeRfMonthMeasurement(selectRfMonthMeasurement("2026-08", "A1862"), false).rate!), 111);
 console.log("PASS August monthly111/cumulative91, measuring-month snapshot targets, raw precision, no attendance-source changes, missing values and no-operation.");
+const decemberRows=selectRfMonthMeasurement('2026-12'),decemberMonthly=summarizeRfMonthMeasurement(decemberRows,false),decemberTotal=summarizeRfMonthMeasurement(decemberRows,true);
+assert.deepEqual([decemberMonthly.attended,decemberMonthly.sessions,decemberMonthly.target],[1745,55,2356.8]);
+assert.deepEqual([decemberTotal.attended,decemberTotal.sessions,decemberTotal.target],[23312,573,25499.2]);
+assert.deepEqual([Math.round(decemberMonthly.rate!),Math.round(decemberTotal.rate!)],[74,91]);
+assert.equal(decemberRows.find(r=>r.name==='건강100세 운동교실')!.monthlySessions,0);
+assert.equal(decemberRows.find(r=>r.name==='건강100세 운동교실')!.monthlyAttended,0);
+const decemberSemesters=summarizeRfMeasurementSemesters('2026-12');
+assert.deepEqual([decemberSemesters.upper.attended,decemberSemesters.lower.attended,decemberSemesters.total.attended],[13487,9825,23312]);
+assert.equal(decemberSemesters.total.target,decemberSemesters.upper.target!+decemberSemesters.lower.target!);
+console.log('PASS December RF1745/55/month74/cumulative91, health100closed, lineDance2manual, semester targets and previous snapshots preserved.');

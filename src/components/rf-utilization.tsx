@@ -43,7 +43,7 @@ export function RfUtilization() {
   const periodLabel = periods.find(row => row.value === period)?.label ?? `${Number(period.slice(5))}월`;
   const programLabel = rfPrograms.find(row => row.code === program)?.name ?? "RF 전체 10개 프로그램";
   const exportMeasurement = () => downloadCsv(`RF-측정월기준-${measurementMonth}.csv`, [
-    ["측정 월", "프로그램", "목표 적용 수납 인원(9~11월은 11월30일)", "당월 출석", "당월 수업", "당월 목표", "당월 가동률(%)", "2월부터 누적 출석", "누적 수업", "측정 월 인원 기준 누적 목표", "누적 가동률(%)", "출처"],
+    ["측정 월", "프로그램", "목표 적용 수납 인원(측정 월 보고 기준)", "당월 출석", "당월 수업", "당월 목표", "당월 가동률(%)", "2월부터 누적 출석", "누적 수업", "측정 월 인원 기준 누적 목표", "누적 가동률(%)", "출처"],
     ...measurementRows.map(row => {
       const monthlyResult = summarizeRfMonthMeasurement([row], false), cumulativeResult = summarizeRfMonthMeasurement([row], true);
       return [monthlyLabel, row.name, row.paid, row.monthlyAttended, row.monthlySessions, monthlyResult.target === null ? null : Math.round(monthlyResult.target), monthlyResult.rate === null ? null : Math.round(monthlyResult.rate), row.cumulativeAttended, row.cumulativeSessions, cumulativeResult.target === null ? null : Math.round(cumulativeResult.target), cumulativeResult.rate === null ? null : Math.round(cumulativeResult.rate), measurementSource ?? "8월 누적 엑셀 + 이후 RF 원본 · 측정 월 수납 인원 확인 필요"];
@@ -57,7 +57,8 @@ export function RfUtilization() {
   ]);
 
   return <section className="space-y-5" aria-label="RF 가동률 측정 분석">
-    <PageHeader title="RF 가동률 측정" eyebrow="2026년 11월까지 · RF 10개 프로그램" description="측정 월의 수납 인원으로 당월·누적 출석 목표를 계산합니다." actions={<Button variant="outline" onClick={exportMeasurement}>RF 측정 결과 CSV</Button>} />
+    <PageHeader title="RF 가동률 측정" eyebrow="2026년 12월까지 · RF 10개 프로그램" description="측정 월의 수납 인원으로 당월·누적 출석 목표를 계산합니다." actions={<Button variant="outline" onClick={exportMeasurement}>RF 측정 결과 CSV</Button>} />
+    <p className="rounded-xl border border-sky-200 bg-sky-50 p-4 text-xs leading-6">12월 RF 날짜별 실제 출석 1,745명·회 · 55회 수업 · 건강백세는 11월 종강으로 12월 미운영입니다. 라인댄스 2는 기존 수기 집계를 유지합니다. 12월 측정 목표는 12월 23일 보고 기준으로 유지된 수납 인원(원자료 11월 30일 현황표)을 적용하며 실제 출석률 분모와 구분합니다.</p>
     <div className="flex flex-wrap items-end gap-3 rounded-2xl border bg-card p-4">
       <label className="grid min-w-0 gap-2 text-xs">프로그램<select aria-label="RF 프로그램 선택" className={selectClass} value={program} onChange={event => setProgram(event.target.value)}><option value="all">RF 전체 10개</option>{rfPrograms.map(row => <option key={row.code} value={row.code}>{row.name}</option>)}</select></label>
       <p className="text-xs leading-6 text-muted-foreground">상·하반기 및 전체 요약은 선택한 프로그램 기준입니다. 반기는 기존 엑셀처럼 상반기 2~8월, 하반기 9월 이후로 구분합니다.</p>
