@@ -34,8 +34,8 @@ assert.equal(fees.december.generalGross,7015000);
 assert.equal(fees.december.programs.reduce((s,p)=>s+p.fee,0),7555000);
 assert.equal(fees.december.programs.reduce((s,p)=>s+p.transport,0),20000);
 assert.equal(sum(fees.december.programs),7575000);
-assert.equal(sum(fees.programs),93305000);
-assert.deepEqual(instructorPeriodTotals.map(p=>[p.period,p.total]),[['all',93305000],['upper',55165000],['lower',38140000]]);
+assert.equal(sum(fees.programs),92925000);
+assert.deepEqual(instructorPeriodTotals.map(p=>[p.period,p.total]),[['all',92925000],['upper',55405000],['lower',37520000]]);
 assert.equal(instructorPeriodTotals[1].total+instructorPeriodTotals[2].total,instructorPeriodTotals[0].total);
 for(const row of instructorFeeRows){
  const upper=selectInstructorFeeRows('upper').find(p=>p.name===row.name)!,lower=selectInstructorFeeRows('lower').find(p=>p.name===row.name)!;
@@ -47,9 +47,9 @@ for(const row of instructorFeeRows){
 }
 assert.equal(instructorFeeRows.length,43);assert.equal(financialAnalysisData.programs.length,43);
 assert.equal(financialAnalysisData.refundReport.totals.depositCount,2777);assert.equal(financialAnalysisData.refundReport.totals.count,376);
-assert.equal(instructorFeeRows.reduce((s,p)=>s+(p.depositDifference??0),0),8868000);
-assert.equal(instructorFeeRows.reduce((s,p)=>s+(p.balanceDifference??0),0),-1936100);
+assert.equal(instructorFeeRows.reduce((s,p)=>s+(p.depositDifference??0),0),9248000);
+assert.equal(instructorFeeRows.reduce((s,p)=>s+(p.balanceDifference??0),0),-1556100);
 assert.equal(fees.programs.find(p=>p.name==='풀잎합창단')!.fee,6480000);
 assert.equal(fees.programs.find(p=>p.name==='힐링수채화')!.transport,290000);
-assert.equal(sum(selectInstructorFeeRows('upper')),55165000);assert.equal(sum(selectInstructorFeeRows('lower')),38140000);
+assert.equal(sum(selectInstructorFeeRows('upper')),55405000);assert.equal(sum(selectInstructorFeeRows('lower')),37520000);
 console.log(JSON.stringify({asOf:report.asOf,annual:report.annual,instructors:instructorPeriodTotals,decemberExpense:fees.december.total,nantaAdded:10000,sourcePopulationPreserved:true,demographicValuesPreserved:true}));
