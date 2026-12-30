@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { instructorFees, instructorFeeRows, selectInstructorFeeRows, instructorPeriodTotals, type InstructorFeePeriod, normalizeFeeSearch, instructorFinancialAsOf, instructorFinancialSource } from "@/lib/instructor-fees";
+import { instructorFees, instructorFeeRows, selectInstructorFeeRows, instructorPeriodTotals, instructorFeePeriodOptions, type InstructorFeePeriod, normalizeFeeSearch, instructorFinancialAsOf, instructorFinancialSource } from "@/lib/instructor-fees";
 import { AnalysisPanel, downloadCsv, money, percent, tableCell } from "@/components/program-analysis-ui";
 import { VisualBars, VisualDonut } from "@/components/analysis-v25-charts";
 import { StatCard, StatsGrid } from "@/components/page-shell";
@@ -44,11 +44,11 @@ export function InstructorFeeAnalysis() {
   ]);
   return <section aria-label="강사료 지출 및 수납 비교" className="space-y-5">
     <div><h2 className="text-xl font-semibold">강사료 지출 현황</h2><p className="mt-2 text-xs leading-6 text-muted-foreground">{instructorFees.period} 합산 · 강사료에 재능기부 교통비 포함 · 수납·환불은 {instructorFinancialAsOf} 사용자 확인 포함 연간 누계로 집계 범위가 다릅니다.</p></div>
-    <section aria-label="상반기 하반기 강사료 지출 총액" className="space-y-4"><StatsGrid className="grid-cols-1 md:grid-cols-3">{instructorPeriodTotals.map(row => <StatCard key={row.period} label={row.label} value={money(row.total)} description={`강사료 ${money(row.fee)} + 교통비 ${money(row.transport)}`} />)}</StatsGrid><label className="flex flex-wrap items-center gap-3 text-sm font-semibold">강사료 집계 기간<select aria-label="강사료 집계 기간" value={period} onChange={event => setPeriod(event.target.value as InstructorFeePeriod)} className="h-10 max-w-full rounded-lg border bg-card px-3"><option value="all">전체 · 2~12월</option><option value="upper">상반기 · 2~7월</option><option value="lower">하반기 · 9~12월</option></select></label><p className="text-xs leading-6 text-muted-foreground">{instructorFees.periodBasis} 아래 KPI·차트·지출표·비교표·CSV는 선택 기간의 지출을 적용합니다. 수납·환불은 연간 누계이므로 반기 지출과의 차액을 반기 손익으로 해석하지 않습니다.</p></section>
+    <section aria-label="상반기 하반기 강사료 지출 총액" className="space-y-4"><StatsGrid className="grid-cols-1 md:grid-cols-3">{instructorPeriodTotals.map(row => <StatCard key={row.period} label={row.label} value={money(row.total)} description={`강사료 ${money(row.fee)} + 교통비 ${money(row.transport)}`} />)}</StatsGrid><label className="flex flex-wrap items-center gap-3 text-sm font-semibold">강사료 집계 기간<select aria-label="강사료 집계 기간" value={period} onChange={event => setPeriod(event.target.value as InstructorFeePeriod)} className="h-10 max-w-full rounded-lg border bg-card px-3">{instructorFeePeriodOptions.map(value=><option key={value} value={value}>{instructorFees.periodDefinitions[value]}</option>)}</select></label><p className="text-xs leading-6 text-muted-foreground">{instructorFees.periodBasis} 아래 KPI·차트·지출표·비교표·CSV는 선택 기간의 지출을 적용합니다. 수납·환불은 연간 누계이므로 반기·분기 지출과의 차액을 해당 기간의 손익으로 해석하지 않습니다. {instructorFees.quarterBasis}</p></section>
     <StatsGrid className="grid-cols-1 sm:grid-cols-2 xl:grid-cols-4">
       <StatCard label={`${expensePeriod} 지출 합계`} value={money(total)} description="강사료 + 교통비 · 전체 배분 완료" tone="brand" />
       <StatCard label="강사료" value={money(fee)} description="풀잎합창단 지휘·반주 합산 · 교통비 제외" />
-      <StatCard label="재능기부 교통비" value={money(transport)} description="12월 지급 교통비 포함 · 선택 기간 합계" />
+      <StatCard label="재능기부 교통비" value={money(transport)} description="선택 기간의 재능기부 교통비 합계" />
       <StatCard label="강사료·교통비 지출 프로그램" value={`${periodRows.filter(row => row.total > 0).length}개`} description={`제외 대상 반영 후 전체 ${instructorFeeRows.length}개 연결`} />
     </StatsGrid>
     <div className="grid gap-5 xl:grid-cols-2">

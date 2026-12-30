@@ -18,6 +18,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 960000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 360000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
+          "transport": 0
+        }
       }
     },
     {
@@ -31,6 +49,24 @@
         },
         "lower": {
           "fee": 1080000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 360000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
           "transport": 0
         }
       }
@@ -48,6 +84,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 840000,
+          "transport": 0
+        }
       }
     },
     {
@@ -61,6 +115,24 @@
         },
         "lower": {
           "fee": 1160000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 960000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 840000,
           "transport": 0
         }
       }
@@ -78,6 +150,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 880000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
+          "transport": 0
+        }
       }
     },
     {
@@ -91,6 +181,24 @@
         },
         "lower": {
           "fee": 1200000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 840000,
           "transport": 0
         }
       }
@@ -108,6 +216,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 960000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
+          "transport": 0
+        }
       }
     },
     {
@@ -121,6 +247,24 @@
         },
         "lower": {
           "fee": 1160000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 880000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 840000,
           "transport": 0
         }
       }
@@ -138,6 +282,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 920000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
+          "transport": 0
+        }
       }
     },
     {
@@ -151,6 +313,24 @@
         },
         "lower": {
           "fee": 2100000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 1050000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1610000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 910000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 1540000,
           "transport": 0
         }
       }
@@ -168,6 +348,24 @@
           "fee": 1120000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 600000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 880000,
+          "transport": 0
+        }
       }
     },
     {
@@ -181,6 +379,24 @@
         },
         "lower": {
           "fee": 1160000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 920000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 400000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
           "transport": 0
         }
       }
@@ -198,6 +414,24 @@
           "fee": 1160000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 960000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 400000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 920000,
+          "transport": 0
+        }
       }
     },
     {
@@ -211,6 +445,24 @@
         },
         "lower": {
           "fee": 770000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 660000,
           "transport": 0
         }
       }
@@ -228,6 +480,24 @@
           "fee": 770000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 660000,
+          "transport": 0
+        }
       }
     },
     {
@@ -241,6 +511,24 @@
         },
         "lower": {
           "fee": 980000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 490000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 840000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 420000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 700000,
           "transport": 0
         }
       }
@@ -258,6 +546,24 @@
           "fee": 825000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 385000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 660000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 385000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 605000,
+          "transport": 0
+        }
       }
     },
     {
@@ -271,6 +577,24 @@
         },
         "lower": {
           "fee": 770000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 660000,
           "transport": 0
         }
       }
@@ -288,6 +612,24 @@
           "fee": 840000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 640000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 600000,
+          "transport": 0
+        }
       }
     },
     {
@@ -301,6 +643,24 @@
         },
         "lower": {
           "fee": 2400000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 700000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1200000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 800000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 1800000,
           "transport": 0
         }
       }
@@ -318,6 +678,24 @@
           "fee": 770000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 660000,
+          "transport": 0
+        }
       }
     },
     {
@@ -331,6 +709,24 @@
         },
         "lower": {
           "fee": 770000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 275000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 660000,
           "transport": 0
         }
       }
@@ -348,6 +744,24 @@
           "fee": 1120000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 600000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 1000000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 400000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 880000,
+          "transport": 0
+        }
       }
     },
     {
@@ -361,6 +775,24 @@
         },
         "lower": {
           "fee": 1050000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 840000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 420000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 770000,
           "transport": 0
         }
       }
@@ -378,6 +810,24 @@
           "fee": 1050000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 840000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 420000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 770000,
+          "transport": 0
+        }
       }
     },
     {
@@ -391,6 +841,24 @@
         },
         "lower": {
           "fee": 1050000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 490000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 630000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 490000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 770000,
           "transport": 0
         }
       }
@@ -408,6 +876,24 @@
           "fee": 770000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 385000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 715000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 330000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 550000,
+          "transport": 0
+        }
       }
     },
     {
@@ -421,6 +907,24 @@
         },
         "lower": {
           "fee": 825000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 385000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 660000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 385000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 605000,
           "transport": 0
         }
       }
@@ -438,6 +942,24 @@
           "fee": 1080000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 600000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 960000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 400000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 840000,
+          "transport": 0
+        }
       }
     },
     {
@@ -451,6 +973,24 @@
         },
         "lower": {
           "fee": 1050000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 560000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 840000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 420000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 770000,
           "transport": 0
         }
       }
@@ -468,6 +1008,24 @@
           "fee": 1240000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 320000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 520000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 920000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 440000,
+          "transport": 0
+        }
       }
     },
     {
@@ -481,6 +1039,24 @@
         },
         "lower": {
           "fee": 560000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 320000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 480000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 240000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 400000,
           "transport": 0
         }
       }
@@ -498,6 +1074,24 @@
           "fee": 2520000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 1440000,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 2160000,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 1080000,
+          "transport": 0
+        },
+        "q4": {
+          "fee": 1800000,
+          "transport": 0
+        }
       }
     },
     {
@@ -512,6 +1106,24 @@
         "lower": {
           "fee": 0,
           "transport": 110000
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 0,
+          "transport": 70000
+        },
+        "q2": {
+          "fee": 0,
+          "transport": 90000
+        },
+        "q3": {
+          "fee": 0,
+          "transport": 50000
+        },
+        "q4": {
+          "fee": 0,
+          "transport": 80000
         }
       }
     },
@@ -528,6 +1140,24 @@
           "fee": 560000,
           "transport": 0
         }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 0,
+          "transport": 160000
+        },
+        "q2": {
+          "fee": 0,
+          "transport": 230000
+        },
+        "q3": {
+          "fee": 0,
+          "transport": 40000
+        },
+        "q4": {
+          "fee": 560000,
+          "transport": 0
+        }
       }
     },
     {
@@ -540,6 +1170,24 @@
           "transport": 0
         },
         "lower": {
+          "fee": 320000,
+          "transport": 0
+        }
+      },
+      "quarters": {
+        "q1": {
+          "fee": 0,
+          "transport": 0
+        },
+        "q2": {
+          "fee": 0,
+          "transport": 0
+        },
+        "q3": {
+          "fee": 0,
+          "transport": 0
+        },
+        "q4": {
           "fee": 320000,
           "transport": 0
         }
@@ -984,7 +1632,12 @@
   "periodDefinitions": {
     "upper": "상반기 · 2~7월",
     "lower": "하반기 · 9~12월",
-    "all": "전체 · 2~12월"
+    "all": "전체 · 2~12월",
+    "q1": "1분기 · 1~3월",
+    "q2": "2분기 · 4~6월",
+    "q3": "3분기 · 7~9월",
+    "q4": "4분기 · 10~12월"
   },
-  "periodBasis": "기존 2~10월 월별 전사표를 11월 확정 누계와 프로그램별 대조한 뒤 12월 지급명단을 추가. 상반기 2~7월, 하반기 9~12월. 8월 지출 0원. 과거 누계에서 임의 비율 배분하지 않음."
+  "periodBasis": "기존 2~10월 월별 전사표를 11월 확정 누계와 프로그램별 대조한 뒤 12월 지급명단을 추가. 상반기 2~7월, 하반기 9~12월. 8월 지출 0원. 과거 누계에서 임의 비율 배분하지 않음.",
+  "quarterBasis": "분기 지출은 기존 월별 지급 자료를 직접 합산합니다. 1분기 1~3월(1월 방학 0원), 2분기 4~6월, 3분기 7~9월(8월 방학 0원), 4분기 10~12월. 합창단 지휘·반주 합산, 요가2 대체수업 및 재능기부 교통비 배분 기준 유지. 반기 합계를 비례 배분하지 않음."
 }
