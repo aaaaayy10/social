@@ -11,6 +11,12 @@ export const analysisCategories = [
   "출석·참여",
   "중복 수강",
   "프로그램 분야",
+  "만족도·욕구",
+  "강사 평가",
+  "수납·환불",
+  "강사료·수지",
+  "RF 가동률",
+  "관리 현황",
 ] as const;
 export type AnalysisCategory = (typeof analysisCategories)[number];
 export type ProgramAnalysisInsight = {

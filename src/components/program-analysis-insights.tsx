@@ -5,14 +5,14 @@ import { PageShell } from "@/components/page-shell";
 import { Button } from "@/components/ui/button";
 import { insightPeriods } from "@/lib/program-insight-contracts";
 import type {
-  ProgramAnalysisInsights,
   AnalysisCategory,
 } from "@/lib/program-analysis-insights";
+import type {AnnualProgramAnalysisInsights} from "@/lib/annual-program-insights";
 import { buildProgramAnalysisInsightReport } from "@/lib/program-analysis-insight-report";
 export function ProgramAnalysisInsightsPage() {
   const [period, setPeriod] = useState("all"),
     [category, setCategory] = useState<AnalysisCategory | "전체">("전체"),
-    [data, setData] = useState<ProgramAnalysisInsights | null>(null),
+    [data, setData] = useState<AnnualProgramAnalysisInsights | null>(null),
     [loading, setLoading] = useState(true),
     [error, setError] = useState(""),
     [revision, setRevision] = useState(0);
@@ -62,11 +62,11 @@ export function ProgramAnalysisInsightsPage() {
       <header className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border bg-card p-5">
         <div>
           <p className="text-[10px] font-semibold tracking-wide text-muted-foreground">
-            회원·프로그램 데이터에서 발견한 이용 특성
+            올해 운영·이용자·설문·평가 자료의 종합 분석
           </p>
           <h1 className="mt-1 text-xl font-bold">인사이트</h1>
           <p className="mt-2 text-xs leading-6 text-muted-foreground">
-            데이터 분석 → 실제 이용 특성 발견 → 사업개선 방향
+            올해 데이터 종합 → 실제 이용 특성 발견 → 사업개선 방향
           </p>
         </div>
         <Button variant="outline" onClick={report} disabled={!data || loading}>
@@ -95,7 +95,7 @@ export function ProgramAnalysisInsightsPage() {
         </label>
         <p className="text-[10px] leading-5 text-muted-foreground">
           규칙 기반 자동 분석 · 외부 AI 모델 미사용 · 자료 기준{" "}
-          {data?.asOf ?? "확인 중"}
+          {data?.asOf ?? "확인 중"} · 카드별 실제 집계기간 별도 표시
         </p>
         <Button
           size="sm"
@@ -125,6 +125,11 @@ export function ProgramAnalysisInsightsPage() {
       ) : (
         data && (
           <>
+            <section aria-label="연간 종합 분석 자료" className="rounded-2xl border bg-card p-4">
+              <div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="text-sm font-semibold">올해 자료 종합</h2><p className="text-xs text-muted-foreground">{data.coverage.filter(s=>s.available).length}/{data.coverage.length}개 자료 영역 연결 · 인사이트 {data.items.length}건</p></div>
+              <div className="mt-3 flex flex-wrap gap-2">{data.coverage.map(s=><span key={s.name} title={s.period} className={'rounded-full border px-3 py-1.5 text-[11px] '+(s.available?'bg-secondary/40':'border-amber-300 bg-amber-50')}>{s.name} · {s.available?'연결됨':'확인 불가'}</span>)}</div>
+              {data.coverage.some(s=>!s.available)&&<p role="alert" className="mt-3 text-xs text-amber-800">불러오지 못한 자료는 해당 근거의 인사이트에서 제외했습니다. 분석 새로고침으로 다시 확인할 수 있습니다.</p>}
+            </section>
             <section
               aria-label="데이터 분석 영역"
               className="grid gap-3 sm:grid-cols-3 xl:grid-cols-6"
@@ -161,8 +166,7 @@ export function ProgramAnalysisInsightsPage() {
               ))}
             </section>
             <p className="text-xs leading-6 text-muted-foreground">
-              기간 선택은 출석·참여에 적용됩니다. 연령·성별은 누적 이용명부,
-              신청·대기와 수납 조합은 각 카드에 적힌 현재 기준을 사용합니다.
+              기간 선택은 출석·참여에 적용됩니다. 연령·성별·신청·대기·수납 조합, 연간 설문·평가·금액 및 RF·관리 상태는 각 카드에 적힌 기간과 기준을 유지합니다. 서로 다른 자료의 응답자를 같은 사람으로 연결하지 않습니다.
             </p>
             <section aria-label="간접 EBG 및 사업 인사이트">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -269,7 +273,7 @@ export function ProgramAnalysisInsightsPage() {
                         <th className="p-2 text-left">{s.title}</th>
                         <td className="p-2">{s.source}</td>
                         <td className="p-2">{s.period}</td>
-                        <td className="p-2">{s.programs}개</td>
+                        <td className="p-2">{s.programs>0?`${s.programs}개`:"개별 강좌 집계 아님"}</td>
                         <td className="p-2">{s.basis}</td>
                       </tr>
                     ))}

@@ -3,7 +3,9 @@ import {
   requireRouteUser,
   createRouteAuthErrorResponse,
 } from "@/lib/route-auth";
-import { buildProgramAnalysisInsights } from "@/lib/program-analysis-insights";
+import { buildAnnualProgramInsights,type ManagementInsightSummary } from "@/lib/annual-program-insights";
+import {loadAnnualInsightSources} from "@/lib/annual-insight-sources";
+import {GET as loadManagementSummary} from "@/app/api/management-summary/route";
 import { insightPeriods } from "@/lib/program-insight-contracts";
 export async function GET(request: NextRequest) {
   const { user, authUnavailable } = await requireRouteUser();
@@ -15,7 +17,8 @@ export async function GET(request: NextRequest) {
       { status: 400 },
     );
   try {
-    return NextResponse.json(buildProgramAnalysisInsights(period), {
+    const [sources,management]=await Promise.all([loadAnnualInsightSources(),loadManagementSummary().then(async response=>response.ok?await response.json() as ManagementInsightSummary:null).catch(()=>null)]);
+    return NextResponse.json(buildAnnualProgramInsights(period,{...sources,management}), {
       headers: { "Cache-Control": "private, no-store" },
     });
   } catch {
